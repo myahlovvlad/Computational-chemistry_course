@@ -404,14 +404,28 @@
     {
       "id": "LES-048",
       "author_decision": "APPROVED",
-      "implementation": "OPEN",
-      "verification": "NOT_RUN"
+      "implementation": "APPLIED_SOURCE",
+      "verification": "REGRESSION_ADDED_NOT_RUN",
+      "paths": [
+        "web-training/trainers/spectra/app.js",
+        "web-training/trainers/spectra/index.html",
+        ".github/workflows/course-checks.yml",
+        "web-training/tests/les-regression.cjs"
+      ],
+      "remaining": "Node VM regression, full browser test and pedagogical pilot"
     },
     {
       "id": "LES-049",
       "author_decision": "APPROVED",
-      "implementation": "OPEN",
-      "verification": "NOT_RUN"
+      "implementation": "APPLIED_SOURCE",
+      "verification": "REGRESSION_ADDED_NOT_RUN",
+      "paths": [
+        "web-training/trainers/dossier/app.js",
+        "web-training/trainers/dossier/index.html",
+        ".github/workflows/course-checks.yml",
+        "web-training/tests/les-regression.cjs"
+      ],
+      "remaining": "Node VM regression, full browser test and pedagogical pilot"
     },
     {
       "id": "LES-050",

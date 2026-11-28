@@ -1,6 +1,7 @@
 'use strict';
 const KEY='chemistry-research-dossier-v1';
 const kinds=new Set(['measured','literature','calculated','simulation','hypothesis']);
+const reviewStatuses=new Set(['NOT_RUN','PASS','FAIL','BLOCKED','REVIEW_REQUIRED','REVIEW']);
 let state={schema_version:1,versions:[]};
 let unreadable=null;
 function validateMap(map){
@@ -17,17 +18,26 @@ function validateMap(map){
 function validateVersion(v){
   if(!v||typeof v.id!=='string'||!v.id.trim()||!kinds.has(v.kind)||typeof v.created_utc!=='string'||!Number.isFinite(Date.parse(v.created_utc)))throw Error('Неверный паспорт версии');
   for(const key of ['question','form','source','decision'])if(typeof v[key]!=='string'||!v[key].trim())throw Error('Заполните '+key);
-  validateMap(v.concept_map);return v;
+  validateMap(v.concept_map);
+  for(const key of ['scientific_review','declared_scientific_review'])if(v[key]!==undefined&&!reviewStatuses.has(v[key]))throw Error('Неизвестный статус проверки: '+key);
+  return v;
 }
 function load(value){
   if(!value||value.schema_version!==1||!Array.isArray(value.versions))throw Error('Неверная схема досье');
-  value.versions.forEach(validateVersion);
-  if(new Set(value.versions.map(v=>v.id)).size!==value.versions.length)throw Error('Повтор ID версии в импорте');
-  return value;
+  const versions=value.versions.map(v=>{
+    validateVersion(v);
+    const {scientific_review,declared_scientific_review,review_provenance,...rest}=v;
+    if(scientific_review&&scientific_review!=='NOT_RUN'&&declared_scientific_review&&scientific_review!==declared_scientific_review)throw Error('Конфликт заявленных статусов проверки');
+    const declared=declared_scientific_review??(scientific_review&&scientific_review!=='NOT_RUN'?scientific_review:null);
+    // Browser input never authenticates scientific review. Preserve the declaration separately.
+    return {...rest,scientific_review:'NOT_RUN',...(declared?{declared_scientific_review:declared,review_provenance:'UNVERIFIED_IMPORT'}:{})};
+  });
+  if(new Set(versions.map(v=>v.id)).size!==versions.length)throw Error('Повтор ID версии в импорте');
+  return {...value,versions};
 }
 function render(){
   const list=document.getElementById('history');list.replaceChildren();
-  for(const v of state.versions){const li=document.createElement('li');li.textContent=`${v.created_utc} · ${v.kind} · ${v.question} · ${v.decision}`;list.append(li);}
+  for(const v of state.versions){const li=document.createElement('li');li.textContent=`${v.created_utc} · ${v.kind} · ${v.question} · ${v.decision} · научная проверка: ${v.scientific_review}${v.declared_scientific_review?' (заявлено: '+v.declared_scientific_review+', не подтверждено)':''}`;list.append(li);}
 }
 try{const saved=localStorage.getItem(KEY);if(saved)state=load(JSON.parse(saved));}
 catch(error){unreadable=localStorage.getItem(KEY);document.getElementById('status').textContent='Сохранённые данные не перезаписаны. Экспортируйте оригинал перед восстановлением: '+error.message;}
@@ -36,7 +46,7 @@ document.getElementById('save').addEventListener('click',()=>{
     if(unreadable!==null)throw Error('Хранилище повреждено; экспортируйте оригинал. Запись заблокирована для сохранения данных.');
     const v={id:crypto.randomUUID(),created_utc:new Date().toISOString(),scientific_review:'NOT_RUN',
       ...Object.fromEntries(['question','form','kind','source','decision'].map(id=>[id,document.getElementById(id).value])),concept_map:JSON.parse(document.getElementById('map').value)};
-    validateVersion(v);const next={schema_version:1,versions:[...state.versions,v]};
+    validateVersion(v);const next=load({schema_version:1,versions:[...state.versions,v]});
     localStorage.setItem(KEY,JSON.stringify(next));state=next;render();document.getElementById('status').textContent='Добавлена версия '+v.id+'. Научное обоснование требует ручной оценки.';
   }catch(error){document.getElementById('status').textContent=error.message;}
 });
