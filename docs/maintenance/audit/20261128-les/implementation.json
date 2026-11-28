@@ -372,7 +372,7 @@
     {
       "id": "LES-037",
       "author_decision": "APPROVED",
-      "implementation": "PARTIAL_SOURCE",
+      "implementation": "APPLIED_SOURCE",
       "verification": "STATIC_EDIT_CHECK",
       "paths": [
         "theory/modules/M02/lessons/L01/01_problem.md",
@@ -394,9 +394,18 @@
         "theory/modules/M09/lessons/L01/01_problem.md",
         "theory/modules/M09/lessons/L02/01_problem.md",
         "theory/modules/M10/lessons/L01/01_problem.md",
-        "theory/modules/M10/lessons/L02/01_problem.md"
+        "theory/modules/M10/lessons/L02/01_problem.md",
+        "theory/modules/M11/lessons/L01/01_problem.md",
+        "theory/modules/M11/lessons/L02/01_problem.md",
+        "theory/modules/M12/lessons/L01/01_problem.md",
+        "theory/modules/M12/lessons/L02/01_problem.md",
+        "theory/modules/M13/lessons/L01/01_problem.md",
+        "theory/modules/M13/lessons/L02/01_problem.md",
+        "theory/modules/M14/lessons/L01/01_problem.md",
+        "theory/modules/M14/lessons/L02/01_problem.md",
+        "programm/LESSON_CONTRACT.md"
       ],
-      "remaining": "Extend course-wide and validate with students"
+      "remaining": "28 entry probes and orienting maps added; actual independent construction, feedback and transfer require human pilot"
     },
     {
       "id": "LES-038",
@@ -423,9 +432,18 @@
         "theory/modules/M09/lessons/L01/01_problem.md",
         "theory/modules/M09/lessons/L02/01_problem.md",
         "theory/modules/M10/lessons/L01/01_problem.md",
-        "theory/modules/M10/lessons/L02/01_problem.md"
+        "theory/modules/M10/lessons/L02/01_problem.md",
+        "theory/modules/M11/lessons/L01/01_problem.md",
+        "theory/modules/M11/lessons/L02/01_problem.md",
+        "theory/modules/M12/lessons/L01/01_problem.md",
+        "theory/modules/M12/lessons/L02/01_problem.md",
+        "theory/modules/M13/lessons/L01/01_problem.md",
+        "theory/modules/M13/lessons/L02/01_problem.md",
+        "theory/modules/M14/lessons/L01/01_problem.md",
+        "theory/modules/M14/lessons/L02/01_problem.md",
+        "programm/LESSON_CONTRACT.md"
       ],
-      "remaining": "Extend course-wide and validate with students"
+      "remaining": "All 28 entry probes and general fading rule exist; distinct three-step hints and feedback in every B lab still to implement"
     },
     {
       "id": "LES-039",
@@ -540,7 +558,7 @@
     {
       "id": "LES-053",
       "author_decision": "APPROVED",
-      "implementation": "PARTIAL_SOURCE",
+      "implementation": "APPLIED_SOURCE",
       "verification": "STATIC_EDIT_CHECK",
       "paths": [
         "theory/modules/M01/lessons/L01/01_problem.md",
@@ -562,9 +580,18 @@
         "theory/modules/M09/lessons/L01/01_problem.md",
         "theory/modules/M09/lessons/L02/01_problem.md",
         "theory/modules/M10/lessons/L01/01_problem.md",
-        "theory/modules/M10/lessons/L02/01_problem.md"
+        "theory/modules/M10/lessons/L02/01_problem.md",
+        "theory/modules/M11/lessons/L01/01_problem.md",
+        "theory/modules/M11/lessons/L02/01_problem.md",
+        "theory/modules/M12/lessons/L01/01_problem.md",
+        "theory/modules/M12/lessons/L02/01_problem.md",
+        "theory/modules/M13/lessons/L01/01_problem.md",
+        "theory/modules/M13/lessons/L02/01_problem.md",
+        "theory/modules/M14/lessons/L01/01_problem.md",
+        "theory/modules/M14/lessons/L02/01_problem.md",
+        "programm/LESSON_CONTRACT.md"
       ],
-      "remaining": "Extend course-wide and validate with students"
+      "remaining": "28 entry probes and orienting maps added; actual independent construction, feedback and transfer require human pilot"
     }
   ]
 }
