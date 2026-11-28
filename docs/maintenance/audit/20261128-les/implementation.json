@@ -492,7 +492,7 @@
     {
       "id": "LES-041",
       "author_decision": "APPROVED",
-      "implementation": "PARTIAL_SOURCE",
+      "implementation": "APPLIED_SOURCE",
       "verification": "STATIC_EDIT_AND_NOTEBOOK_ANCHOR_CHECK",
       "paths": [
         "practicuum/modules/M01/lessons/L02/steps/03_article_case.md",
@@ -514,9 +514,15 @@
         "practicuum/modules/M09/lessons/L02/steps/03_article_case.md",
         "practicuum/modules/M09/lessons/L02/Notebooks_cases/01_case.ipynb",
         "practicuum/modules/M10/lessons/L02/steps/03_article_case.md",
-        "practicuum/modules/M10/lessons/L02/Notebooks_cases/01_case.ipynb"
+        "practicuum/modules/M10/lessons/L02/Notebooks_cases/01_case.ipynb",
+        "practicuum/modules/M11/lessons/L02/steps/03_article_case.md",
+        "practicuum/modules/M11/lessons/L02/Notebooks_cases/01_case.ipynb",
+        "practicuum/modules/M13/lessons/L02/steps/03_article_case.md",
+        "practicuum/modules/M13/lessons/L02/Notebooks_cases/01_case.ipynb",
+        "practicuum/modules/M14/lessons/L02/steps/03_article_case.md",
+        "practicuum/modules/M14/lessons/L02/Notebooks_cases/01_case.ipynb"
       ],
-      "remaining": "M11, M13, M14 article cases; canonical build and scientific review"
+      "remaining": "13 added examples; M12 already has worked benchmark; canonical build and scientific review"
     },
     {
       "id": "LES-042",
