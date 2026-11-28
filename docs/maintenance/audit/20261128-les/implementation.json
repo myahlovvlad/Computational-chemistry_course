@@ -40,14 +40,24 @@
     {
       "id": "LES-004",
       "author_decision": "APPROVED",
-      "implementation": "OPEN",
-      "verification": "NOT_RUN"
+      "implementation": "APPLIED_SOURCE",
+      "verification": "STATIC_EDIT_AND_NOTEBOOK_ANCHOR_CHECK",
+      "paths": [
+        "practicuum/modules/M02/lessons/L02/steps/02_lab.md",
+        "practicuum/modules/M02/lessons/L02/Notebooks_labs/02_lab.ipynb"
+      ],
+      "remaining": "Canonical build and execution, human pedagogical validation"
     },
     {
       "id": "LES-005",
       "author_decision": "APPROVED",
-      "implementation": "OPEN",
-      "verification": "NOT_RUN"
+      "implementation": "APPLIED_SOURCE",
+      "verification": "STATIC_EDIT_AND_NOTEBOOK_ANCHOR_CHECK",
+      "paths": [
+        "practicuum/modules/M03/lessons/L01/steps/02_lab.md",
+        "practicuum/modules/M03/lessons/L01/Notebooks_labs/02_lab.ipynb"
+      ],
+      "remaining": "Canonical build and execution, human pedagogical validation"
     },
     {
       "id": "LES-006",
@@ -135,8 +145,13 @@
     {
       "id": "LES-014",
       "author_decision": "APPROVED",
-      "implementation": "OPEN",
-      "verification": "NOT_RUN"
+      "implementation": "APPLIED_SOURCE",
+      "verification": "STATIC_EDIT_AND_NOTEBOOK_ANCHOR_CHECK",
+      "paths": [
+        "practicuum/modules/M06/lessons/L01/steps/02_lab.md",
+        "practicuum/modules/M06/lessons/L01/Notebooks_labs/02_lab.ipynb"
+      ],
+      "remaining": "Canonical build and execution, human pedagogical validation"
     },
     {
       "id": "LES-015",
@@ -209,14 +224,24 @@
     {
       "id": "LES-022",
       "author_decision": "APPROVED",
-      "implementation": "OPEN",
-      "verification": "NOT_RUN"
+      "implementation": "APPLIED_SOURCE",
+      "verification": "STATIC_EDIT_AND_NOTEBOOK_ANCHOR_CHECK",
+      "paths": [
+        "practicuum/modules/M08/lessons/L02/steps/02_lab.md",
+        "practicuum/modules/M08/lessons/L02/Notebooks_labs/02_lab.ipynb"
+      ],
+      "remaining": "Canonical build and execution, human pedagogical validation"
     },
     {
       "id": "LES-023",
       "author_decision": "APPROVED",
-      "implementation": "OPEN",
-      "verification": "NOT_RUN"
+      "implementation": "APPLIED_SOURCE",
+      "verification": "STATIC_EDIT_AND_NOTEBOOK_ANCHOR_CHECK",
+      "paths": [
+        "practicuum/modules/M09/lessons/L01/steps/02_lab.md",
+        "practicuum/modules/M09/lessons/L01/Notebooks_labs/02_lab.ipynb"
+      ],
+      "remaining": "Canonical build and execution, human pedagogical validation"
     },
     {
       "id": "LES-024",
