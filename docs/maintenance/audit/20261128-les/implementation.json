@@ -1,0 +1,329 @@
+{
+  "baseline_revision": "dd7ca8d27bbcd7e3cdeb5945ca246c0938a692fd",
+  "approval": {
+    "date": "2026-11-28",
+    "source": "author chat instruction",
+    "scope": "all 53 proposed changes",
+    "decision": "APPROVED"
+  },
+  "records": [
+    {
+      "id": "LES-001",
+      "author_decision": "APPROVED",
+      "implementation": "OPEN",
+      "verification": "NOT_RUN"
+    },
+    {
+      "id": "LES-002",
+      "author_decision": "APPROVED",
+      "implementation": "OPEN",
+      "verification": "NOT_RUN"
+    },
+    {
+      "id": "LES-003",
+      "author_decision": "APPROVED",
+      "implementation": "OPEN",
+      "verification": "NOT_RUN"
+    },
+    {
+      "id": "LES-004",
+      "author_decision": "APPROVED",
+      "implementation": "OPEN",
+      "verification": "NOT_RUN"
+    },
+    {
+      "id": "LES-005",
+      "author_decision": "APPROVED",
+      "implementation": "OPEN",
+      "verification": "NOT_RUN"
+    },
+    {
+      "id": "LES-006",
+      "author_decision": "APPROVED",
+      "implementation": "OPEN",
+      "verification": "NOT_RUN"
+    },
+    {
+      "id": "LES-007",
+      "author_decision": "APPROVED",
+      "implementation": "OPEN",
+      "verification": "NOT_RUN"
+    },
+    {
+      "id": "LES-008",
+      "author_decision": "APPROVED",
+      "implementation": "OPEN",
+      "verification": "NOT_RUN"
+    },
+    {
+      "id": "LES-009",
+      "author_decision": "APPROVED",
+      "implementation": "OPEN",
+      "verification": "NOT_RUN"
+    },
+    {
+      "id": "LES-010",
+      "author_decision": "APPROVED",
+      "implementation": "OPEN",
+      "verification": "NOT_RUN"
+    },
+    {
+      "id": "LES-011",
+      "author_decision": "APPROVED",
+      "implementation": "OPEN",
+      "verification": "NOT_RUN"
+    },
+    {
+      "id": "LES-012",
+      "author_decision": "APPROVED",
+      "implementation": "OPEN",
+      "verification": "NOT_RUN"
+    },
+    {
+      "id": "LES-013",
+      "author_decision": "APPROVED",
+      "implementation": "OPEN",
+      "verification": "NOT_RUN"
+    },
+    {
+      "id": "LES-014",
+      "author_decision": "APPROVED",
+      "implementation": "OPEN",
+      "verification": "NOT_RUN"
+    },
+    {
+      "id": "LES-015",
+      "author_decision": "APPROVED",
+      "implementation": "OPEN",
+      "verification": "NOT_RUN"
+    },
+    {
+      "id": "LES-016",
+      "author_decision": "APPROVED",
+      "implementation": "OPEN",
+      "verification": "NOT_RUN"
+    },
+    {
+      "id": "LES-017",
+      "author_decision": "APPROVED",
+      "implementation": "OPEN",
+      "verification": "NOT_RUN"
+    },
+    {
+      "id": "LES-018",
+      "author_decision": "APPROVED",
+      "implementation": "OPEN",
+      "verification": "NOT_RUN"
+    },
+    {
+      "id": "LES-019",
+      "author_decision": "APPROVED",
+      "implementation": "OPEN",
+      "verification": "NOT_RUN"
+    },
+    {
+      "id": "LES-020",
+      "author_decision": "APPROVED",
+      "implementation": "OPEN",
+      "verification": "NOT_RUN"
+    },
+    {
+      "id": "LES-021",
+      "author_decision": "APPROVED",
+      "implementation": "OPEN",
+      "verification": "NOT_RUN"
+    },
+    {
+      "id": "LES-022",
+      "author_decision": "APPROVED",
+      "implementation": "OPEN",
+      "verification": "NOT_RUN"
+    },
+    {
+      "id": "LES-023",
+      "author_decision": "APPROVED",
+      "implementation": "OPEN",
+      "verification": "NOT_RUN"
+    },
+    {
+      "id": "LES-024",
+      "author_decision": "APPROVED",
+      "implementation": "OPEN",
+      "verification": "NOT_RUN"
+    },
+    {
+      "id": "LES-025",
+      "author_decision": "APPROVED",
+      "implementation": "OPEN",
+      "verification": "NOT_RUN"
+    },
+    {
+      "id": "LES-026",
+      "author_decision": "APPROVED",
+      "implementation": "OPEN",
+      "verification": "NOT_RUN"
+    },
+    {
+      "id": "LES-027",
+      "author_decision": "APPROVED",
+      "implementation": "OPEN",
+      "verification": "NOT_RUN"
+    },
+    {
+      "id": "LES-028",
+      "author_decision": "APPROVED",
+      "implementation": "OPEN",
+      "verification": "NOT_RUN"
+    },
+    {
+      "id": "LES-029",
+      "author_decision": "APPROVED",
+      "implementation": "OPEN",
+      "verification": "NOT_RUN"
+    },
+    {
+      "id": "LES-030",
+      "author_decision": "APPROVED",
+      "implementation": "OPEN",
+      "verification": "NOT_RUN"
+    },
+    {
+      "id": "LES-031",
+      "author_decision": "APPROVED",
+      "implementation": "OPEN",
+      "verification": "NOT_RUN"
+    },
+    {
+      "id": "LES-032",
+      "author_decision": "APPROVED",
+      "implementation": "OPEN",
+      "verification": "NOT_RUN"
+    },
+    {
+      "id": "LES-033",
+      "author_decision": "APPROVED",
+      "implementation": "OPEN",
+      "verification": "NOT_RUN"
+    },
+    {
+      "id": "LES-034",
+      "author_decision": "APPROVED",
+      "implementation": "OPEN",
+      "verification": "NOT_RUN"
+    },
+    {
+      "id": "LES-035",
+      "author_decision": "APPROVED",
+      "implementation": "OPEN",
+      "verification": "NOT_RUN"
+    },
+    {
+      "id": "LES-036",
+      "author_decision": "APPROVED",
+      "implementation": "OPEN",
+      "verification": "NOT_RUN"
+    },
+    {
+      "id": "LES-037",
+      "author_decision": "APPROVED",
+      "implementation": "OPEN",
+      "verification": "NOT_RUN"
+    },
+    {
+      "id": "LES-038",
+      "author_decision": "APPROVED",
+      "implementation": "OPEN",
+      "verification": "NOT_RUN"
+    },
+    {
+      "id": "LES-039",
+      "author_decision": "APPROVED",
+      "implementation": "OPEN",
+      "verification": "NOT_RUN"
+    },
+    {
+      "id": "LES-040",
+      "author_decision": "APPROVED",
+      "implementation": "OPEN",
+      "verification": "NOT_RUN"
+    },
+    {
+      "id": "LES-041",
+      "author_decision": "APPROVED",
+      "implementation": "OPEN",
+      "verification": "NOT_RUN"
+    },
+    {
+      "id": "LES-042",
+      "author_decision": "APPROVED",
+      "implementation": "OPEN",
+      "verification": "NOT_RUN"
+    },
+    {
+      "id": "LES-043",
+      "author_decision": "APPROVED",
+      "implementation": "OPEN",
+      "verification": "NOT_RUN"
+    },
+    {
+      "id": "LES-044",
+      "author_decision": "APPROVED",
+      "implementation": "OPEN",
+      "verification": "NOT_RUN"
+    },
+    {
+      "id": "LES-045",
+      "author_decision": "APPROVED",
+      "implementation": "OPEN",
+      "verification": "NOT_RUN"
+    },
+    {
+      "id": "LES-046",
+      "author_decision": "APPROVED",
+      "implementation": "OPEN",
+      "verification": "NOT_RUN"
+    },
+    {
+      "id": "LES-047",
+      "author_decision": "APPROVED",
+      "implementation": "OPEN",
+      "verification": "NOT_RUN"
+    },
+    {
+      "id": "LES-048",
+      "author_decision": "APPROVED",
+      "implementation": "OPEN",
+      "verification": "NOT_RUN"
+    },
+    {
+      "id": "LES-049",
+      "author_decision": "APPROVED",
+      "implementation": "OPEN",
+      "verification": "NOT_RUN"
+    },
+    {
+      "id": "LES-050",
+      "author_decision": "APPROVED",
+      "implementation": "OPEN",
+      "verification": "NOT_RUN"
+    },
+    {
+      "id": "LES-051",
+      "author_decision": "APPROVED",
+      "implementation": "OPEN",
+      "verification": "NOT_RUN"
+    },
+    {
+      "id": "LES-052",
+      "author_decision": "APPROVED",
+      "implementation": "OPEN",
+      "verification": "NOT_RUN"
+    },
+    {
+      "id": "LES-053",
+      "author_decision": "APPROVED",
+      "implementation": "OPEN",
+      "verification": "NOT_RUN"
+    }
+  ]
+}
