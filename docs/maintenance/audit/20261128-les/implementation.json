@@ -30,8 +30,12 @@
     {
       "id": "LES-003",
       "author_decision": "APPROVED",
-      "implementation": "OPEN",
-      "verification": "NOT_RUN"
+      "implementation": "APPLIED_SOURCE",
+      "verification": "STATIC_EDIT_CHECK",
+      "paths": [
+        "theory/modules/M02/lessons/L01/01_problem.md"
+      ],
+      "remaining": "CI and pedagogical validation as applicable"
     },
     {
       "id": "LES-004",
@@ -71,8 +75,12 @@
     {
       "id": "LES-008",
       "author_decision": "APPROVED",
-      "implementation": "OPEN",
-      "verification": "NOT_RUN"
+      "implementation": "TEACHING_CASE_APPLIED_RESEARCH_OPEN",
+      "verification": "STATIC_EDIT_CHECK",
+      "paths": [
+        "theory/modules/M04/lessons/L02/03_interpretation.md"
+      ],
+      "remaining": "Original research limitation remains open; independent evidence needed"
     },
     {
       "id": "LES-009",
@@ -133,20 +141,32 @@
     {
       "id": "LES-015",
       "author_decision": "APPROVED",
-      "implementation": "OPEN",
-      "verification": "NOT_RUN"
+      "implementation": "APPLIED_SOURCE",
+      "verification": "STATIC_EDIT_CHECK",
+      "paths": [
+        "theory/modules/M06/lessons/L02/02_model.md"
+      ],
+      "remaining": "CI and pedagogical validation as applicable"
     },
     {
       "id": "LES-016",
       "author_decision": "APPROVED",
-      "implementation": "OPEN",
-      "verification": "NOT_RUN"
+      "implementation": "TEACHING_CASE_APPLIED_RESEARCH_OPEN",
+      "verification": "STATIC_EDIT_CHECK",
+      "paths": [
+        "theory/modules/M06/lessons/L02/03_interpretation.md"
+      ],
+      "remaining": "Original research limitation remains open; independent evidence needed"
     },
     {
       "id": "LES-017",
       "author_decision": "APPROVED",
-      "implementation": "OPEN",
-      "verification": "NOT_RUN"
+      "implementation": "APPLIED_SOURCE",
+      "verification": "STATIC_EDIT_CHECK",
+      "paths": [
+        "theory/modules/M07/lessons/L01/02_model.md"
+      ],
+      "remaining": "CI and pedagogical validation as applicable"
     },
     {
       "id": "LES-018",
@@ -164,9 +184,10 @@
       "implementation": "APPLIED_SOURCE",
       "verification": "STATIC_EDIT_CHECK",
       "paths": [
-        "theory/modules/M07/lessons/L02/01_problem.md"
+        "theory/modules/M07/lessons/L02/01_problem.md",
+        "theory/modules/M07/lessons/L02/90_research_transition.md"
       ],
-      "remaining": "CI / dependent artifacts and pedagogical validation as applicable"
+      "remaining": "CI and pedagogical validation as applicable"
     },
     {
       "id": "LES-020",
@@ -200,8 +221,12 @@
     {
       "id": "LES-024",
       "author_decision": "APPROVED",
-      "implementation": "OPEN",
-      "verification": "NOT_RUN"
+      "implementation": "APPLIED_SOURCE",
+      "verification": "STATIC_EDIT_CHECK",
+      "paths": [
+        "theory/modules/M09/lessons/L02/02_model.md"
+      ],
+      "remaining": "CI and pedagogical validation as applicable"
     },
     {
       "id": "LES-025",
@@ -287,14 +312,22 @@
     {
       "id": "LES-036",
       "author_decision": "APPROVED",
-      "implementation": "OPEN",
-      "verification": "NOT_RUN"
+      "implementation": "APPLIED_SOURCE",
+      "verification": "STATIC_EDIT_CHECK",
+      "paths": [
+        "practicuum/modules/M14/lessons/L02/instructor/rubric.md"
+      ],
+      "remaining": "CI and pedagogical validation as applicable"
     },
     {
       "id": "LES-037",
       "author_decision": "APPROVED",
-      "implementation": "OPEN",
-      "verification": "NOT_RUN"
+      "implementation": "PARTIAL_SOURCE",
+      "verification": "STATIC_EDIT_CHECK",
+      "paths": [
+        "theory/modules/M02/lessons/L01/01_problem.md"
+      ],
+      "remaining": "Extend to remaining lessons and verify"
     },
     {
       "id": "LES-038",
@@ -305,14 +338,22 @@
     {
       "id": "LES-039",
       "author_decision": "APPROVED",
-      "implementation": "OPEN",
-      "verification": "NOT_RUN"
+      "implementation": "PARTIAL_SOURCE",
+      "verification": "STATIC_EDIT_CHECK",
+      "paths": [
+        "theory/modules/M01/lessons/L02/02_model.md"
+      ],
+      "remaining": "Extend to remaining lessons and verify"
     },
     {
       "id": "LES-040",
       "author_decision": "APPROVED",
-      "implementation": "OPEN",
-      "verification": "NOT_RUN"
+      "implementation": "PARTIAL_SOURCE",
+      "verification": "STATIC_EDIT_CHECK",
+      "paths": [
+        "theory/modules/M07/lessons/L02/03_interpretation.md"
+      ],
+      "remaining": "Extend to remaining lessons and verify"
     },
     {
       "id": "LES-041",
