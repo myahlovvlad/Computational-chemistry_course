@@ -207,8 +207,12 @@
     {
       "id": "LES-020",
       "author_decision": "APPROVED",
-      "implementation": "OPEN",
-      "verification": "NOT_RUN"
+      "implementation": "RESEARCH_GATE_OPEN",
+      "verification": "NOT_RUN",
+      "paths": [
+        "docs/maintenance/audit/20261128-les/release-gates.md"
+      ],
+      "remaining": "Independent scientific execution and evidence, no status promotion"
     },
     {
       "id": "LES-021",
@@ -280,14 +284,22 @@
     {
       "id": "LES-027",
       "author_decision": "APPROVED",
-      "implementation": "OPEN",
-      "verification": "NOT_RUN"
+      "implementation": "RESEARCH_GATE_OPEN",
+      "verification": "NOT_RUN",
+      "paths": [
+        "docs/maintenance/audit/20261128-les/release-gates.md"
+      ],
+      "remaining": "Independent scientific execution and evidence, no status promotion"
     },
     {
       "id": "LES-028",
       "author_decision": "APPROVED",
-      "implementation": "OPEN",
-      "verification": "NOT_RUN"
+      "implementation": "RESEARCH_GATE_OPEN",
+      "verification": "NOT_RUN",
+      "paths": [
+        "docs/maintenance/audit/20261128-les/release-gates.md"
+      ],
+      "remaining": "Independent scientific execution and evidence, no status promotion"
     },
     {
       "id": "LES-029",
@@ -303,8 +315,12 @@
     {
       "id": "LES-030",
       "author_decision": "APPROVED",
-      "implementation": "OPEN",
-      "verification": "NOT_RUN"
+      "implementation": "RESEARCH_GATE_OPEN",
+      "verification": "NOT_RUN",
+      "paths": [
+        "docs/maintenance/audit/20261128-les/release-gates.md"
+      ],
+      "remaining": "Independent scientific execution and evidence, no status promotion"
     },
     {
       "id": "LES-031",
@@ -547,20 +563,32 @@
     {
       "id": "LES-044",
       "author_decision": "APPROVED",
-      "implementation": "OPEN",
-      "verification": "NOT_RUN"
+      "implementation": "EXTERNAL_VALIDATION_OPEN",
+      "verification": "NOT_RUN",
+      "paths": [
+        "docs/maintenance/audit/20261128-les/release-gates.md"
+      ],
+      "remaining": "Platform access, learners or independent reviewers required"
     },
     {
       "id": "LES-045",
       "author_decision": "APPROVED",
-      "implementation": "OPEN",
-      "verification": "NOT_RUN"
+      "implementation": "EXTERNAL_VALIDATION_OPEN",
+      "verification": "NOT_RUN",
+      "paths": [
+        "docs/maintenance/audit/20261128-les/release-gates.md"
+      ],
+      "remaining": "Platform access, learners or independent reviewers required"
     },
     {
       "id": "LES-046",
       "author_decision": "APPROVED",
-      "implementation": "OPEN",
-      "verification": "NOT_RUN"
+      "implementation": "PARTIAL_SOURCE",
+      "verification": "STATIC_DIFF_CHECK",
+      "paths": [
+        "docs/maintenance/audit/20261128-les/source-provenance.json"
+      ],
+      "remaining": "Historical status report not overwritten; reconcile final CI outputs and evidence SHA before promotion"
     },
     {
       "id": "LES-047",
@@ -576,45 +604,62 @@
       "id": "LES-048",
       "author_decision": "APPROVED",
       "implementation": "APPLIED_SOURCE",
-      "verification": "REGRESSION_ADDED_NOT_RUN",
+      "verification": "REGRESSION_PASS_PRIOR_COMMIT",
       "paths": [
         "web-training/trainers/spectra/app.js",
         "web-training/trainers/spectra/index.html",
         ".github/workflows/course-checks.yml",
         "web-training/tests/les-regression.cjs"
       ],
-      "remaining": "Node VM regression, full browser test and pedagogical pilot"
+      "remaining": "Final revision CI and full browser/pedagogical checks",
+      "evidence_run": "https://github.com/myahlovvlad/Computational-chemistry_course/actions/runs/46158853551",
+      "evidence_revision": "4ebdac019967d02b1da3d884f768cad361ffa52e"
     },
     {
       "id": "LES-049",
       "author_decision": "APPROVED",
       "implementation": "APPLIED_SOURCE",
-      "verification": "REGRESSION_ADDED_NOT_RUN",
+      "verification": "REGRESSION_PASS_PRIOR_COMMIT",
       "paths": [
         "web-training/trainers/dossier/app.js",
         "web-training/trainers/dossier/index.html",
         ".github/workflows/course-checks.yml",
         "web-training/tests/les-regression.cjs"
       ],
-      "remaining": "Node VM regression, full browser test and pedagogical pilot"
+      "remaining": "Final revision CI and full browser/pedagogical checks",
+      "evidence_run": "https://github.com/myahlovvlad/Computational-chemistry_course/actions/runs/46158853551",
+      "evidence_revision": "4ebdac019967d02b1da3d884f768cad361ffa52e"
     },
     {
       "id": "LES-050",
       "author_decision": "APPROVED",
-      "implementation": "OPEN",
-      "verification": "NOT_RUN"
+      "implementation": "PARTIAL_SOURCE",
+      "verification": "STATIC_EDIT_CHECK",
+      "paths": [
+        "theory/glossary.md"
+      ],
+      "remaining": "28 lesson term index and definitions added; first-use review and learner validation pending"
     },
     {
       "id": "LES-051",
       "author_decision": "APPROVED",
-      "implementation": "OPEN",
-      "verification": "NOT_RUN"
+      "implementation": "EXTERNAL_VALIDATION_OPEN",
+      "verification": "NOT_RUN",
+      "paths": [
+        "docs/maintenance/audit/20261128-les/release-gates.md"
+      ],
+      "remaining": "Platform access, learners or independent reviewers required"
     },
     {
       "id": "LES-052",
       "author_decision": "APPROVED",
-      "implementation": "OPEN",
-      "verification": "NOT_RUN"
+      "implementation": "VALIDATION_IN_PROGRESS",
+      "verification": "CI_NOT_COMPLETE",
+      "paths": [
+        "docs/maintenance/audit/20261128-les/release-gates.md"
+      ],
+      "remaining": "Final revision CI, independent B answers and live Stepik",
+      "evidence_run": "https://github.com/myahlovvlad/Computational-chemistry_course/actions/runs/46159501705"
     },
     {
       "id": "LES-053",

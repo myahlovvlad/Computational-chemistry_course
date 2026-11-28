@@ -1,0 +1,842 @@
+{
+  "baseline": "dd7ca8d27bbcd7e3cdeb5945ca246c0938a692fd",
+  "reviewed_revision": "4ad742af0599e51746a71c702293b33dd1780b75",
+  "scope": "diff at fixed revision; original execution labels are historical until new CI evidence is bound",
+  "files": 130,
+  "notebooks": 22,
+  "protected_files_changed": 0,
+  "lessons": [
+    {
+      "id": "M01-L01",
+      "declared_execution_status": "PASS",
+      "scientific_review": "NOT_RUN",
+      "student_pilot": "NOT_RUN",
+      "current_revision_execution_status": "NOT_RUN_OR_PENDING_CI",
+      "changed_files": [
+        {
+          "path": "theory/modules/M01/lessons/L01/01_problem.md",
+          "sha": "c4a8de58f17708a67048dd5d44684ac593640eb2",
+          "status": "modified"
+        }
+      ]
+    },
+    {
+      "id": "M01-L02",
+      "declared_execution_status": "NOT_RUN",
+      "scientific_review": "NOT_RUN",
+      "student_pilot": "NOT_RUN",
+      "current_revision_execution_status": "NOT_RUN_OR_PENDING_CI",
+      "changed_files": [
+        {
+          "path": "practicuum/modules/M01/lessons/L02/Notebooks_cases/01_case.ipynb",
+          "sha": "460afba2a6e22ef6f1520aab64b6e613bff8d0da",
+          "status": "modified"
+        },
+        {
+          "path": "practicuum/modules/M01/lessons/L02/steps/03_article_case.md",
+          "sha": "6ce45afa8fb492a58f69b1d054d11dbbcd5bae2b",
+          "status": "modified"
+        },
+        {
+          "path": "theory/modules/M01/lessons/L02/01_problem.md",
+          "sha": "8f26afc7cc14fbe9f3822806ed9bc05b4701d54b",
+          "status": "modified"
+        },
+        {
+          "path": "theory/modules/M01/lessons/L02/02_model.md",
+          "sha": "aab542aa768da99e320ee87f93b36a4685554710",
+          "status": "modified"
+        },
+        {
+          "path": "theory/modules/M01/lessons/L02/03_interpretation.md",
+          "sha": "02b88671bb2fd0b982bece9f3a04640d7ea0deba",
+          "status": "modified"
+        }
+      ]
+    },
+    {
+      "id": "M02-L01",
+      "declared_execution_status": "NOT_RUN",
+      "scientific_review": "NOT_RUN",
+      "student_pilot": "NOT_RUN",
+      "current_revision_execution_status": "NOT_RUN_OR_PENDING_CI",
+      "changed_files": [
+        {
+          "path": "theory/modules/M02/lessons/L01/01_problem.md",
+          "sha": "c25ca045223c3e736827fbfae8a082ad4c6ab233",
+          "status": "modified"
+        },
+        {
+          "path": "theory/modules/M02/lessons/L01/02_model.md",
+          "sha": "8070db1e209e1f159696cab9acd76c82c8a862a3",
+          "status": "modified"
+        },
+        {
+          "path": "theory/modules/M02/lessons/L01/03_interpretation.md",
+          "sha": "24a46f2c3cfa190b4cd74d48f79c024a9552450d",
+          "status": "modified"
+        }
+      ]
+    },
+    {
+      "id": "M02-L02",
+      "declared_execution_status": "NOT_RUN",
+      "scientific_review": "NOT_RUN",
+      "student_pilot": "NOT_RUN",
+      "current_revision_execution_status": "NOT_RUN_OR_PENDING_CI",
+      "changed_files": [
+        {
+          "path": "practicuum/modules/M02/lessons/L02/Notebooks_cases/01_case.ipynb",
+          "sha": "72983e482c199ba5dab9686dcc28380867a48ea6",
+          "status": "modified"
+        },
+        {
+          "path": "practicuum/modules/M02/lessons/L02/Notebooks_labs/02_lab.ipynb",
+          "sha": "3b641f41aea69864f485abdff8ea99b6ead23a22",
+          "status": "modified"
+        },
+        {
+          "path": "practicuum/modules/M02/lessons/L02/steps/02_lab.md",
+          "sha": "dc2d2a3e108d85a8dbc895433813d278b1a8ef0f",
+          "status": "modified"
+        },
+        {
+          "path": "practicuum/modules/M02/lessons/L02/steps/03_article_case.md",
+          "sha": "59c52aa3cb67284a84d3e0c5a7d27d1144578fe5",
+          "status": "modified"
+        },
+        {
+          "path": "theory/modules/M02/lessons/L02/01_problem.md",
+          "sha": "895389ab76c73d36074e82162768192f07079428",
+          "status": "modified"
+        },
+        {
+          "path": "theory/modules/M02/lessons/L02/02_model.md",
+          "sha": "e42eaf2718736ec44a41e31ae7735710e65c8744",
+          "status": "modified"
+        },
+        {
+          "path": "theory/modules/M02/lessons/L02/03_interpretation.md",
+          "sha": "b1042487a5356e10b870bb24fd6450e342c3eb78",
+          "status": "modified"
+        }
+      ]
+    },
+    {
+      "id": "M03-L01",
+      "declared_execution_status": "PASS",
+      "scientific_review": "NOT_RUN",
+      "student_pilot": "NOT_RUN",
+      "current_revision_execution_status": "NOT_RUN_OR_PENDING_CI",
+      "changed_files": [
+        {
+          "path": "practicuum/modules/M03/lessons/L01/Notebooks_labs/02_lab.ipynb",
+          "sha": "c4db5bf23a07f675ba7d9db13a47df2c2d9eab01",
+          "status": "modified"
+        },
+        {
+          "path": "practicuum/modules/M03/lessons/L01/steps/02_lab.md",
+          "sha": "542e581005f4929ded4884eb69f35f0f2834cb1e",
+          "status": "modified"
+        },
+        {
+          "path": "theory/modules/M03/lessons/L01/01_problem.md",
+          "sha": "7148e8457397eadbcba21a64add5327b82dcefd2",
+          "status": "modified"
+        },
+        {
+          "path": "theory/modules/M03/lessons/L01/90_research_transition.md",
+          "sha": "6867e3d7fa0995dae7e09048c7ffa220341dd4ff",
+          "status": "modified"
+        }
+      ]
+    },
+    {
+      "id": "M03-L02",
+      "declared_execution_status": "PASS",
+      "scientific_review": "NOT_RUN",
+      "student_pilot": "NOT_RUN",
+      "current_revision_execution_status": "NOT_RUN_OR_PENDING_CI",
+      "changed_files": [
+        {
+          "path": "practicuum/modules/M03/lessons/L02/Notebooks_cases/01_case.ipynb",
+          "sha": "eaa609d823bb0e296e12a918e62d7a723d110f05",
+          "status": "modified"
+        },
+        {
+          "path": "practicuum/modules/M03/lessons/L02/steps/03_article_case.md",
+          "sha": "9ce177c98aedafd263b7168b7d8a85e35e8ce101",
+          "status": "modified"
+        },
+        {
+          "path": "theory/modules/M03/lessons/L02/01_problem.md",
+          "sha": "cbbb2d952f019e7974281e988796edcd038c9542",
+          "status": "modified"
+        }
+      ]
+    },
+    {
+      "id": "M04-L01",
+      "declared_execution_status": "NOT_RUN",
+      "scientific_review": "NOT_RUN",
+      "student_pilot": "NOT_RUN",
+      "current_revision_execution_status": "NOT_RUN_OR_PENDING_CI",
+      "changed_files": [
+        {
+          "path": "theory/modules/M04/lessons/L01/01_problem.md",
+          "sha": "c9ba715c4b69bba182eb3744ac2e80919a6137d8",
+          "status": "modified"
+        },
+        {
+          "path": "theory/modules/M04/lessons/L01/90_research_transition.md",
+          "sha": "85ece9ff3762939d8f7355551e5b03b9f98f2d27",
+          "status": "modified"
+        }
+      ]
+    },
+    {
+      "id": "M04-L02",
+      "declared_execution_status": "NOT_RUN",
+      "scientific_review": "NOT_RUN",
+      "student_pilot": "NOT_RUN",
+      "current_revision_execution_status": "NOT_RUN_OR_PENDING_CI",
+      "changed_files": [
+        {
+          "path": "practicuum/modules/M04/lessons/L02/Notebooks_cases/01_case.ipynb",
+          "sha": "1660d7abbf1677a5dcabfa7d6e75b3142992595c",
+          "status": "modified"
+        },
+        {
+          "path": "practicuum/modules/M04/lessons/L02/steps/03_article_case.md",
+          "sha": "35ef62c8054ba5e6853230a71844136800fc334f",
+          "status": "modified"
+        },
+        {
+          "path": "theory/modules/M04/lessons/L02/01_problem.md",
+          "sha": "f88eb099682309faf9ffca9e88c369c7d60486a2",
+          "status": "modified"
+        },
+        {
+          "path": "theory/modules/M04/lessons/L02/03_interpretation.md",
+          "sha": "83e75e5b19acb18cba2f6f5bf4b9a9e75545af18",
+          "status": "modified"
+        },
+        {
+          "path": "theory/modules/M04/lessons/L02/90_research_transition.md",
+          "sha": "9401d2e2759042c7ea4cb625ca02f67acf5dfa03",
+          "status": "modified"
+        }
+      ]
+    },
+    {
+      "id": "M05-L01",
+      "declared_execution_status": "NOT_RUN",
+      "scientific_review": "NOT_RUN",
+      "student_pilot": "NOT_RUN",
+      "current_revision_execution_status": "NOT_RUN_OR_PENDING_CI",
+      "changed_files": [
+        {
+          "path": "theory/modules/M05/lessons/L01/01_problem.md",
+          "sha": "de05e562f16b772b4bb56c59de830b9582e6ac0e",
+          "status": "modified"
+        },
+        {
+          "path": "theory/modules/M05/lessons/L01/02_model.md",
+          "sha": "ecbe05f034f156460274eda294f8a77f8e3fe431",
+          "status": "modified"
+        },
+        {
+          "path": "theory/modules/M05/lessons/L01/03_interpretation.md",
+          "sha": "2b02c8b3146e0a6e536b55e6d5c517ce14f789e5",
+          "status": "modified"
+        },
+        {
+          "path": "theory/modules/M05/lessons/L01/90_research_transition.md",
+          "sha": "33f8b074cb9fd8b310abdd2b20528bdf077bd415",
+          "status": "modified"
+        }
+      ]
+    },
+    {
+      "id": "M05-L02",
+      "declared_execution_status": "NOT_RUN",
+      "scientific_review": "NOT_RUN",
+      "student_pilot": "NOT_RUN",
+      "current_revision_execution_status": "NOT_RUN_OR_PENDING_CI",
+      "changed_files": [
+        {
+          "path": "practicuum/modules/M05/lessons/L02/Notebooks_cases/01_case.ipynb",
+          "sha": "efa6baba2c0c9ddd46da8ee056b2a211307ff3c6",
+          "status": "modified"
+        },
+        {
+          "path": "practicuum/modules/M05/lessons/L02/steps/03_article_case.md",
+          "sha": "069952be794ef77b8ce77277b0884a0a466701ec",
+          "status": "modified"
+        },
+        {
+          "path": "theory/modules/M05/lessons/L02/01_problem.md",
+          "sha": "f316bc02e20791ca669556f986d2569837c5e98b",
+          "status": "modified"
+        },
+        {
+          "path": "theory/modules/M05/lessons/L02/02_model.md",
+          "sha": "3eca1b6205117f28332b42af8c30665a9a269683",
+          "status": "modified"
+        },
+        {
+          "path": "theory/modules/M05/lessons/L02/03_interpretation.md",
+          "sha": "7cfafe5c2756ffd86fc09b5402a3d7383246e0f3",
+          "status": "modified"
+        },
+        {
+          "path": "theory/modules/M05/lessons/L02/90_research_transition.md",
+          "sha": "7553e69924d4bb41b44532fc931e50df38f00d7e",
+          "status": "modified"
+        }
+      ]
+    },
+    {
+      "id": "M06-L01",
+      "declared_execution_status": "NOT_RUN",
+      "scientific_review": "NOT_RUN",
+      "student_pilot": "NOT_RUN",
+      "current_revision_execution_status": "NOT_RUN_OR_PENDING_CI",
+      "changed_files": [
+        {
+          "path": "practicuum/modules/M06/lessons/L01/Notebooks_labs/02_lab.ipynb",
+          "sha": "18cbef5bb088f05f8b667bbac6d647e79c045e96",
+          "status": "modified"
+        },
+        {
+          "path": "practicuum/modules/M06/lessons/L01/steps/02_lab.md",
+          "sha": "c3bdab0762d87e64f79e6d1ec8a32e28af59c42d",
+          "status": "modified"
+        },
+        {
+          "path": "theory/modules/M06/lessons/L01/01_problem.md",
+          "sha": "06a8bb07c8d218a7af9b0b5f43d5240da2e3f609",
+          "status": "modified"
+        }
+      ]
+    },
+    {
+      "id": "M06-L02",
+      "declared_execution_status": "NOT_RUN",
+      "scientific_review": "NOT_RUN",
+      "student_pilot": "NOT_RUN",
+      "current_revision_execution_status": "NOT_RUN_OR_PENDING_CI",
+      "changed_files": [
+        {
+          "path": "practicuum/modules/M06/lessons/L02/Notebooks_cases/01_case.ipynb",
+          "sha": "7a7782bc60e9a4d0c8eef93b7d72e26f58882185",
+          "status": "modified"
+        },
+        {
+          "path": "practicuum/modules/M06/lessons/L02/steps/03_article_case.md",
+          "sha": "6b391a7ddae83ec0ca3068bd00e5491ea6aed5fd",
+          "status": "modified"
+        },
+        {
+          "path": "theory/modules/M06/lessons/L02/01_problem.md",
+          "sha": "27b14f254a7fd057825826f040607655c23a2c9a",
+          "status": "modified"
+        },
+        {
+          "path": "theory/modules/M06/lessons/L02/02_model.md",
+          "sha": "a1d5231273c8d0871f97cbbe7dacf18671687fdc",
+          "status": "modified"
+        },
+        {
+          "path": "theory/modules/M06/lessons/L02/03_interpretation.md",
+          "sha": "d2303748cee80339cb682bad6b7c75ae4d4bc652",
+          "status": "modified"
+        }
+      ]
+    },
+    {
+      "id": "M07-L01",
+      "declared_execution_status": "NOT_RUN",
+      "scientific_review": "NOT_RUN",
+      "student_pilot": "NOT_RUN",
+      "current_revision_execution_status": "NOT_RUN_OR_PENDING_CI",
+      "changed_files": [
+        {
+          "path": "theory/modules/M07/lessons/L01/01_problem.md",
+          "sha": "991c4343157bc8155053ddf1715b9258784a572e",
+          "status": "modified"
+        },
+        {
+          "path": "theory/modules/M07/lessons/L01/02_model.md",
+          "sha": "4d2fd308434bacdf600a89002c6879f6d2eac8fb",
+          "status": "modified"
+        },
+        {
+          "path": "theory/modules/M07/lessons/L01/03_interpretation.md",
+          "sha": "f83da4975832e85a0b0e23f5271c4946ea163276",
+          "status": "modified"
+        },
+        {
+          "path": "theory/modules/M07/lessons/L01/90_research_transition.md",
+          "sha": "e5210ebb1bbfe2cbf67c2f88b8859ba979134541",
+          "status": "modified"
+        }
+      ]
+    },
+    {
+      "id": "M07-L02",
+      "declared_execution_status": "NOT_RUN",
+      "scientific_review": "NOT_RUN",
+      "student_pilot": "NOT_RUN",
+      "current_revision_execution_status": "NOT_RUN_OR_PENDING_CI",
+      "changed_files": [
+        {
+          "path": "practicuum/modules/M07/lessons/L02/Notebooks_cases/01_case.ipynb",
+          "sha": "6e7c0b515d431539f01f4b20fc670c2838b8d918",
+          "status": "modified"
+        },
+        {
+          "path": "practicuum/modules/M07/lessons/L02/steps/03_article_case.md",
+          "sha": "99f1fd38c9f7940e0428ad04b91b003b3234ee32",
+          "status": "modified"
+        },
+        {
+          "path": "theory/modules/M07/lessons/L02/01_problem.md",
+          "sha": "f1e698b9fc392df35adb54208c2eb84c5b269218",
+          "status": "modified"
+        },
+        {
+          "path": "theory/modules/M07/lessons/L02/02_model.md",
+          "sha": "5e6cc3cb32ef663b967d0b72e1c97d11ad4b934e",
+          "status": "modified"
+        },
+        {
+          "path": "theory/modules/M07/lessons/L02/03_interpretation.md",
+          "sha": "971199a4c8629dceeb8c94a0eae27a2f3d76388b",
+          "status": "modified"
+        },
+        {
+          "path": "theory/modules/M07/lessons/L02/90_research_transition.md",
+          "sha": "d83a597932d30d09dbc35e15cf0f163b24dba294",
+          "status": "modified"
+        }
+      ]
+    },
+    {
+      "id": "M08-L01",
+      "declared_execution_status": "NOT_RUN",
+      "scientific_review": "NOT_RUN",
+      "student_pilot": "NOT_RUN",
+      "current_revision_execution_status": "NOT_RUN_OR_PENDING_CI",
+      "changed_files": [
+        {
+          "path": "theory/modules/M08/lessons/L01/01_problem.md",
+          "sha": "f0855092d73714f3c0bf4bef8647725f951bf50a",
+          "status": "modified"
+        },
+        {
+          "path": "theory/modules/M08/lessons/L01/02_model.md",
+          "sha": "08d5fadd4100d1483a61290345a1005dff3d7058",
+          "status": "modified"
+        },
+        {
+          "path": "theory/modules/M08/lessons/L01/03_interpretation.md",
+          "sha": "c6d8647f256f3e27d17ddb34f3bfb657e23d3e44",
+          "status": "modified"
+        },
+        {
+          "path": "theory/modules/M08/lessons/L01/90_research_transition.md",
+          "sha": "2bcff8113a88bce3cdad1a9b7f3b5e286a2784da",
+          "status": "modified"
+        }
+      ]
+    },
+    {
+      "id": "M08-L02",
+      "declared_execution_status": "NOT_RUN",
+      "scientific_review": "NOT_RUN",
+      "student_pilot": "NOT_RUN",
+      "current_revision_execution_status": "NOT_RUN_OR_PENDING_CI",
+      "changed_files": [
+        {
+          "path": "practicuum/modules/M08/lessons/L02/Notebooks_cases/01_case.ipynb",
+          "sha": "e8acbf97a87e4f33835f75d760ddf19bcb894d5a",
+          "status": "modified"
+        },
+        {
+          "path": "practicuum/modules/M08/lessons/L02/Notebooks_labs/02_lab.ipynb",
+          "sha": "9e0829eba60ded180440dfa5660349af4bca3063",
+          "status": "modified"
+        },
+        {
+          "path": "practicuum/modules/M08/lessons/L02/steps/02_lab.md",
+          "sha": "2a68e6ca78904bb8738c291440edf7681fc99728",
+          "status": "modified"
+        },
+        {
+          "path": "practicuum/modules/M08/lessons/L02/steps/03_article_case.md",
+          "sha": "d582a5245802e6e8c96fd82bc42b894e448f64e2",
+          "status": "modified"
+        },
+        {
+          "path": "theory/modules/M08/lessons/L02/01_problem.md",
+          "sha": "e75f47588d41a68334356fba89758d46ab62bb1e",
+          "status": "modified"
+        },
+        {
+          "path": "theory/modules/M08/lessons/L02/02_model.md",
+          "sha": "b5c8ae7cc1000a46fa1ef2449f392bea333a1275",
+          "status": "modified"
+        },
+        {
+          "path": "theory/modules/M08/lessons/L02/03_interpretation.md",
+          "sha": "4ca69d636e6bbb72357958672385dbc15a94698b",
+          "status": "modified"
+        }
+      ]
+    },
+    {
+      "id": "M09-L01",
+      "declared_execution_status": "NOT_RUN",
+      "scientific_review": "NOT_RUN",
+      "student_pilot": "NOT_RUN",
+      "current_revision_execution_status": "NOT_RUN_OR_PENDING_CI",
+      "changed_files": [
+        {
+          "path": "practicuum/modules/M09/lessons/L01/Notebooks_labs/02_lab.ipynb",
+          "sha": "94c457755c8a4f935d39640e3db05984a3ed9c92",
+          "status": "modified"
+        },
+        {
+          "path": "practicuum/modules/M09/lessons/L01/steps/02_lab.md",
+          "sha": "dd9b74697526e18a20e66b7f23130bf57f8d41a3",
+          "status": "modified"
+        },
+        {
+          "path": "theory/modules/M09/lessons/L01/01_problem.md",
+          "sha": "ec8f89b54fcaa7d5602d74ab1ab6dbd6f66c612c",
+          "status": "modified"
+        }
+      ]
+    },
+    {
+      "id": "M09-L02",
+      "declared_execution_status": "NOT_RUN",
+      "scientific_review": "NOT_RUN",
+      "student_pilot": "NOT_RUN",
+      "current_revision_execution_status": "NOT_RUN_OR_PENDING_CI",
+      "changed_files": [
+        {
+          "path": "practicuum/modules/M09/lessons/L02/Notebooks_cases/01_case.ipynb",
+          "sha": "6ded0e41c7b4adaca2a84e95b2b22cebfa6f1fb1",
+          "status": "modified"
+        },
+        {
+          "path": "practicuum/modules/M09/lessons/L02/steps/03_article_case.md",
+          "sha": "962005fdcd7e7ddbbf88dfbb25ed0c61c7e25574",
+          "status": "modified"
+        },
+        {
+          "path": "theory/modules/M09/lessons/L02/01_problem.md",
+          "sha": "d9a6439efc891deb51b744430618e2457b9b8936",
+          "status": "modified"
+        },
+        {
+          "path": "theory/modules/M09/lessons/L02/02_model.md",
+          "sha": "5a3690f0335f6211b8b96bf0095764896ef21a84",
+          "status": "modified"
+        }
+      ]
+    },
+    {
+      "id": "M10-L01",
+      "declared_execution_status": "NOT_RUN",
+      "scientific_review": "NOT_RUN",
+      "student_pilot": "NOT_RUN",
+      "current_revision_execution_status": "NOT_RUN_OR_PENDING_CI",
+      "changed_files": [
+        {
+          "path": "theory/modules/M10/lessons/L01/01_problem.md",
+          "sha": "182cd236183d722ca0acf82a6bdc7c51f8a79673",
+          "status": "modified"
+        },
+        {
+          "path": "theory/modules/M10/lessons/L01/90_research_transition.md",
+          "sha": "3039c7f2f96591952f10982e2e14b24f7e29d0cd",
+          "status": "modified"
+        }
+      ]
+    },
+    {
+      "id": "M10-L02",
+      "declared_execution_status": "NOT_RUN",
+      "scientific_review": "NOT_RUN",
+      "student_pilot": "NOT_RUN",
+      "current_revision_execution_status": "NOT_RUN_OR_PENDING_CI",
+      "changed_files": [
+        {
+          "path": "practicuum/modules/M10/lessons/L02/Notebooks_cases/01_case.ipynb",
+          "sha": "51249caefa78a08377f0a95cc0af2bd7bc944495",
+          "status": "modified"
+        },
+        {
+          "path": "practicuum/modules/M10/lessons/L02/Notebooks_labs/02_lab.ipynb",
+          "sha": "b4a5a47a835b6ac47d8028f91af581181bb87d8a",
+          "status": "modified"
+        },
+        {
+          "path": "practicuum/modules/M10/lessons/L02/steps/02_lab.md",
+          "sha": "13b786cb8e64bf0654f8ecd7bc2a87c44e056f45",
+          "status": "modified"
+        },
+        {
+          "path": "practicuum/modules/M10/lessons/L02/steps/03_article_case.md",
+          "sha": "1607c31de774612ac7bfb8476edcd88c4719ca07",
+          "status": "modified"
+        },
+        {
+          "path": "theory/modules/M10/lessons/L02/01_problem.md",
+          "sha": "7c35387eaeba27698b8053a384eff9a2717d9989",
+          "status": "modified"
+        },
+        {
+          "path": "theory/modules/M10/lessons/L02/90_research_transition.md",
+          "sha": "5f9ae9c7f41497fa72f9a3fe54909a2dce75986a",
+          "status": "modified"
+        }
+      ]
+    },
+    {
+      "id": "M11-L01",
+      "declared_execution_status": "NOT_RUN",
+      "scientific_review": "NOT_RUN",
+      "student_pilot": "NOT_RUN",
+      "current_revision_execution_status": "NOT_RUN_OR_PENDING_CI",
+      "changed_files": [
+        {
+          "path": "theory/modules/M11/lessons/L01/01_problem.md",
+          "sha": "39a6e2d3389d27f8cdfa00105ab50d766dcc1a3b",
+          "status": "modified"
+        }
+      ]
+    },
+    {
+      "id": "M11-L02",
+      "declared_execution_status": "NOT_RUN",
+      "scientific_review": "NOT_RUN",
+      "student_pilot": "NOT_RUN",
+      "current_revision_execution_status": "NOT_RUN_OR_PENDING_CI",
+      "changed_files": [
+        {
+          "path": "practicuum/modules/M11/lessons/L02/Notebooks_cases/01_case.ipynb",
+          "sha": "3c7239028e7d8abd54d28e0be9c080c93f89e126",
+          "status": "modified"
+        },
+        {
+          "path": "practicuum/modules/M11/lessons/L02/steps/01_case.md",
+          "sha": "ea0853cc6fe5f27f644dfaeeab47179ae9c7885f",
+          "status": "modified"
+        },
+        {
+          "path": "practicuum/modules/M11/lessons/L02/steps/03_article_case.md",
+          "sha": "8d3f97457cf7dbefe6e9b10c03a2fe9a04ced475",
+          "status": "modified"
+        },
+        {
+          "path": "theory/modules/M11/lessons/L02/01_problem.md",
+          "sha": "fac6c150141d212f92958184ae65eb3bd056dd5f",
+          "status": "modified"
+        }
+      ]
+    },
+    {
+      "id": "M12-L01",
+      "declared_execution_status": "NOT_RUN",
+      "scientific_review": "NOT_RUN",
+      "student_pilot": "NOT_RUN",
+      "current_revision_execution_status": "NOT_RUN_OR_PENDING_CI",
+      "changed_files": [
+        {
+          "path": "theory/modules/M12/lessons/L01/01_problem.md",
+          "sha": "0bb64ff01e05a22bb012e6acab918d9e72b462ce",
+          "status": "modified"
+        }
+      ]
+    },
+    {
+      "id": "M12-L02",
+      "declared_execution_status": "NOT_RUN",
+      "scientific_review": "NOT_RUN",
+      "student_pilot": "NOT_RUN",
+      "current_revision_execution_status": "NOT_RUN_OR_PENDING_CI",
+      "changed_files": [
+        {
+          "path": "practicuum/modules/M12/lessons/L02/Notebooks_labs/02_lab.ipynb",
+          "sha": "d6c546fdfde327271c65bbf12910bd3c314b5295",
+          "status": "modified"
+        },
+        {
+          "path": "practicuum/modules/M12/lessons/L02/steps/03_article_review.md",
+          "sha": "6c63b8e8ad58a1186188d6c5966bcc5f67c8ff86",
+          "status": "modified"
+        },
+        {
+          "path": "theory/modules/M12/lessons/L02/01_problem.md",
+          "sha": "8ff0e242c307b963faf52d0fbe8f3fbfb9069c1e",
+          "status": "modified"
+        },
+        {
+          "path": "theory/modules/M12/lessons/L02/80_article_review.md",
+          "sha": "b1338bc64c20dc2a29903084e1b2970517aa1dcc",
+          "status": "modified"
+        }
+      ]
+    },
+    {
+      "id": "M13-L01",
+      "declared_execution_status": "NOT_RUN",
+      "scientific_review": "NOT_RUN",
+      "student_pilot": "NOT_RUN",
+      "current_revision_execution_status": "NOT_RUN_OR_PENDING_CI",
+      "changed_files": [
+        {
+          "path": "practicuum/modules/M13/lessons/L01/instructor/rubric.md",
+          "sha": "696b12acd800eba755e2658743eab5a272144563",
+          "status": "modified"
+        },
+        {
+          "path": "theory/modules/M13/lessons/L01/01_problem.md",
+          "sha": "a401bd80afb36e5135b6da73e7d52b49b53818ab",
+          "status": "modified"
+        },
+        {
+          "path": "theory/modules/M13/lessons/L01/02_model.md",
+          "sha": "78cc46583337815f4770ad6b1df547a1d1b7c727",
+          "status": "modified"
+        },
+        {
+          "path": "theory/modules/M13/lessons/L01/03_interpretation.md",
+          "sha": "0d79089218b3d72b5cb2a3337b198a8b3a2acead",
+          "status": "modified"
+        }
+      ]
+    },
+    {
+      "id": "M13-L02",
+      "declared_execution_status": "NOT_RUN",
+      "scientific_review": "NOT_RUN",
+      "student_pilot": "NOT_RUN",
+      "current_revision_execution_status": "NOT_RUN_OR_PENDING_CI",
+      "changed_files": [
+        {
+          "path": "practicuum/modules/M13/lessons/L02/Notebooks_cases/01_case.ipynb",
+          "sha": "e78c3881e304f5ff21d8a9d86dba090fa6086b88",
+          "status": "modified"
+        },
+        {
+          "path": "practicuum/modules/M13/lessons/L02/Notebooks_labs/02_lab.ipynb",
+          "sha": "10f5a80e8916268f7373a2c66c852c6ca431892e",
+          "status": "modified"
+        },
+        {
+          "path": "practicuum/modules/M13/lessons/L02/steps/02_lab.md",
+          "sha": "ab2b068051fb3244a7139eb91ef9f4056ef28bb7",
+          "status": "modified"
+        },
+        {
+          "path": "practicuum/modules/M13/lessons/L02/steps/03_article_case.md",
+          "sha": "84470ff87007b09d87aac85c3c28dca1e50382cc",
+          "status": "modified"
+        },
+        {
+          "path": "theory/modules/M13/lessons/L02/01_problem.md",
+          "sha": "129ccca64e98a1c36a35ea6e1108a99f4dbab7c7",
+          "status": "modified"
+        },
+        {
+          "path": "theory/modules/M13/lessons/L02/02_model.md",
+          "sha": "4bd5d55cd431973a37969c5cd71715751a3f8a2a",
+          "status": "modified"
+        },
+        {
+          "path": "theory/modules/M13/lessons/L02/03_interpretation.md",
+          "sha": "4a4a439e800fa263656adab28ef7dd5ac8e55cd5",
+          "status": "modified"
+        }
+      ]
+    },
+    {
+      "id": "M14-L01",
+      "declared_execution_status": "NOT_RUN",
+      "scientific_review": "NOT_RUN",
+      "student_pilot": "NOT_RUN",
+      "current_revision_execution_status": "NOT_RUN_OR_PENDING_CI",
+      "changed_files": [
+        {
+          "path": "practicuum/modules/M14/lessons/L01/Notebooks_labs/02_lab.ipynb",
+          "sha": "f8c93e1c44c57f5d18ebbebf1aa0137df95b14e0",
+          "status": "modified"
+        },
+        {
+          "path": "practicuum/modules/M14/lessons/L01/steps/02_lab.md",
+          "sha": "4a28fd6628ac8876f21f821f132a4892f3f011c9",
+          "status": "modified"
+        },
+        {
+          "path": "theory/modules/M14/lessons/L01/01_problem.md",
+          "sha": "2cd72d7a27a8cc15c90f57b3ef1f5042498862e0",
+          "status": "modified"
+        },
+        {
+          "path": "theory/modules/M14/lessons/L01/02_model.md",
+          "sha": "c392903ed84f0d95479e095e8a866a8860efaed6",
+          "status": "modified"
+        },
+        {
+          "path": "theory/modules/M14/lessons/L01/03_interpretation.md",
+          "sha": "f8355ec06e4d9c49daabf3ea6999474b4de057a7",
+          "status": "modified"
+        }
+      ]
+    },
+    {
+      "id": "M14-L02",
+      "declared_execution_status": "NOT_RUN",
+      "scientific_review": "NOT_RUN",
+      "student_pilot": "NOT_RUN",
+      "current_revision_execution_status": "NOT_RUN_OR_PENDING_CI",
+      "changed_files": [
+        {
+          "path": "practicuum/modules/M14/lessons/L02/Notebooks_cases/01_case.ipynb",
+          "sha": "ae6525afc322c1c3e7cd9127a81c0bf09108a43a",
+          "status": "modified"
+        },
+        {
+          "path": "practicuum/modules/M14/lessons/L02/instructor/rubric.md",
+          "sha": "c005cecc773a8eb4dd2af68cbe0327e642172e22",
+          "status": "modified"
+        },
+        {
+          "path": "practicuum/modules/M14/lessons/L02/steps/03_article_case.md",
+          "sha": "472b14900847a62432f4362c8cb240462742e99f",
+          "status": "modified"
+        },
+        {
+          "path": "theory/modules/M14/lessons/L02/01_problem.md",
+          "sha": "b47ce02777faa0481402f64c31cd6600e2ab4db0",
+          "status": "modified"
+        },
+        {
+          "path": "theory/modules/M14/lessons/L02/02_model.md",
+          "sha": "265080ab976ef6f374aeb497e0cf9d089e39b39a",
+          "status": "modified"
+        },
+        {
+          "path": "theory/modules/M14/lessons/L02/03_interpretation.md",
+          "sha": "2d6b90bf40bc7d1be631b0559e9456a29f11f9e4",
+          "status": "modified"
+        }
+      ]
+    }
+  ]
+}
