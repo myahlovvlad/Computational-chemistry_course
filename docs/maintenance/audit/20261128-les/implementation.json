@@ -448,7 +448,7 @@
     {
       "id": "LES-039",
       "author_decision": "APPROVED",
-      "implementation": "PARTIAL_SOURCE",
+      "implementation": "APPLIED_SOURCE",
       "verification": "STATIC_EDIT_CHECK",
       "paths": [
         "theory/modules/M01/lessons/L02/02_model.md",
@@ -461,9 +461,11 @@
         "theory/modules/M08/lessons/L01/02_model.md",
         "theory/modules/M08/lessons/L02/02_model.md",
         "theory/modules/M13/lessons/L01/02_model.md",
-        "theory/modules/M13/lessons/L02/02_model.md"
+        "theory/modules/M13/lessons/L02/02_model.md",
+        "theory/modules/M14/lessons/L01/02_model.md",
+        "theory/modules/M14/lessons/L02/02_model.md"
       ],
-      "remaining": "Finish M14 and verify whole template scope"
+      "remaining": "13 former generic model blocks replaced; pedagogical pilot"
     },
     {
       "id": "LES-040",
@@ -471,9 +473,17 @@
       "implementation": "PARTIAL_SOURCE",
       "verification": "STATIC_EDIT_CHECK",
       "paths": [
-        "theory/modules/M07/lessons/L02/03_interpretation.md"
+        "theory/modules/M07/lessons/L02/03_interpretation.md",
+        "theory/modules/M01/lessons/L02/03_interpretation.md",
+        "theory/modules/M02/lessons/L01/03_interpretation.md",
+        "theory/modules/M02/lessons/L02/03_interpretation.md",
+        "theory/modules/M05/lessons/L01/03_interpretation.md",
+        "theory/modules/M05/lessons/L02/03_interpretation.md",
+        "theory/modules/M07/lessons/L01/03_interpretation.md",
+        "theory/modules/M08/lessons/L01/03_interpretation.md",
+        "theory/modules/M08/lessons/L02/03_interpretation.md"
       ],
-      "remaining": "Extend to remaining lessons and verify"
+      "remaining": "Finish M13/M14 and validate"
     },
     {
       "id": "LES-041",
