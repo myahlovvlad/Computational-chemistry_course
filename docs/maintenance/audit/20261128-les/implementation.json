@@ -375,15 +375,37 @@
       "implementation": "PARTIAL_SOURCE",
       "verification": "STATIC_EDIT_CHECK",
       "paths": [
-        "theory/modules/M02/lessons/L01/01_problem.md"
+        "theory/modules/M02/lessons/L01/01_problem.md",
+        "theory/modules/M01/lessons/L01/01_problem.md",
+        "theory/modules/M01/lessons/L02/01_problem.md",
+        "theory/modules/M02/lessons/L02/01_problem.md",
+        "theory/modules/M03/lessons/L01/01_problem.md",
+        "theory/modules/M03/lessons/L02/01_problem.md",
+        "theory/modules/M04/lessons/L01/01_problem.md",
+        "theory/modules/M04/lessons/L02/01_problem.md",
+        "theory/modules/M05/lessons/L01/01_problem.md",
+        "theory/modules/M05/lessons/L02/01_problem.md"
       ],
-      "remaining": "Extend to remaining lessons and verify"
+      "remaining": "Extend course-wide and validate with students"
     },
     {
       "id": "LES-038",
       "author_decision": "APPROVED",
-      "implementation": "OPEN",
-      "verification": "NOT_RUN"
+      "implementation": "PARTIAL_SOURCE",
+      "verification": "STATIC_EDIT_CHECK",
+      "paths": [
+        "theory/modules/M01/lessons/L01/01_problem.md",
+        "theory/modules/M01/lessons/L02/01_problem.md",
+        "theory/modules/M02/lessons/L01/01_problem.md",
+        "theory/modules/M02/lessons/L02/01_problem.md",
+        "theory/modules/M03/lessons/L01/01_problem.md",
+        "theory/modules/M03/lessons/L02/01_problem.md",
+        "theory/modules/M04/lessons/L01/01_problem.md",
+        "theory/modules/M04/lessons/L02/01_problem.md",
+        "theory/modules/M05/lessons/L01/01_problem.md",
+        "theory/modules/M05/lessons/L02/01_problem.md"
+      ],
+      "remaining": "Extend course-wide and validate with students"
     },
     {
       "id": "LES-039",
@@ -498,8 +520,21 @@
     {
       "id": "LES-053",
       "author_decision": "APPROVED",
-      "implementation": "OPEN",
-      "verification": "NOT_RUN"
+      "implementation": "PARTIAL_SOURCE",
+      "verification": "STATIC_EDIT_CHECK",
+      "paths": [
+        "theory/modules/M01/lessons/L01/01_problem.md",
+        "theory/modules/M01/lessons/L02/01_problem.md",
+        "theory/modules/M02/lessons/L01/01_problem.md",
+        "theory/modules/M02/lessons/L02/01_problem.md",
+        "theory/modules/M03/lessons/L01/01_problem.md",
+        "theory/modules/M03/lessons/L02/01_problem.md",
+        "theory/modules/M04/lessons/L01/01_problem.md",
+        "theory/modules/M04/lessons/L02/01_problem.md",
+        "theory/modules/M05/lessons/L01/01_problem.md",
+        "theory/modules/M05/lessons/L02/01_problem.md"
+      ],
+      "remaining": "Extend course-wide and validate with students"
     }
   ]
 }
