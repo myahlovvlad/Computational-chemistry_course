@@ -58,8 +58,15 @@
     {
       "id": "LES-007",
       "author_decision": "APPROVED",
-      "implementation": "OPEN",
-      "verification": "NOT_RUN"
+      "implementation": "APPLIED_SOURCE",
+      "verification": "STATIC_EDIT_CHECK",
+      "paths": [
+        "theory/modules/M04/lessons/L01/90_research_transition.md",
+        "theory/modules/M04/lessons/L02/90_research_transition.md",
+        "programm/course.json",
+        "programm/COURSE_BLUEPRINT.md"
+      ],
+      "remaining": "CI and pedagogical validation as applicable"
     },
     {
       "id": "LES-008",
@@ -70,8 +77,12 @@
     {
       "id": "LES-009",
       "author_decision": "APPROVED",
-      "implementation": "OPEN",
-      "verification": "NOT_RUN"
+      "implementation": "APPLIED_SOURCE",
+      "verification": "STATIC_EDIT_CHECK",
+      "paths": [
+        "theory/modules/M04/lessons/L02/90_research_transition.md"
+      ],
+      "remaining": "CI and pedagogical validation as applicable"
     },
     {
       "id": "LES-010",
@@ -166,8 +177,13 @@
     {
       "id": "LES-021",
       "author_decision": "APPROVED",
-      "implementation": "OPEN",
-      "verification": "NOT_RUN"
+      "implementation": "APPLIED_SOURCE",
+      "verification": "STATIC_EDIT_CHECK",
+      "paths": [
+        "theory/modules/M08/lessons/L01/03_interpretation.md",
+        "theory/modules/M08/lessons/L01/90_research_transition.md"
+      ],
+      "remaining": "CI and pedagogical validation as applicable"
     },
     {
       "id": "LES-022",
@@ -190,8 +206,15 @@
     {
       "id": "LES-025",
       "author_decision": "APPROVED",
-      "implementation": "OPEN",
-      "verification": "NOT_RUN"
+      "implementation": "APPLIED_SOURCE",
+      "verification": "STATIC_EDIT_CHECK",
+      "paths": [
+        "theory/modules/M10/lessons/L01/90_research_transition.md",
+        "theory/modules/M10/lessons/L02/90_research_transition.md",
+        "programm/course.json",
+        "programm/COURSE_BLUEPRINT.md"
+      ],
+      "remaining": "CI and pedagogical validation as applicable"
     },
     {
       "id": "LES-026",
@@ -226,8 +249,12 @@
     {
       "id": "LES-031",
       "author_decision": "APPROVED",
-      "implementation": "OPEN",
-      "verification": "NOT_RUN"
+      "implementation": "APPLIED_SOURCE",
+      "verification": "STATIC_EDIT_CHECK",
+      "paths": [
+        "theory/modules/M12/lessons/L02/80_article_review.md"
+      ],
+      "remaining": "CI and pedagogical validation as applicable"
     },
     {
       "id": "LES-032",
@@ -326,8 +353,12 @@
     {
       "id": "LES-047",
       "author_decision": "APPROVED",
-      "implementation": "OPEN",
-      "verification": "NOT_RUN"
+      "implementation": "APPLIED_SOURCE",
+      "verification": "STATIC_EDIT_CHECK",
+      "paths": [
+        "web-training/README.md"
+      ],
+      "remaining": "CI and pedagogical validation as applicable"
     },
     {
       "id": "LES-048",
