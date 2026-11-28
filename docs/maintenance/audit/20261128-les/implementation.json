@@ -492,8 +492,21 @@
     {
       "id": "LES-041",
       "author_decision": "APPROVED",
-      "implementation": "OPEN",
-      "verification": "NOT_RUN"
+      "implementation": "PARTIAL_SOURCE",
+      "verification": "STATIC_EDIT_AND_NOTEBOOK_ANCHOR_CHECK",
+      "paths": [
+        "practicuum/modules/M01/lessons/L02/steps/03_article_case.md",
+        "practicuum/modules/M01/lessons/L02/Notebooks_cases/01_case.ipynb",
+        "practicuum/modules/M02/lessons/L02/steps/03_article_case.md",
+        "practicuum/modules/M02/lessons/L02/Notebooks_cases/01_case.ipynb",
+        "practicuum/modules/M03/lessons/L02/steps/03_article_case.md",
+        "practicuum/modules/M03/lessons/L02/Notebooks_cases/01_case.ipynb",
+        "practicuum/modules/M04/lessons/L02/steps/03_article_case.md",
+        "practicuum/modules/M04/lessons/L02/Notebooks_cases/01_case.ipynb",
+        "practicuum/modules/M05/lessons/L02/steps/03_article_case.md",
+        "practicuum/modules/M05/lessons/L02/Notebooks_cases/01_case.ipynb"
+      ],
+      "remaining": "Extend all article A lessons, canonical build and scientific review"
     },
     {
       "id": "LES-042",
