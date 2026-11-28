@@ -504,9 +504,19 @@
         "practicuum/modules/M04/lessons/L02/steps/03_article_case.md",
         "practicuum/modules/M04/lessons/L02/Notebooks_cases/01_case.ipynb",
         "practicuum/modules/M05/lessons/L02/steps/03_article_case.md",
-        "practicuum/modules/M05/lessons/L02/Notebooks_cases/01_case.ipynb"
+        "practicuum/modules/M05/lessons/L02/Notebooks_cases/01_case.ipynb",
+        "practicuum/modules/M06/lessons/L02/steps/03_article_case.md",
+        "practicuum/modules/M06/lessons/L02/Notebooks_cases/01_case.ipynb",
+        "practicuum/modules/M07/lessons/L02/steps/03_article_case.md",
+        "practicuum/modules/M07/lessons/L02/Notebooks_cases/01_case.ipynb",
+        "practicuum/modules/M08/lessons/L02/steps/03_article_case.md",
+        "practicuum/modules/M08/lessons/L02/Notebooks_cases/01_case.ipynb",
+        "practicuum/modules/M09/lessons/L02/steps/03_article_case.md",
+        "practicuum/modules/M09/lessons/L02/Notebooks_cases/01_case.ipynb",
+        "practicuum/modules/M10/lessons/L02/steps/03_article_case.md",
+        "practicuum/modules/M10/lessons/L02/Notebooks_cases/01_case.ipynb"
       ],
-      "remaining": "Extend all article A lessons, canonical build and scientific review"
+      "remaining": "M11, M13, M14 article cases; canonical build and scientific review"
     },
     {
       "id": "LES-042",
