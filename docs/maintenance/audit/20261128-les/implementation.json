@@ -10,14 +10,22 @@
     {
       "id": "LES-001",
       "author_decision": "APPROVED",
-      "implementation": "OPEN",
-      "verification": "NOT_RUN"
+      "implementation": "APPLIED_SOURCE",
+      "verification": "STATIC_EDIT_CHECK",
+      "paths": [
+        "theory/modules/M01/lessons/L01/01_problem.md"
+      ],
+      "remaining": "CI / dependent artifacts and pedagogical validation as applicable"
     },
     {
       "id": "LES-002",
       "author_decision": "APPROVED",
-      "implementation": "OPEN",
-      "verification": "NOT_RUN"
+      "implementation": "APPLIED_SOURCE",
+      "verification": "STATIC_EDIT_CHECK",
+      "paths": [
+        "theory/modules/M01/lessons/L02/01_problem.md"
+      ],
+      "remaining": "CI / dependent artifacts and pedagogical validation as applicable"
     },
     {
       "id": "LES-003",
@@ -40,8 +48,12 @@
     {
       "id": "LES-006",
       "author_decision": "APPROVED",
-      "implementation": "OPEN",
-      "verification": "NOT_RUN"
+      "implementation": "APPLIED_SOURCE",
+      "verification": "STATIC_EDIT_CHECK",
+      "paths": [
+        "theory/modules/M03/lessons/L01/90_research_transition.md"
+      ],
+      "remaining": "CI / dependent artifacts and pedagogical validation as applicable"
     },
     {
       "id": "LES-007",
@@ -64,26 +76,42 @@
     {
       "id": "LES-010",
       "author_decision": "APPROVED",
-      "implementation": "OPEN",
-      "verification": "NOT_RUN"
+      "implementation": "APPLIED_SOURCE",
+      "verification": "STATIC_EDIT_CHECK",
+      "paths": [
+        "theory/modules/M05/lessons/L01/01_problem.md"
+      ],
+      "remaining": "CI / dependent artifacts and pedagogical validation as applicable"
     },
     {
       "id": "LES-011",
       "author_decision": "APPROVED",
-      "implementation": "OPEN",
-      "verification": "NOT_RUN"
+      "implementation": "APPLIED_SOURCE",
+      "verification": "STATIC_EDIT_CHECK",
+      "paths": [
+        "theory/modules/M05/lessons/L01/90_research_transition.md"
+      ],
+      "remaining": "CI / dependent artifacts and pedagogical validation as applicable"
     },
     {
       "id": "LES-012",
       "author_decision": "APPROVED",
-      "implementation": "OPEN",
-      "verification": "NOT_RUN"
+      "implementation": "APPLIED_SOURCE",
+      "verification": "STATIC_EDIT_CHECK",
+      "paths": [
+        "theory/modules/M05/lessons/L02/01_problem.md"
+      ],
+      "remaining": "CI / dependent artifacts and pedagogical validation as applicable"
     },
     {
       "id": "LES-013",
       "author_decision": "APPROVED",
-      "implementation": "OPEN",
-      "verification": "NOT_RUN"
+      "implementation": "APPLIED_SOURCE",
+      "verification": "STATIC_EDIT_CHECK",
+      "paths": [
+        "theory/modules/M05/lessons/L02/90_research_transition.md"
+      ],
+      "remaining": "CI / dependent artifacts and pedagogical validation as applicable"
     },
     {
       "id": "LES-014",
@@ -112,14 +140,22 @@
     {
       "id": "LES-018",
       "author_decision": "APPROVED",
-      "implementation": "OPEN",
-      "verification": "NOT_RUN"
+      "implementation": "APPLIED_SOURCE",
+      "verification": "STATIC_EDIT_CHECK",
+      "paths": [
+        "theory/modules/M07/lessons/L01/90_research_transition.md"
+      ],
+      "remaining": "CI / dependent artifacts and pedagogical validation as applicable"
     },
     {
       "id": "LES-019",
       "author_decision": "APPROVED",
-      "implementation": "OPEN",
-      "verification": "NOT_RUN"
+      "implementation": "APPLIED_SOURCE",
+      "verification": "STATIC_EDIT_CHECK",
+      "paths": [
+        "theory/modules/M07/lessons/L02/01_problem.md"
+      ],
+      "remaining": "CI / dependent artifacts and pedagogical validation as applicable"
     },
     {
       "id": "LES-020",
@@ -202,8 +238,12 @@
     {
       "id": "LES-033",
       "author_decision": "APPROVED",
-      "implementation": "OPEN",
-      "verification": "NOT_RUN"
+      "implementation": "APPLIED_SOURCE",
+      "verification": "STATIC_EDIT_CHECK",
+      "paths": [
+        "practicuum/modules/M13/lessons/L01/instructor/rubric.md"
+      ],
+      "remaining": "CI / dependent artifacts and pedagogical validation as applicable"
     },
     {
       "id": "LES-034",
