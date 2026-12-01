@@ -35,3 +35,8 @@
 - [Четыре контрольных задания](M01-L01-step-1.1.6-quiz.md) и [итоговый кейс и рефлексия](M01-L01-step-1.1.6-case.md) сохранены отдельно.
 - В course.json и учебном тексте согласован результат M01-L01 с фактическим init_dossier(): my_research/01_question_and_sources.md и my_research/concept_map.json. Исправлена опечатка в варианте ответа Q2.
 - Все шесть исходных теоретических материалов авторски утверждены. Сборка и Stepik live NOT_RUN.
+
+## Сквозная подготовка к публикации
+
+- Сформирован [реестр 48 отдельных шагов](https://github.com/myahlovvlad/Computational-chemistry_course/blob/main/publication/stepik/M01-L01/README.md), [сквозной аудит](M01-L01-cross-audit.md) и [ключ автора](M01-L01-publication-answer-key.json).
+- Исходные материалы сохранены. Разделение вопросов выполнено в publication/stepik/M01-L01. Существующий экспортёр не изменён. Stepik live, научное ревью и пилот NOT_RUN.

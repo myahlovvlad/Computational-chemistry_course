@@ -1,0 +1,801 @@
+{
+  "schema": "stepik-manual-publication-v1",
+  "lesson_id": "M01-L01",
+  "title": "Предметная область",
+  "source_ref": "aa1537ba7657adef07daea6537ee55cbd14cb10a",
+  "publication_status": "NOT_RUN",
+  "adapter_status": "NOT_RUN",
+  "step_count": 48,
+  "counts": {
+    "text": 7,
+    "open": 20,
+    "matching": 1,
+    "choice_single": 13,
+    "choice_multiple": 4,
+    "practice_text": 2,
+    "reflection": 1
+  },
+  "steps": [
+    {
+      "position": 1,
+      "id": "T01",
+      "type": "text",
+      "title": "Что мы можем узнать о веществе с помощью компьютера?",
+      "file": "steps/01-T01.md",
+      "source": "theory/modules/M01/lessons/L01/01_problem.md",
+      "source_blob": "5b4534e9433be40bccd553e42a7efb2ff6e50089"
+    },
+    {
+      "position": 2,
+      "id": "T01-Q01",
+      "type": "open",
+      "title": "Строение молекулы",
+      "file": "steps/02-T01-Q01.md",
+      "source": "theory/modules/M01/lessons/L01/01_problem.md",
+      "source_blob": "5b4534e9433be40bccd553e42a7efb2ff6e50089"
+    },
+    {
+      "position": 3,
+      "id": "T01-Q02",
+      "type": "open",
+      "title": "Прогноз свойства",
+      "file": "steps/03-T01-Q02.md",
+      "source": "theory/modules/M01/lessons/L01/01_problem.md",
+      "source_blob": "5b4534e9433be40bccd553e42a7efb2ff6e50089"
+    },
+    {
+      "position": 4,
+      "id": "T01-Q03",
+      "type": "open",
+      "title": "Экспериментальное измерение",
+      "file": "steps/04-T01-Q03.md",
+      "source": "theory/modules/M01/lessons/L01/01_problem.md",
+      "source_blob": "5b4534e9433be40bccd553e42a7efb2ff6e50089"
+    },
+    {
+      "position": 5,
+      "id": "T02",
+      "type": "text",
+      "title": "От реального вещества к компьютерной модели",
+      "file": "steps/05-T02.md",
+      "source": "theory/modules/M01/lessons/L01/02_domain.md",
+      "source_blob": "fdf2534ed8a80d9feb5b612f59fb79bdd441ce71"
+    },
+    {
+      "position": 6,
+      "id": "T02-M01",
+      "type": "matching",
+      "title": "Сопоставьте понятия и примеры",
+      "file": "steps/06-T02-M01.md",
+      "source": "docs/maintenance/audit/20261130-stepik/M01-L01-step-1.1.2-matching.md",
+      "source_blob": "03ab0886903bf61fc598cfd56f9b05dcf8e6c6ec",
+      "shuffle": true,
+      "retry": true
+    },
+    {
+      "position": 7,
+      "id": "T02-O01",
+      "type": "open",
+      "title": "Достаточность структуры",
+      "file": "steps/07-T02-O01.md",
+      "source": "theory/modules/M01/lessons/L01/02_domain.md",
+      "source_blob": "fdf2534ed8a80d9feb5b612f59fb79bdd441ce71"
+    },
+    {
+      "position": 8,
+      "id": "T02-O02",
+      "type": "open",
+      "title": "Успешное выполнение программы",
+      "file": "steps/08-T02-O02.md",
+      "source": "theory/modules/M01/lessons/L01/02_domain.md",
+      "source_blob": "fdf2534ed8a80d9feb5b612f59fb79bdd441ce71"
+    },
+    {
+      "position": 9,
+      "id": "T02-O03",
+      "type": "open",
+      "title": "Проверка прогноза",
+      "file": "steps/09-T02-O03.md",
+      "source": "theory/modules/M01/lessons/L01/02_domain.md",
+      "source_blob": "fdf2534ed8a80d9feb5b612f59fb79bdd441ce71"
+    },
+    {
+      "position": 10,
+      "id": "T02-C01",
+      "type": "open",
+      "title": "Перенос на взаимодействие с белком",
+      "file": "steps/10-T02-C01.md",
+      "source": "theory/modules/M01/lessons/L01/02_domain.md",
+      "source_blob": "fdf2534ed8a80d9feb5b612f59fb79bdd441ce71"
+    },
+    {
+      "position": 11,
+      "id": "T03",
+      "type": "text",
+      "title": "С чего начинается исследование лекарственного вещества?",
+      "file": "steps/11-T03.md",
+      "source": "theory/modules/M01/lessons/L01/03_workflow.md",
+      "source_blob": "319013f9fa20bf9f98ae8ed5cb3c6d3d67985b45"
+    },
+    {
+      "position": 12,
+      "id": "T03-Q01",
+      "type": "choice_single",
+      "title": "Какие сведения можно получить непосредственно из структурной формулы истрадефиллина?",
+      "file": "steps/12-T03-Q01.md",
+      "source": "docs/maintenance/audit/20261130-stepik/M01-L01-step-1.1.3-quiz.md",
+      "source_blob": "1800943b56401fb4028efd6c3ec0950f2c97201d",
+      "options": [
+        {
+          "id": "A",
+          "text": "Концентрацию вещества в клетках мозга"
+        },
+        {
+          "id": "B",
+          "text": "Состав молекулы и связность атомов"
+        },
+        {
+          "id": "C",
+          "text": "Клиническую эффективность препарата"
+        },
+        {
+          "id": "D",
+          "text": "Фактическую скорость выведения вещества"
+        }
+      ],
+      "shuffle": true,
+      "retry": true
+    },
+    {
+      "position": 13,
+      "id": "T03-Q02",
+      "type": "choice_multiple",
+      "title": "Какие выводы позволяет обосновать опубликованная структурная модель комплекса вещества с белком?",
+      "file": "steps/13-T03-Q02.md",
+      "source": "docs/maintenance/audit/20261130-stepik/M01-L01-step-1.1.3-quiz.md",
+      "source_blob": "1800943b56401fb4028efd6c3ec0950f2c97201d",
+      "options": [
+        {
+          "id": "A",
+          "text": "Можно исследовать пространственное расположение лиганда относительно белка"
+        },
+        {
+          "id": "B",
+          "text": "Можно установить концентрацию вещества в печени"
+        },
+        {
+          "id": "C",
+          "text": "Можно исследовать особенности участка связывания"
+        },
+        {
+          "id": "D",
+          "text": "Можно гарантировать эффективность препарата у человека"
+        }
+      ],
+      "shuffle": true,
+      "retry": true
+    },
+    {
+      "position": 14,
+      "id": "T03-Q03",
+      "type": "choice_single",
+      "title": "Вы исследовали истрадефиллин и переходите к аторвастатину. Что можно перенести на новый объект?",
+      "file": "steps/14-T03-Q03.md",
+      "source": "docs/maintenance/audit/20261130-stepik/M01-L01-step-1.1.3-quiz.md",
+      "source_blob": "1800943b56401fb4028efd6c3ec0950f2c97201d",
+      "options": [
+        {
+          "id": "A",
+          "text": "Полученные значения физико-химических свойств"
+        },
+        {
+          "id": "B",
+          "text": "Выводы о действии на рецептор A2A"
+        },
+        {
+          "id": "C",
+          "text": "Способ постановки вопросов, поиска и проверки данных"
+        },
+        {
+          "id": "D",
+          "text": "Результаты исследования взаимодействия с белком"
+        }
+      ],
+      "shuffle": true,
+      "retry": true
+    },
+    {
+      "position": 15,
+      "id": "T03-C01",
+      "type": "open",
+      "title": "Граница вывода о концентрации",
+      "file": "steps/15-T03-C01.md",
+      "source": "theory/modules/M01/lessons/L01/03_workflow.md",
+      "source_blob": "319013f9fa20bf9f98ae8ed5cb3c6d3d67985b45"
+    },
+    {
+      "position": 16,
+      "id": "T04",
+      "type": "text",
+      "title": "Как выбрать метод исследования и обосновать научный вывод?",
+      "file": "steps/16-T04.md",
+      "source": "theory/modules/M01/lessons/L01/04_evidence.md",
+      "source_blob": "97d87469b7c521f81bd0a712674d2a9939fd7164"
+    },
+    {
+      "position": 17,
+      "id": "T04-D01",
+      "type": "text",
+      "title": "Учебная демонстрация: клеточный эксперимент",
+      "file": "steps/17-T04-D01.md",
+      "source": "docs/maintenance/audit/20261130-stepik/M01-L01-step-1.1.4-case.md",
+      "source_blob": "1da154a7022fa669565f32fcddca8ea2fee6a943"
+    },
+    {
+      "position": 18,
+      "id": "T04-O01",
+      "type": "open",
+      "title": "Расчётная гипотеза",
+      "file": "steps/18-T04-O01.md",
+      "source": "theory/modules/M01/lessons/L01/04_evidence.md",
+      "source_blob": "97d87469b7c521f81bd0a712674d2a9939fd7164"
+    },
+    {
+      "position": 19,
+      "id": "T04-O02",
+      "type": "open",
+      "title": "Наблюдаемый эффект",
+      "file": "steps/19-T04-O02.md",
+      "source": "theory/modules/M01/lessons/L01/04_evidence.md",
+      "source_blob": "97d87469b7c521f81bd0a712674d2a9939fd7164"
+    },
+    {
+      "position": 20,
+      "id": "T04-O03",
+      "type": "open",
+      "title": "Альтернативные объяснения",
+      "file": "steps/20-T04-O03.md",
+      "source": "theory/modules/M01/lessons/L01/04_evidence.md",
+      "source_blob": "97d87469b7c521f81bd0a712674d2a9939fd7164"
+    },
+    {
+      "position": 21,
+      "id": "T04-O04",
+      "type": "open",
+      "title": "Проверка механизма",
+      "file": "steps/21-T04-O04.md",
+      "source": "theory/modules/M01/lessons/L01/04_evidence.md",
+      "source_blob": "97d87469b7c521f81bd0a712674d2a9939fd7164"
+    },
+    {
+      "position": 22,
+      "id": "T04-Q01",
+      "type": "choice_single",
+      "title": "Исследователь получил пространственную модель комплекса лекарственного вещества с ферментом. Какой метод позволит непосредственно исследовать изменение активности фермента?",
+      "file": "steps/22-T04-Q01.md",
+      "source": "docs/maintenance/audit/20261130-stepik/M01-L01-step-1.1.4-quiz.md",
+      "source_blob": "67458871ed753342be879210b2daa8eab1491c6c",
+      "options": [
+        {
+          "id": "A",
+          "text": "Повторное определение молекулярной формулы"
+        },
+        {
+          "id": "B",
+          "text": "Биохимический эксперимент с измерением скорости реакции"
+        },
+        {
+          "id": "C",
+          "text": "Просмотр трёхмерной модели комплекса"
+        },
+        {
+          "id": "D",
+          "text": "Определение молекулярной массы"
+        }
+      ],
+      "shuffle": true,
+      "retry": true
+    },
+    {
+      "position": 23,
+      "id": "T04-Q02",
+      "type": "choice_multiple",
+      "title": "После добавления вещества интенсивность клеточного процесса уменьшилась. Какие альтернативные объяснения необходимо учитывать?",
+      "file": "steps/23-T04-Q02.md",
+      "source": "docs/maintenance/audit/20261130-stepik/M01-L01-step-1.1.4-quiz.md",
+      "source_blob": "67458871ed753342be879210b2daa8eab1491c6c",
+      "options": [
+        {
+          "id": "A",
+          "text": "Вещество изменило функцию предполагаемого фермента"
+        },
+        {
+          "id": "B",
+          "text": "Вещество повредило клетки"
+        },
+        {
+          "id": "C",
+          "text": "Вещество повлияло на другой белок, участвующий в процессе"
+        },
+        {
+          "id": "D",
+          "text": "Химическая формула вещества обязательно была записана неправильно"
+        }
+      ],
+      "shuffle": true,
+      "retry": true
+    },
+    {
+      "position": 24,
+      "id": "T04-Q03",
+      "type": "choice_single",
+      "title": "Что необходимо исследовать, чтобы определить изменение концентрации лекарственного вещества в плазме крови со временем?",
+      "file": "steps/24-T04-Q03.md",
+      "source": "docs/maintenance/audit/20261130-stepik/M01-L01-step-1.1.4-quiz.md",
+      "source_blob": "67458871ed753342be879210b2daa8eab1491c6c",
+      "options": [
+        {
+          "id": "A",
+          "text": "Молекулярный докинг"
+        },
+        {
+          "id": "B",
+          "text": "Структурную формулу"
+        },
+        {
+          "id": "C",
+          "text": "Фармакокинетические измерения"
+        },
+        {
+          "id": "D",
+          "text": "Геометрию изолированной молекулы"
+        }
+      ],
+      "shuffle": true,
+      "retry": true
+    },
+    {
+      "position": 25,
+      "id": "T04-Q04",
+      "type": "choice_single",
+      "title": "Компьютерный расчёт предсказал возможное связывание вещества с белком. Какой вывод корректен?",
+      "file": "steps/25-T04-Q04.md",
+      "source": "docs/maintenance/audit/20261130-stepik/M01-L01-step-1.1.4-quiz.md",
+      "source_blob": "67458871ed753342be879210b2daa8eab1491c6c",
+      "options": [
+        {
+          "id": "A",
+          "text": "Клиническая эффективность доказана"
+        },
+        {
+          "id": "B",
+          "text": "Вещество гарантированно проникнет в клетку"
+        },
+        {
+          "id": "C",
+          "text": "Активность белка обязательно уменьшится"
+        },
+        {
+          "id": "D",
+          "text": "Получено предположение о взаимодействии, требующее проверки"
+        }
+      ],
+      "shuffle": true,
+      "retry": true
+    },
+    {
+      "position": 26,
+      "id": "T04-Q05",
+      "type": "choice_single",
+      "title": "Какое утверждение наиболее точно отражает принцип выбора научного метода?",
+      "file": "steps/26-T04-Q05.md",
+      "source": "docs/maintenance/audit/20261130-stepik/M01-L01-step-1.1.4-quiz.md",
+      "source_blob": "67458871ed753342be879210b2daa8eab1491c6c",
+      "options": [
+        {
+          "id": "A",
+          "text": "Каждое исследование должно начинаться с докинга"
+        },
+        {
+          "id": "B",
+          "text": "Один эксперимент должен подтвердить все свойства вещества"
+        },
+        {
+          "id": "C",
+          "text": "Метод выбирают в зависимости от исследовательского вопроса и необходимых данных"
+        },
+        {
+          "id": "D",
+          "text": "Вычислительные методы всегда точнее экспериментальных"
+        }
+      ],
+      "shuffle": true,
+      "retry": true
+    },
+    {
+      "position": 27,
+      "id": "T04-C01",
+      "type": "open",
+      "title": "Самостоятельный перенос: бактериальная культура",
+      "file": "steps/27-T04-C01.md",
+      "source": "docs/maintenance/audit/20261130-stepik/M01-L01-step-1.1.4-case.md",
+      "source_blob": "1da154a7022fa669565f32fcddca8ea2fee6a943"
+    },
+    {
+      "position": 28,
+      "id": "T05",
+      "type": "text",
+      "title": "Как организовать собственное научное исследование?",
+      "file": "steps/28-T05.md",
+      "source": "theory/modules/M01/lessons/L01/05_dossier_and_lab.md",
+      "source_blob": "0e11a96f4870a15de950ec92595ff1e1fc94de53"
+    },
+    {
+      "position": 29,
+      "id": "T05-Q01",
+      "type": "choice_single",
+      "title": "Два исследователя получили разные значения растворимости одного вещества. Что следует сделать прежде всего?",
+      "file": "steps/29-T05-Q01.md",
+      "source": "docs/maintenance/audit/20261130-stepik/M01-L01-step-1.1.5-quiz.md",
+      "source_blob": "093d5a5610193ee99d4bc154887b1bc14ed397cf",
+      "options": [
+        {
+          "id": "A",
+          "text": "Признать один результат ошибочным"
+        },
+        {
+          "id": "B",
+          "text": "Сравнить условия, химические формы вещества и методы исследования"
+        },
+        {
+          "id": "C",
+          "text": "Вычислить среднее значение"
+        },
+        {
+          "id": "D",
+          "text": "Выбрать большее значение"
+        }
+      ],
+      "shuffle": true,
+      "retry": true
+    },
+    {
+      "position": 30,
+      "id": "T05-Q02",
+      "type": "choice_multiple",
+      "title": "Какие сведения необходимо сохранять вместе с результатом компьютерного расчёта?",
+      "file": "steps/30-T05-Q02.md",
+      "source": "docs/maintenance/audit/20261130-stepik/M01-L01-step-1.1.5-quiz.md",
+      "source_blob": "093d5a5610193ee99d4bc154887b1bc14ed397cf",
+      "options": [
+        {
+          "id": "A",
+          "text": "Исходные данные"
+        },
+        {
+          "id": "B",
+          "text": "Использованную модель и её параметры"
+        },
+        {
+          "id": "C",
+          "text": "Только итоговый график"
+        },
+        {
+          "id": "D",
+          "text": "Версию программы и условия расчёта"
+        },
+        {
+          "id": "E",
+          "text": "Интерпретацию и ограничения результата"
+        }
+      ],
+      "shuffle": true,
+      "retry": true
+    },
+    {
+      "position": 31,
+      "id": "T05-Q03",
+      "type": "choice_single",
+      "title": "Новые экспериментальные данные противоречат первоначальной гипотезе. Как следует поступить с исследовательским досье?",
+      "file": "steps/31-T05-Q03.md",
+      "source": "docs/maintenance/audit/20261130-stepik/M01-L01-step-1.1.5-quiz.md",
+      "source_blob": "093d5a5610193ee99d4bc154887b1bc14ed397cf",
+      "options": [
+        {
+          "id": "A",
+          "text": "Удалить первоначальную гипотезу"
+        },
+        {
+          "id": "B",
+          "text": "Не включать противоречащие ей данные"
+        },
+        {
+          "id": "C",
+          "text": "Сохранить обе формулировки и объяснить причины пересмотра"
+        },
+        {
+          "id": "D",
+          "text": "Оставить гипотезу без изменений"
+        }
+      ],
+      "shuffle": true,
+      "retry": true
+    },
+    {
+      "position": 32,
+      "id": "T05-Q04",
+      "type": "choice_single",
+      "title": "В структурной модели комплекса отсутствуют сведения о концентрации вещества в ткани. Что можно утверждать?",
+      "file": "steps/32-T05-Q04.md",
+      "source": "docs/maintenance/audit/20261130-stepik/M01-L01-step-1.1.5-quiz.md",
+      "source_blob": "093d5a5610193ee99d4bc154887b1bc14ed397cf",
+      "options": [
+        {
+          "id": "A",
+          "text": "Вещество отсутствует в ткани"
+        },
+        {
+          "id": "B",
+          "text": "Рассматриваемый источник не позволяет установить тканевую концентрацию"
+        },
+        {
+          "id": "C",
+          "text": "Экспериментально доказано отсутствие действия вещества"
+        },
+        {
+          "id": "D",
+          "text": "Структурная модель недостоверна"
+        }
+      ],
+      "shuffle": true,
+      "retry": true
+    },
+    {
+      "position": 33,
+      "id": "T05-Q05",
+      "type": "choice_multiple",
+      "title": "Что должна содержать связь между двумя понятиями на научной карте?",
+      "file": "steps/33-T05-Q05.md",
+      "source": "docs/maintenance/audit/20261130-stepik/M01-L01-step-1.1.5-quiz.md",
+      "source_blob": "093d5a5610193ee99d4bc154887b1bc14ed397cf",
+      "options": [
+        {
+          "id": "A",
+          "text": "Только названия понятий и стрелку"
+        },
+        {
+          "id": "B",
+          "text": "Объяснение характера связи"
+        },
+        {
+          "id": "C",
+          "text": "Источник или основание связи"
+        },
+        {
+          "id": "D",
+          "text": "Указание существенных ограничений"
+        }
+      ],
+      "shuffle": true,
+      "retry": true
+    },
+    {
+      "position": 34,
+      "id": "T05-D02",
+      "type": "open",
+      "title": "Можно ли воспроизвести исследование?",
+      "file": "steps/34-T05-D02.md",
+      "source": "docs/maintenance/audit/20261130-stepik/M01-L01-step-1.1.5-case.md",
+      "source_blob": "0d86235f82f02be97f99bacfe2189e986a5313c5"
+    },
+    {
+      "position": 35,
+      "id": "A-Q01",
+      "type": "open",
+      "title": "Прогноз перед разбором A",
+      "file": "steps/35-A-Q01.md",
+      "source": "practicuum/modules/M01/lessons/L01/steps/01_case.md",
+      "source_blob": "9e527452cf9d18f320801bad4edd639b39f87018"
+    },
+    {
+      "position": 36,
+      "id": "A-Q02",
+      "type": "open",
+      "title": "Граница структурных сведений",
+      "file": "steps/36-A-Q02.md",
+      "source": "practicuum/modules/M01/lessons/L01/steps/01_case.md",
+      "source_blob": "9e527452cf9d18f320801bad4edd639b39f87018"
+    },
+    {
+      "position": 37,
+      "id": "A",
+      "type": "practice_text",
+      "title": "Разбор A: истрадефиллин",
+      "file": "steps/37-A.md",
+      "source": "practicuum/modules/M01/lessons/L01/steps/01_case.md",
+      "source_blob": "9e527452cf9d18f320801bad4edd639b39f87018"
+    },
+    {
+      "position": 38,
+      "id": "B",
+      "type": "practice_text",
+      "title": "Самостоятельная лабораторная B: аторвастатин",
+      "file": "steps/38-B.md",
+      "source": "practicuum/modules/M01/lessons/L01/steps/02_lab.md",
+      "source_blob": "230b1328b07304c75485206713a89340ad2748e8"
+    },
+    {
+      "position": 39,
+      "id": "B-C01",
+      "type": "open",
+      "title": "Разделить утверждения",
+      "file": "steps/39-B-C01.md",
+      "source": "practicuum/modules/M01/lessons/L01/steps/02_lab.md",
+      "source_blob": "230b1328b07304c75485206713a89340ad2748e8"
+    },
+    {
+      "position": 40,
+      "id": "T05-D01",
+      "type": "open",
+      "title": "Первая исследовательская запись",
+      "file": "steps/40-T05-D01.md",
+      "source": "docs/maintenance/audit/20261130-stepik/M01-L01-step-1.1.5-case.md",
+      "source_blob": "0d86235f82f02be97f99bacfe2189e986a5313c5",
+      "additional_source": "practicuum/modules/M01/lessons/L01/steps/02_lab.md"
+    },
+    {
+      "position": 41,
+      "id": "B-C03",
+      "type": "open",
+      "title": "Следующее свидетельство и карта понятий",
+      "file": "steps/41-B-C03.md",
+      "source": "practicuum/modules/M01/lessons/L01/steps/02_lab.md",
+      "source_blob": "230b1328b07304c75485206713a89340ad2748e8"
+    },
+    {
+      "position": 42,
+      "id": "T06",
+      "type": "text",
+      "title": "От научного интереса к исследовательской задаче",
+      "file": "steps/42-T06.md",
+      "source": "theory/modules/M01/lessons/L01/90_research_transition.md",
+      "source_blob": "180a2732d28e7ea01b1136b69065ddd7018a6967"
+    },
+    {
+      "position": 43,
+      "id": "T06-Q01",
+      "type": "choice_single",
+      "title": "Исследователь получил цифровую запись химической структуры вещества. Какой вывод он может сделать непосредственно на основании этой записи?",
+      "file": "steps/43-T06-Q01.md",
+      "source": "docs/maintenance/audit/20261130-stepik/M01-L01-step-1.1.6-quiz.md",
+      "source_blob": "a5106c2457c7fc92333414119b250430f718fdfd",
+      "options": [
+        {
+          "id": "A",
+          "text": "Определить представленное химическое строение молекулы"
+        },
+        {
+          "id": "B",
+          "text": "Установить чистоту конкретного образца"
+        },
+        {
+          "id": "C",
+          "text": "Определить фактическую растворимость вещества"
+        },
+        {
+          "id": "D",
+          "text": "Доказать эффективность вещества как лекарственного препарата"
+        }
+      ],
+      "shuffle": true,
+      "retry": true
+    },
+    {
+      "position": 44,
+      "id": "T06-Q02",
+      "type": "choice_single",
+      "title": "Необходимо выяснить, уменьшает ли некоторое вещество активность фермента. Какой источник данных наиболее непосредственно отвечает на этот вопрос?",
+      "file": "steps/44-T06-Q02.md",
+      "source": "docs/maintenance/audit/20261130-stepik/M01-L01-step-1.1.6-quiz.md",
+      "source_blob": "a5106c2457c7fc92333414119b250430f718fdfd",
+      "options": [
+        {
+          "id": "A",
+          "text": "Строка SMILES"
+        },
+        {
+          "id": "B",
+          "text": "Прогноз молекулярной массы"
+        },
+        {
+          "id": "C",
+          "text": "Сравнение скорости ферментативной реакции в присутствии и отсутствии вещества при сопоставимых условиях"
+        },
+        {
+          "id": "D",
+          "text": "Структурная формула молекулы"
+        }
+      ],
+      "shuffle": true,
+      "retry": true
+    },
+    {
+      "position": 45,
+      "id": "T06-Q03",
+      "type": "choice_single",
+      "title": "Вычислительная программа успешно завершила расчёт свойства вещества. Что это означает?",
+      "file": "steps/45-T06-Q03.md",
+      "source": "docs/maintenance/audit/20261130-stepik/M01-L01-step-1.1.6-quiz.md",
+      "source_blob": "a5106c2457c7fc92333414119b250430f718fdfd",
+      "options": [
+        {
+          "id": "A",
+          "text": "Модель экспериментально подтверждена"
+        },
+        {
+          "id": "B",
+          "text": "Программа завершила вычисления без обнаруженной ошибки, но научная достоверность результата требует отдельной проверки"
+        },
+        {
+          "id": "C",
+          "text": "Результат обязательно соответствует реальному веществу"
+        },
+        {
+          "id": "D",
+          "text": "Лабораторная проверка больше не требуется"
+        }
+      ],
+      "shuffle": true,
+      "retry": true
+    },
+    {
+      "position": 46,
+      "id": "T06-Q04",
+      "type": "choice_single",
+      "title": "Какой вопрос сформулирован наиболее конкретно и допускает экспериментальную проверку?",
+      "file": "steps/46-T06-Q04.md",
+      "source": "docs/maintenance/audit/20261130-stepik/M01-L01-step-1.1.6-quiz.md",
+      "source_blob": "a5106c2457c7fc92333414119b250430f718fdfd",
+      "options": [
+        {
+          "id": "A",
+          "text": "Хорошее ли это вещество?"
+        },
+        {
+          "id": "B",
+          "text": "Интересна ли его химическая структура?"
+        },
+        {
+          "id": "C",
+          "text": "Можно ли использовать современные вычислительные методы?"
+        },
+        {
+          "id": "D",
+          "text": "Можно ли приготовить водный раствор вещества X с концентрацией 1 г/л при 25 °C и заданном pH?"
+        }
+      ],
+      "shuffle": true,
+      "retry": true
+    },
+    {
+      "position": 47,
+      "id": "T06-C01",
+      "type": "open",
+      "title": "От общего вопроса к конкретному исследованию",
+      "file": "steps/47-T06-C01.md",
+      "source": "docs/maintenance/audit/20261130-stepik/M01-L01-step-1.1.6-case.md",
+      "source_blob": "9f8bed4aaf7a0e8022348eb23e41699118451199"
+    },
+    {
+      "position": 48,
+      "id": "T06-R01",
+      "type": "reflection",
+      "title": "Чему я научился?",
+      "file": "steps/48-T06-R01.md",
+      "source": "docs/maintenance/audit/20261130-stepik/M01-L01-step-1.1.6-case.md",
+      "source_blob": "9f8bed4aaf7a0e8022348eb23e41699118451199",
+      "grading": "ungraded",
+      "purpose": "self_assessment"
+    }
+  ]
+}
