@@ -595,6 +595,141 @@
       },
       "feedback": "Аналитическая методика для плазмы не доказывает избирательное накопление в печени. Нужны релевантные тканевые измерения, сопоставимые условия, химическая форма и заранее определённый критерий. Оценить конкретные ссылки, расчёт, ограничения и дальнейшую проверку по рубрике.",
       "show_after_attempt": true
+    },
+    "T09-Q01": {
+      "correct_option_ids": [
+        "B"
+      ],
+      "feedback": "Протокол определяет план исследования до его выполнения.",
+      "grading": "exact_set",
+      "show_after_attempt": true
+    },
+    "T09-Q02": {
+      "correct_option_ids": [
+        "C"
+      ],
+      "feedback": "Холостая проба помогает выявить фон и возможный вклад процедуры в измеряемый сигнал.",
+      "grading": "exact_set",
+      "show_after_attempt": true
+    },
+    "T09-Q03": {
+      "correct_option_ids": [
+        "A"
+      ],
+      "feedback": "Независимые приготовления могут учитывать дополнительные источники вариации.",
+      "grading": "exact_set",
+      "show_after_attempt": true
+    },
+    "T09-Q04": {
+      "correct_option_ids": [
+        "D"
+      ],
+      "feedback": "Интервал содержит значения ниже и выше установленного порога. Требуется уточнение результата.",
+      "grading": "exact_set",
+      "show_after_attempt": true
+    },
+    "T09-Q05": {
+      "correct_option_ids": [
+        "B"
+      ],
+      "feedback": "Сохранение истории позволяет проследить основания научных решений.",
+      "grading": "exact_set",
+      "show_after_attempt": true
+    },
+    "T09-B01": {
+      "criteria": [
+        "Нет результата",
+        "Результат без входов или единиц",
+        "Воспроизводимый расчёт",
+        "Расчёт, контроль и корректная интерпретация"
+      ],
+      "rubric": {
+        "source": "practicuum/modules/M01/lessons/L02/instructor/rubric.md",
+        "score_per_criterion": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "criterion": 1,
+        "max_score": 3,
+        "group_max_score": 9,
+        "group_preliminary_target": 6,
+        "critical_defect_requires_revision": true
+      },
+      "feedback": "Контрольный набор: n=226; MAE=0,6781017699; RMSE=0,8950922902. Требуются входы, код, график и ограничения переноса.",
+      "grading": "manual_or_self_assessment",
+      "show_after_attempt": true
+    },
+    "T09-B02": {
+      "criteria": [
+        "Ошибка не замечена",
+        "Замечено расхождение",
+        "Объяснена причина",
+        "Контрпример, исправление и граница вывода"
+      ],
+      "rubric": {
+        "source": "practicuum/modules/M01/lessons/L02/instructor/rubric.md",
+        "score_per_criterion": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "criterion": 2,
+        "max_score": 3,
+        "group_max_score": 9,
+        "group_preliminary_target": 6,
+        "critical_defect_requires_revision": true
+      },
+      "feedback": "Попарная RMSE=0,8950922902; после независимой сортировки=0,4976491683. Это не улучшение модели. Восстановить пары по row_id.",
+      "grading": "manual_or_self_assessment",
+      "show_after_attempt": true
+    },
+    "T09-B03": {
+      "criteria": [
+        "Нет решения",
+        "Выбор без аргумента",
+        "Метод и независимый опыт",
+        "Альтернатива, неопределённость и критерий отказа"
+      ],
+      "rubric": {
+        "source": "practicuum/modules/M01/lessons/L02/instructor/rubric.md",
+        "score_per_criterion": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "criterion": 3,
+        "max_score": 3,
+        "group_max_score": 9,
+        "group_preliminary_target": 6,
+        "critical_defect_requires_revision": true
+      },
+      "feedback": "Проверить химическую форму, endpoint, условия, контроль, независимые приготовления, критерий и неопределённость; статус PLANNED, а не measured.",
+      "grading": "manual_or_self_assessment",
+      "show_after_attempt": true
+    },
+    "T09-C01": {
+      "criteria": [
+        "Различены расчётный и экспериментальный спектры.",
+        "Различены максимум поглощения и пригодность количественного анализа.",
+        "Предложены измерение спектра и проверка пригодности метода при заданных условиях.",
+        "Установлены критерии решения и границы вывода."
+      ],
+      "feedback": "Допускается аргументированный отказ от выбора параметров до получения дополнительных знаний.",
+      "grading": "manual_or_self_assessment",
+      "show_after_attempt": true
+    },
+    "T09-R01": {
+      "criteria": [
+        "Названа исходная позиция.",
+        "Указано конкретное свидетельство, изменившее или ограничившее решение.",
+        "Указан оставшийся вопрос."
+      ],
+      "grading": "reflection",
+      "show_after_attempt": true
     }
   }
 }

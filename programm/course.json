@@ -51,7 +51,7 @@
           "hours": 3,
           "guided_question": "Как превратить обещание расчёта в проверяемую гипотезу; что показывает вспомогательный архив ESOL?",
           "independent_question": "Определить собственный endpoint, неизвестные условия, критерий и следующий опыт",
-          "dossier_result": "`research_protocol.json`, журнал гипотез",
+          "dossier_result": "`my_research/research_protocol.json`, `my_research/hypothesis_log.md`",
           "profile": "base",
           "theory": "theory/modules/M01/lessons/L02",
           "practice": "practicuum/modules/M01/lessons/L02",
