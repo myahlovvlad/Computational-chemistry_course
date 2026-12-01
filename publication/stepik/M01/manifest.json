@@ -17,9 +17,9 @@
     "reflection": 2,
     "numeric": 12
   },
-  "status": "MANUAL_STAGING_REVIEW_REQUIRED",
+  "status": "MANUAL_PACKAGE_PREPARED",
   "live_status": "NOT_RUN",
-  "source_policy": "Утверждённые тексты разделены по существующим заголовкам; без удаления содержания, задания не объединены. Позиции Stepik локальные.",
+  "source_policy": "Утверждённые тексты разделены по существующим заголовкам; без удаления содержания, задания не объединены. Позиции Stepik локальные. Технические дополнения: ключ самооценки L01, привязки T01–T03, реализация ранее утверждённой спецификации T01; смысловые правки отдельно в аудите.",
   "lessons": [
     {
       "id": "M01-S01",
@@ -1261,7 +1261,9 @@
           "part": 2,
           "parts": 2,
           "words": 530,
-          "assets": [],
+          "assets": [
+            "publication/stepik/M01-L02/assets/T01-solubility.html"
+          ],
           "position": 2,
           "global_id": "M01-L02:T01-P02",
           "assessment_key": null
@@ -1488,7 +1490,9 @@
           "part": 2,
           "parts": 2,
           "words": 701,
-          "assets": [],
+          "assets": [
+            "publication/stepik/M01-L02/assets/T02-uncertainty.html"
+          ],
           "position": 2,
           "global_id": "M01-L02:T02-P02",
           "assessment_key": null
@@ -1711,7 +1715,9 @@
           "part": 2,
           "parts": 2,
           "words": 715,
-          "assets": [],
+          "assets": [
+            "publication/stepik/M01-L02/assets/T03-regression.html"
+          ],
           "position": 2,
           "global_id": "M01-L02:T03-P02",
           "assessment_key": null

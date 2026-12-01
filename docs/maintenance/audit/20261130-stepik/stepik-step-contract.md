@@ -26,3 +26,7 @@
 ## Реализация для M01-L01 — 2026-12-01
 
 [Ручная последовательность из 48 шагов](https://github.com/myahlovvlad/Computational-chemistry_course/blob/main/publication/stepik/M01-L01/README.md) и manifest сформированы. Устаревшая таблица выше фиксирует промежуточное состояние; актуальные позиции определяются manifest.json. Адаптер Stepik API по-прежнему NOT_RUN.
+
+## M01 — актуальная платформенная карта
+
+В соответствии со справкой Stepik (https://help.stepik.org/article/54789) не более 16 шагов на урок. Два исходных урока (48+85=133) сохранены; 14 физических уроков, 152 шага, максимум 15. Карта `publication/stepik/M01/manifest.json`, отдельно 115 заданий/рефлексий. Не использовать прежний text-only adapter для этой карты. Статус Stepik NOT_RUN.

@@ -302,6 +302,15 @@
       "hint": null,
       "grading": "manual_or_self_assessment",
       "show_after_attempt": true
+    },
+    "T06-R01": {
+      "criteria": [
+        "Самооценка сопоставлена с фактическими ответами и выполненными действиями.",
+        "Указаны затруднения и материал для повторения."
+      ],
+      "grading": "reflection",
+      "show_after_attempt": true,
+      "points": 0
     }
   }
 }

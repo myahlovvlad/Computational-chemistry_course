@@ -1,0 +1,37 @@
+{
+  "protocol_id": "M01-B-001",
+  "version": 1,
+  "status": "PLANNED",
+  "question": null,
+  "hypothesis": null,
+  "object": {
+    "name": "Аторвастатин",
+    "chemical_form": null,
+    "source": null
+  },
+  "endpoint": null,
+  "unit": null,
+  "conditions": {
+    "solvent": null,
+    "temperature_C": null,
+    "pH": null
+  },
+  "threshold": null,
+  "preliminary_method": null,
+  "independent_verification": null,
+  "controls": [],
+  "replicates": {
+    "independent_preparations": null,
+    "reason": null
+  },
+  "decision_rule": {
+    "support": null,
+    "contradict": null,
+    "inconclusive": null
+  },
+  "uncertainty_method": null,
+  "unknowns": [],
+  "evidence_refs": [],
+  "limitations": [],
+  "next_action": null
+}

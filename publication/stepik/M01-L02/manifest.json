@@ -2,7 +2,7 @@
   "schema": "stepik-manual-publication-v1",
   "lesson_id": "M01-L02",
   "title": "Исследовательский вопрос",
-  "publication_status": "AUTHOR_APPROVED",
+  "publication_status": "AUTHOR_APPROVED_MANUAL_MAP",
   "adapter_status": "NOT_RUN",
   "step_count": 85,
   "counts": {
@@ -20,7 +20,10 @@
       "type": "text",
       "title": "Как сформулировать исследовательский вопрос?",
       "file": "steps/01-T01.md",
-      "source": "theory/modules/M01/lessons/L02/01_problem.md"
+      "source": "theory/modules/M01/lessons/L02/01_problem.md",
+      "assets": [
+        "assets/T01-solubility.html"
+      ]
     },
     {
       "position": 2,
@@ -174,7 +177,10 @@
       "type": "text",
       "title": "Что такое научная гипотеза и как её проверить?",
       "file": "steps/08-T02.md",
-      "source": "theory/modules/M01/lessons/L02/01b_hypothesis.md"
+      "source": "theory/modules/M01/lessons/L02/01b_hypothesis.md",
+      "assets": [
+        "assets/T02-uncertainty.html"
+      ]
     },
     {
       "position": 9,
@@ -324,7 +330,10 @@
       "type": "text",
       "title": "Как предсказывают растворимость вещества?",
       "file": "steps/15-T03.md",
-      "source": "theory/modules/M01/lessons/L02/01c_esol_prediction.md"
+      "source": "theory/modules/M01/lessons/L02/01c_esol_prediction.md",
+      "assets": [
+        "assets/T03-regression.html"
+      ]
     },
     {
       "position": 16,
