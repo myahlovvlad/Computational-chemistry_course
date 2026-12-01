@@ -4,13 +4,13 @@
   "title": "Исследовательский вопрос",
   "publication_status": "DRAFT_PARTIAL",
   "adapter_status": "NOT_RUN",
-  "step_count": 44,
+  "step_count": 55,
   "counts": {
-    "text": 5,
-    "choice_single": 22,
+    "text": 6,
+    "choice_single": 28,
     "choice_multiple": 4,
-    "open": 5,
-    "numeric": 8
+    "open": 6,
+    "numeric": 11
   },
   "steps": [
     {
@@ -879,6 +879,213 @@
       "type": "open",
       "title": "Какую вычислительную модель выбрать?",
       "file": "steps/44-T05-C01.md"
+    },
+    {
+      "position": 45,
+      "id": "T06",
+      "type": "text",
+      "title": "Как анализировать множество прогнозов?",
+      "file": "steps/45-T06.md",
+      "source": "theory/modules/M01/lessons/L02/01f_prediction_analysis.md",
+      "assets": [
+        "assets/T06-prediction-analysis.html"
+      ]
+    },
+    {
+      "position": 46,
+      "id": "T06-Q01",
+      "type": "choice_single",
+      "title": "Соответствие научных данных",
+      "file": "steps/46-T06-Q01.md",
+      "options": [
+        {
+          "id": "A",
+          "text": "Чтобы увеличить количество соединений"
+        },
+        {
+          "id": "B",
+          "text": "Чтобы сохранить связь между прогнозом и наблюдением одной исходной записи"
+        },
+        {
+          "id": "C",
+          "text": "Чтобы изменить молекулярную структуру"
+        },
+        {
+          "id": "D",
+          "text": "Чтобы автоматически уменьшить RMSE"
+        }
+      ],
+      "shuffle": true,
+      "retry": true
+    },
+    {
+      "position": 47,
+      "id": "T06-Q02",
+      "type": "choice_single",
+      "title": "Назначение цикла Python",
+      "file": "steps/47-T06-Q02.md",
+      "options": [
+        {
+          "id": "A",
+          "text": "Обрабатывает только первую запись"
+        },
+        {
+          "id": "B",
+          "text": "Сортирует все прогнозы"
+        },
+        {
+          "id": "C",
+          "text": "Последовательно выполняет заданные действия для каждой записи"
+        },
+        {
+          "id": "D",
+          "text": "Создаёт новую модель растворимости"
+        }
+      ],
+      "shuffle": true,
+      "retry": true
+    },
+    {
+      "position": 48,
+      "id": "T06-Q03",
+      "type": "choice_single",
+      "title": "Интерпретация диаграммы",
+      "file": "steps/48-T06-Q03.md",
+      "options": [
+        {
+          "id": "A",
+          "text": "Прогнозируемое значение больше экспериментального"
+        },
+        {
+          "id": "B",
+          "text": "Экспериментальное значение больше прогнозируемого"
+        },
+        {
+          "id": "C",
+          "text": "Оба значения равны"
+        },
+        {
+          "id": "D",
+          "text": "Химическая структура соединения определена неверно"
+        }
+      ],
+      "shuffle": true,
+      "retry": true
+    },
+    {
+      "position": 49,
+      "id": "T06-Q04",
+      "type": "choice_single",
+      "title": "Корреляция и согласие",
+      "file": "steps/49-T06-Q04.md",
+      "options": [
+        {
+          "id": "A",
+          "text": "Прогнозы совпадают с экспериментом"
+        },
+        {
+          "id": "B",
+          "text": "MAE равна нулю"
+        },
+        {
+          "id": "C",
+          "text": "Модель занижает растворимость"
+        },
+        {
+          "id": "D",
+          "text": "Несмотря на идеальную положительную корреляцию, модель завышает молярную растворимость в 100 раз"
+        }
+      ],
+      "shuffle": true,
+      "retry": true
+    },
+    {
+      "position": 50,
+      "id": "T06-Q05",
+      "type": "choice_single",
+      "title": "Интерпретация групповых метрик",
+      "file": "steps/50-T06-Q05.md",
+      "options": [
+        {
+          "id": "A",
+          "text": "Модель не допускает ошибок"
+        },
+        {
+          "id": "B",
+          "text": "Общий показатель может скрывать различия направлений ошибок между группами"
+        },
+        {
+          "id": "C",
+          "text": "Все группы имеют одинаковую MAE"
+        },
+        {
+          "id": "D",
+          "text": "Необходимо удалить группу с отрицательным Bias"
+        }
+      ],
+      "shuffle": true,
+      "retry": true
+    },
+    {
+      "position": 51,
+      "id": "T06-Q06",
+      "type": "choice_single",
+      "title": "Ограничения группировки",
+      "file": "steps/51-T06-Q06.md",
+      "options": [
+        {
+          "id": "A",
+          "text": "У нового вещества истинная растворимость заранее неизвестна"
+        },
+        {
+          "id": "B",
+          "text": "В Python нельзя разделять списки"
+        },
+        {
+          "id": "C",
+          "text": "Вычисление MAE возможно только для полного набора"
+        },
+        {
+          "id": "D",
+          "text": "Экспериментальные значения не используются при исследовании моделей"
+        }
+      ],
+      "shuffle": true,
+      "retry": true
+    },
+    {
+      "position": 52,
+      "id": "T06-N01",
+      "type": "numeric",
+      "title": "Обращение к записи",
+      "file": "steps/52-T06-N01.md",
+      "unit": "",
+      "retry": true
+    },
+    {
+      "position": 53,
+      "id": "T06-N02",
+      "type": "numeric",
+      "title": "Обработка списка в цикле",
+      "file": "steps/53-T06-N02.md",
+      "unit": "",
+      "retry": true
+    },
+    {
+      "position": 54,
+      "id": "T06-N03",
+      "type": "numeric",
+      "title": "Подсчёт записей по условию",
+      "file": "steps/54-T06-N03.md",
+      "unit": "",
+      "retry": true
+    },
+    {
+      "position": 55,
+      "id": "T06-C01",
+      "type": "open",
+      "title": "Что скрывается за общей ошибкой ESOL?",
+      "file": "steps/55-T06-C01.md"
     }
   ]
 }

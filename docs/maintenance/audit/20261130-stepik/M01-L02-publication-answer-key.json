@@ -346,6 +346,90 @@
       ],
       "grading": "manual_or_self_assessment",
       "show_after_attempt": true
+    },
+    "T06-Q01": {
+      "correct_option_ids": [
+        "B"
+      ],
+      "feedback": "Идентификатор позволяет прослеживать происхождение записи и сохранять правильное соответствие сравниваемых данных.",
+      "grading": "exact_set",
+      "show_after_attempt": true
+    },
+    "T06-Q02": {
+      "correct_option_ids": [
+        "C"
+      ],
+      "feedback": "Цикл позволяет повторять один алгоритм для всех элементов последовательности.",
+      "grading": "exact_set",
+      "show_after_attempt": true
+    },
+    "T06-Q03": {
+      "correct_option_ids": [
+        "A"
+      ],
+      "feedback": "При расположении точки выше диагонали её вертикальная координата больше горизонтальной. Следовательно, остаток положителен.",
+      "grading": "exact_set",
+      "show_after_attempt": true
+    },
+    "T06-Q04": {
+      "correct_option_ids": [
+        "D"
+      ],
+      "feedback": "Постоянное отклонение не нарушает линейную корреляцию (при ненулевой вариации наблюдений), но приводит к систематической ошибке. 10² = 100.",
+      "grading": "exact_set",
+      "show_after_attempt": true
+    },
+    "T06-Q05": {
+      "correct_option_ids": [
+        "B"
+      ],
+      "feedback": "Противоположные групповые смещения могут частично компенсировать друг друга при расчёте общего среднего.",
+      "grading": "exact_set",
+      "show_after_attempt": true
+    },
+    "T06-Q06": {
+      "correct_option_ids": [
+        "A"
+      ],
+      "feedback": "Группировка по наблюдаемой величине полезна для ретроспективного анализа, но не даёт непосредственно применимого правила для неизвестного объекта.",
+      "grading": "exact_set",
+      "show_after_attempt": true
+    },
+    "T06-N01": {
+      "value": -4,
+      "unit": "",
+      "absolute_tolerance": 0,
+      "feedback": "По ключу measured извлекается экспериментальное значение −4.",
+      "grading": "numeric_absolute_tolerance",
+      "show_after_attempt": true
+    },
+    "T06-N02": {
+      "value": 3,
+      "unit": "",
+      "absolute_tolerance": 0,
+      "feedback": "Цикл формирует список [1, 2, 0]. Сумма его элементов равна 3.",
+      "grading": "numeric_absolute_tolerance",
+      "show_after_attempt": true
+    },
+    "T06-N03": {
+      "value": 2,
+      "unit": "",
+      "absolute_tolerance": 0,
+      "feedback": "Условию удовлетворяют −5 и −4. Значение −3 не включается, поскольку используется строгое неравенство.",
+      "grading": "numeric_absolute_tolerance",
+      "show_after_attempt": true
+    },
+    "T06-C01": {
+      "criteria": [
+        "Объяснено, почему общий Bias не характеризует направление ошибок каждой группы.",
+        "Правильно интерпретированы знаки групповых остатков.",
+        "Сопоставлены MAE и RMSE двух групп.",
+        "Обнаруженная закономерность не представлена как доказательство её причины.",
+        "Учтено, что группы образованы по наблюдаемому logS.",
+        "Предложена дальнейшая независимая проверка модели."
+      ],
+      "grading": "manual_or_self_assessment",
+      "show_after_attempt": true
     }
   }
 }
