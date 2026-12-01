@@ -261,6 +261,91 @@
       ],
       "grading": "manual_or_self_assessment",
       "show_after_attempt": true
+    },
+    "T05-Q01": {
+      "correct_option_ids": [
+        "B"
+      ],
+      "feedback": "Нулевое среднее знаковых остатков не означает их отсутствия. В этом примере абсолютные ошибки ненулевые.",
+      "grading": "exact_set",
+      "show_after_attempt": true
+    },
+    "T05-Q02": {
+      "correct_option_ids": [
+        "C"
+      ],
+      "feedback": "Модуль сохраняет величину отклонения, устраняя его знак. Поэтому положительные и отрицательные ошибки не компенсируют друг друга.",
+      "grading": "exact_set",
+      "show_after_attempt": true
+    },
+    "T05-Q03": {
+      "correct_option_ids": [
+        "A"
+      ],
+      "feedback": "Квадрат ошибки усиливает относительный вклад больших отклонений в MSE; извлечение корня возвращает показатель к исходной шкале.",
+      "grading": "exact_set",
+      "show_after_attempt": true
+    },
+    "T05-Q04": {
+      "correct_option_ids": [
+        "D"
+      ],
+      "feedback": "Метрики характеризуют конкретный набор данных. Для переноса вывода на другое вещество необходимо отдельно обосновать пригодность модели.",
+      "grading": "exact_set",
+      "show_after_attempt": true
+    },
+    "T05-N01": {
+      "value": 1,
+      "unit": "",
+      "absolute_tolerance": 0.001,
+      "feedback": "e = −3 − (−4) = +1. Модель завышает молярную растворимость в десять раз.",
+      "grading": "numeric_absolute_tolerance",
+      "show_after_attempt": true
+    },
+    "T05-N02": {
+      "value": -1,
+      "unit": "",
+      "absolute_tolerance": 0.001,
+      "feedback": "e = −3 − (−2) = −1. Модель занижает молярную растворимость в десять раз.",
+      "grading": "numeric_absolute_tolerance",
+      "show_after_attempt": true
+    },
+    "T05-N03": {
+      "value": -0.333,
+      "unit": "",
+      "absolute_tolerance": 0.0005,
+      "feedback": "Bias = (1 − 2 + 0) / 3 ≈ −0,333.",
+      "grading": "numeric_absolute_tolerance",
+      "show_after_attempt": true
+    },
+    "T05-N04": {
+      "value": 1,
+      "unit": "",
+      "absolute_tolerance": 0.001,
+      "feedback": "MAE = (1 + 2 + 0) / 3 = 1.",
+      "grading": "numeric_absolute_tolerance",
+      "show_after_attempt": true
+    },
+    "T05-N05": {
+      "value": 1.291,
+      "unit": "",
+      "absolute_tolerance": 0.0005,
+      "feedback": "RMSE = √[(1 + 4 + 0) / 3] = √(5/3) ≈ 1,291.",
+      "grading": "numeric_absolute_tolerance",
+      "show_after_attempt": true
+    },
+    "T05-C01": {
+      "feedback": "A: Bias=0, MAE=1, RMSE=1, max|e|=1. B: Bias=+1, MAE=1, RMSE=2, max|e|=4. A удовлетворяет обоим критериям; B — только MAE. Остаток +4 означает завышение в 10 000 раз. Предпочтение A ограничено четырьмя записями; нужна независимая проверка.",
+      "criteria": [
+        "Правильно рассчитаны показатели обеих моделей.",
+        "Объяснена причина одинаковой MAE и различной RMSE.",
+        "Установлено соответствие заранее выбранным критериям.",
+        "Правильно интерпретирована крупная логарифмическая ошибка.",
+        "Вывод ограничен исследованным набором соединений.",
+        "Обоснована необходимость дополнительной независимой проверки."
+      ],
+      "grading": "manual_or_self_assessment",
+      "show_after_attempt": true
     }
   }
 }

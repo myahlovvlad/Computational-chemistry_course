@@ -4,13 +4,13 @@
   "title": "Исследовательский вопрос",
   "publication_status": "DRAFT_PARTIAL",
   "adapter_status": "NOT_RUN",
-  "step_count": 33,
+  "step_count": 44,
   "counts": {
-    "text": 4,
-    "choice_single": 18,
+    "text": 5,
+    "choice_single": 22,
     "choice_multiple": 4,
-    "open": 4,
-    "numeric": 3
+    "open": 5,
+    "numeric": 8
   },
   "steps": [
     {
@@ -708,6 +708,177 @@
       "type": "open",
       "title": "От компьютерного прогноза к лабораторному решению",
       "file": "steps/33-T04-C01.md"
+    },
+    {
+      "position": 34,
+      "id": "T05",
+      "type": "text",
+      "title": "Как оценить ошибку компьютерного прогноза?",
+      "file": "steps/34-T05.md",
+      "source": "theory/modules/M01/lessons/L02/01e_prediction_errors.md",
+      "assets": [
+        "assets/T05-error-metrics.html"
+      ]
+    },
+    {
+      "position": 35,
+      "id": "T05-Q01",
+      "type": "choice_single",
+      "title": "Интерпретация средней ошибки",
+      "file": "steps/35-T05-Q01.md",
+      "options": [
+        {
+          "id": "A",
+          "text": "Все прогнозы совпадают с измерениями"
+        },
+        {
+          "id": "B",
+          "text": "Положительные и отрицательные остатки компенсируют друг друга"
+        },
+        {
+          "id": "C",
+          "text": "MAE также равна нулю"
+        },
+        {
+          "id": "D",
+          "text": "Все соединения имеют одинаковую растворимость"
+        }
+      ],
+      "shuffle": true,
+      "retry": true
+    },
+    {
+      "position": 36,
+      "id": "T05-Q02",
+      "type": "choice_single",
+      "title": "Назначение абсолютной ошибки",
+      "file": "steps/36-T05-Q02.md",
+      "options": [
+        {
+          "id": "A",
+          "text": "Чтобы увеличить число наблюдений"
+        },
+        {
+          "id": "B",
+          "text": "Чтобы устранить влияние крупных ошибок"
+        },
+        {
+          "id": "C",
+          "text": "Чтобы устранить взаимную компенсацию остатков противоположных знаков"
+        },
+        {
+          "id": "D",
+          "text": "Чтобы перевести растворимость из моль/л в г/л"
+        }
+      ],
+      "shuffle": true,
+      "retry": true
+    },
+    {
+      "position": 37,
+      "id": "T05-Q03",
+      "type": "choice_single",
+      "title": "Чувствительность к крупным ошибкам",
+      "file": "steps/37-T05-Q03.md",
+      "options": [
+        {
+          "id": "A",
+          "text": "При вычислении RMSE остатки возводятся в квадрат"
+        },
+        {
+          "id": "B",
+          "text": "RMSE учитывает только положительные остатки"
+        },
+        {
+          "id": "C",
+          "text": "RMSE рассчитывается по меньшему числу наблюдений"
+        },
+        {
+          "id": "D",
+          "text": "RMSE исключает значения, равные нулю"
+        }
+      ],
+      "shuffle": true,
+      "retry": true
+    },
+    {
+      "position": 38,
+      "id": "T05-Q04",
+      "type": "choice_single",
+      "title": "Границы интерпретации метрик",
+      "file": "steps/38-T05-Q04.md",
+      "options": [
+        {
+          "id": "A",
+          "text": "Да, если в наборе более тысячи записей"
+        },
+        {
+          "id": "B",
+          "text": "Да, если RMSE также мала"
+        },
+        {
+          "id": "C",
+          "text": "Да, если известна молекулярная масса аторвастатина"
+        },
+        {
+          "id": "D",
+          "text": "Нет, необходимы сведения об области применимости, химической форме, условиях и независимой проверке"
+        }
+      ],
+      "shuffle": true,
+      "retry": true
+    },
+    {
+      "position": 39,
+      "id": "T05-N01",
+      "type": "numeric",
+      "title": "Вычисление положительного остатка",
+      "file": "steps/39-T05-N01.md",
+      "unit": "",
+      "retry": true
+    },
+    {
+      "position": 40,
+      "id": "T05-N02",
+      "type": "numeric",
+      "title": "Вычисление отрицательного остатка",
+      "file": "steps/40-T05-N02.md",
+      "unit": "",
+      "retry": true
+    },
+    {
+      "position": 41,
+      "id": "T05-N03",
+      "type": "numeric",
+      "title": "Расчёт средней ошибки со знаком",
+      "file": "steps/41-T05-N03.md",
+      "unit": "",
+      "retry": true
+    },
+    {
+      "position": 42,
+      "id": "T05-N04",
+      "type": "numeric",
+      "title": "Расчёт MAE",
+      "file": "steps/42-T05-N04.md",
+      "unit": "",
+      "retry": true
+    },
+    {
+      "position": 43,
+      "id": "T05-N05",
+      "type": "numeric",
+      "title": "Расчёт RMSE",
+      "file": "steps/43-T05-N05.md",
+      "unit": "",
+      "retry": true
+    },
+    {
+      "position": 44,
+      "id": "T05-C01",
+      "type": "open",
+      "title": "Какую вычислительную модель выбрать?",
+      "file": "steps/44-T05-C01.md"
     }
   ]
 }
