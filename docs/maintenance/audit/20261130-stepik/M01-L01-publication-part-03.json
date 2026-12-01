@@ -1,0 +1,283 @@
+{
+  "steps": [
+    {
+      "position": 35,
+      "id": "A-Q01",
+      "type": "open",
+      "title": "Прогноз перед разбором A",
+      "file": "steps/35-A-Q01.md",
+      "source": "practicuum/modules/M01/lessons/L01/steps/01_case.md",
+      "source_blob": "9e527452cf9d18f320801bad4edd639b39f87018"
+    },
+    {
+      "position": 36,
+      "id": "A-Q02",
+      "type": "open",
+      "title": "Граница структурных сведений",
+      "file": "steps/36-A-Q02.md",
+      "source": "practicuum/modules/M01/lessons/L01/steps/01_case.md",
+      "source_blob": "9e527452cf9d18f320801bad4edd639b39f87018"
+    },
+    {
+      "position": 37,
+      "id": "A",
+      "type": "practice_text",
+      "title": "Разбор A: истрадефиллин",
+      "file": "steps/37-A.md",
+      "source": "practicuum/modules/M01/lessons/L01/steps/01_case.md",
+      "source_blob": "9e527452cf9d18f320801bad4edd639b39f87018"
+    },
+    {
+      "position": 38,
+      "id": "B",
+      "type": "practice_text",
+      "title": "Самостоятельная лабораторная B: аторвастатин",
+      "file": "steps/38-B.md",
+      "source": "practicuum/modules/M01/lessons/L01/steps/02_lab.md",
+      "source_blob": "230b1328b07304c75485206713a89340ad2748e8"
+    },
+    {
+      "position": 39,
+      "id": "B-C01",
+      "type": "open",
+      "title": "Разделить утверждения",
+      "file": "steps/39-B-C01.md",
+      "source": "practicuum/modules/M01/lessons/L01/steps/02_lab.md",
+      "source_blob": "230b1328b07304c75485206713a89340ad2748e8"
+    },
+    {
+      "position": 40,
+      "id": "T05-D01",
+      "type": "open",
+      "title": "Первая исследовательская запись",
+      "file": "steps/40-T05-D01.md",
+      "source": "docs/maintenance/audit/20261130-stepik/M01-L01-step-1.1.5-case.md",
+      "source_blob": "0d86235f82f02be97f99bacfe2189e986a5313c5",
+      "additional_source": "practicuum/modules/M01/lessons/L01/steps/02_lab.md"
+    },
+    {
+      "position": 41,
+      "id": "B-C03",
+      "type": "open",
+      "title": "Следующее свидетельство и карта понятий",
+      "file": "steps/41-B-C03.md",
+      "source": "practicuum/modules/M01/lessons/L01/steps/02_lab.md",
+      "source_blob": "230b1328b07304c75485206713a89340ad2748e8"
+    },
+    {
+      "position": 42,
+      "id": "T06",
+      "type": "text",
+      "title": "От научного интереса к исследовательской задаче",
+      "file": "steps/42-T06.md",
+      "source": "theory/modules/M01/lessons/L01/90_research_transition.md",
+      "source_blob": "180a2732d28e7ea01b1136b69065ddd7018a6967"
+    },
+    {
+      "position": 43,
+      "id": "T06-Q01",
+      "type": "choice_single",
+      "title": "Исследователь получил цифровую запись химической структуры вещества. Какой вывод он может сделать непосредственно на основании этой записи?",
+      "file": "steps/43-T06-Q01.md",
+      "source": "docs/maintenance/audit/20261130-stepik/M01-L01-step-1.1.6-quiz.md",
+      "source_blob": "a5106c2457c7fc92333414119b250430f718fdfd",
+      "options": [
+        {
+          "id": "A",
+          "text": "Определить представленное химическое строение молекулы"
+        },
+        {
+          "id": "B",
+          "text": "Установить чистоту конкретного образца"
+        },
+        {
+          "id": "C",
+          "text": "Определить фактическую растворимость вещества"
+        },
+        {
+          "id": "D",
+          "text": "Доказать эффективность вещества как лекарственного препарата"
+        }
+      ],
+      "shuffle": true,
+      "retry": true
+    },
+    {
+      "position": 44,
+      "id": "T06-Q02",
+      "type": "choice_single",
+      "title": "Необходимо выяснить, уменьшает ли некоторое вещество активность фермента. Какой источник данных наиболее непосредственно отвечает на этот вопрос?",
+      "file": "steps/44-T06-Q02.md",
+      "source": "docs/maintenance/audit/20261130-stepik/M01-L01-step-1.1.6-quiz.md",
+      "source_blob": "a5106c2457c7fc92333414119b250430f718fdfd",
+      "options": [
+        {
+          "id": "A",
+          "text": "Строка SMILES"
+        },
+        {
+          "id": "B",
+          "text": "Прогноз молекулярной массы"
+        },
+        {
+          "id": "C",
+          "text": "Сравнение скорости ферментативной реакции в присутствии и отсутствии вещества при сопоставимых условиях"
+        },
+        {
+          "id": "D",
+          "text": "Структурная формула молекулы"
+        }
+      ],
+      "shuffle": true,
+      "retry": true
+    },
+    {
+      "position": 45,
+      "id": "T06-Q03",
+      "type": "choice_single",
+      "title": "Вычислительная программа успешно завершила расчёт свойства вещества. Что это означает?",
+      "file": "steps/45-T06-Q03.md",
+      "source": "docs/maintenance/audit/20261130-stepik/M01-L01-step-1.1.6-quiz.md",
+      "source_blob": "a5106c2457c7fc92333414119b250430f718fdfd",
+      "options": [
+        {
+          "id": "A",
+          "text": "Модель экспериментально подтверждена"
+        },
+        {
+          "id": "B",
+          "text": "Программа завершила вычисления без обнаруженной ошибки, но научная достоверность результата требует отдельной проверки"
+        },
+        {
+          "id": "C",
+          "text": "Результат обязательно соответствует реальному веществу"
+        },
+        {
+          "id": "D",
+          "text": "Лабораторная проверка больше не требуется"
+        }
+      ],
+      "shuffle": true,
+      "retry": true
+    },
+    {
+      "position": 46,
+      "id": "T06-Q04",
+      "type": "choice_single",
+      "title": "Какой вопрос сформулирован наиболее конкретно и допускает экспериментальную проверку?",
+      "file": "steps/46-T06-Q04.md",
+      "source": "docs/maintenance/audit/20261130-stepik/M01-L01-step-1.1.6-quiz.md",
+      "source_blob": "a5106c2457c7fc92333414119b250430f718fdfd",
+      "options": [
+        {
+          "id": "A",
+          "text": "Хорошее ли это вещество?"
+        },
+        {
+          "id": "B",
+          "text": "Интересна ли его химическая структура?"
+        },
+        {
+          "id": "C",
+          "text": "Можно ли использовать современные вычислительные методы?"
+        },
+        {
+          "id": "D",
+          "text": "Можно ли приготовить водный раствор вещества X с концентрацией 1 г/л при 25 °C и заданном pH?"
+        }
+      ],
+      "shuffle": true,
+      "retry": true
+    },
+    {
+      "position": 47,
+      "id": "T06-C01",
+      "type": "open",
+      "title": "От общего вопроса к конкретному исследованию",
+      "file": "steps/47-T06-C01.md",
+      "source": "docs/maintenance/audit/20261130-stepik/M01-L01-step-1.1.6-case.md",
+      "source_blob": "9f8bed4aaf7a0e8022348eb23e41699118451199"
+    },
+    {
+      "position": 48,
+      "id": "T06-R01",
+      "type": "reflection",
+      "title": "Чему я научился?",
+      "file": "steps/48-T06-R01.md",
+      "source": "docs/maintenance/audit/20261130-stepik/M01-L01-step-1.1.6-case.md",
+      "source_blob": "9f8bed4aaf7a0e8022348eb23e41699118451199",
+      "grading": "ungraded",
+      "purpose": "self_assessment"
+    }
+  ],
+  "keys": {
+    "A-Q01": {
+      "feedback": "Нет. Нужны данные о проницаемости или концентрации в соответствующей биологической системе, с условиями и контролями.",
+      "hint": null,
+      "grading": "manual_or_self_assessment",
+      "show_after_attempt": true
+    },
+    "A-Q02": {
+      "feedback": "Запись описывает опубликованный комплекс; метаданные не определяют экспозицию и проницаемость. Нужны отдельные соответствующие измерения.",
+      "hint": null,
+      "grading": "manual_or_self_assessment",
+      "show_after_attempt": true
+    },
+    "B-C01": {
+      "feedback": "Объект, представление и экспериментально полученная структурная модель не равнозначны. Связь в изученном комплексе не измеряет доставку в печень.",
+      "hint": "Разделите взаимодействие с белком и достижение клеток в определённой концентрации.",
+      "grading": "manual_or_self_assessment",
+      "show_after_attempt": true
+    },
+    "T05-D01": {
+      "feedback": "Критерии: вопрос определён, источник прослеживается, наблюдение отделено от интерпретации, ограничения названы, дальнейшее исследование отвечает вопросу. Текст можно скопировать в досье. Заполнение всех полей не гарантирует научной корректности.",
+      "hint": null,
+      "grading": "manual_or_self_assessment",
+      "show_after_attempt": true
+    },
+    "B-C03": {
+      "feedback": "Вопрос допускает проверку; источник поддерживает именно названную часть вывода; неизвестные условия сохранены; следующий опыт отвечает оставшемуся вопросу. Связь содержит объяснение, источник, ограничение и следующую проверку. Наличие пустого файла не означает завершения работы.",
+      "hint": null,
+      "grading": "manual_or_self_assessment",
+      "show_after_attempt": true
+    },
+    "T06-Q01": {
+      "correct_option_ids": [
+        "A"
+      ],
+      "feedback": "Цифровое представление содержит сведения о химическом строении, но не заменяет экспериментального исследования конкретного образца.",
+      "grading": "exact_set",
+      "show_after_attempt": true
+    },
+    "T06-Q02": {
+      "correct_option_ids": [
+        "C"
+      ],
+      "feedback": "Биохимический эксперимент с подходящими контролями позволяет оценить изменение активности фермента. Структурные данные сами по себе не измеряют её.",
+      "grading": "exact_set",
+      "show_after_attempt": true
+    },
+    "T06-Q03": {
+      "correct_option_ids": [
+        "B"
+      ],
+      "feedback": "Техническая корректность выполнения программы и научная пригодность модели являются различными характеристиками исследования.",
+      "grading": "exact_set",
+      "show_after_attempt": true
+    },
+    "T06-Q04": {
+      "correct_option_ids": [
+        "D"
+      ],
+      "feedback": "В последнем вопросе определены интересующее свойство, среда, температура и количественный критерий. Для полного протокола также потребуется уточнить химическую форму и другие существенные условия.",
+      "grading": "exact_set",
+      "show_after_attempt": true
+    },
+    "T06-C01": {
+      "feedback": "1. Определён объект исследования и его химическая форма.\n2. Указаны существенные условия: температура, состав среды и другие необходимые параметры.\n3. Определена продолжительность наблюдения.\n4. Указано, какую величину необходимо измерить для оценки устойчивости.\n5. Предложен критерий, позволяющий принять решение об устойчивости вещества.",
+      "hint": null,
+      "grading": "manual_or_self_assessment",
+      "show_after_attempt": true
+    }
+  }
+}
