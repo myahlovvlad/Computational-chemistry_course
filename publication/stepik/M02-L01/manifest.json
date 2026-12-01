@@ -4,14 +4,14 @@
   "title": "Воспроизводимая среда",
   "publication_status": "PARTIAL_AUTHOR_APPROVED",
   "adapter_status": "NOT_RUN",
-  "step_count": 37,
+  "step_count": 50,
   "counts": {
-    "text": 4,
-    "choice_single": 22,
+    "text": 6,
+    "choice_single": 30,
     "numeric": 4,
-    "open": 4,
-    "matching": 1,
-    "practice_text": 2
+    "open": 5,
+    "matching": 2,
+    "practice_text": 3
   },
   "steps": [
     {
@@ -782,6 +782,311 @@
       "type": "practice_text",
       "title": "Первый воспроизводимый расчёт на Python",
       "file": "steps/37-T03-P01.md"
+    },
+    {
+      "position": 38,
+      "id": "T04",
+      "type": "text",
+      "title": "Как настроить воспроизводимую вычислительную среду?",
+      "file": "steps/38-T04.md",
+      "source": "theory/modules/M02/lessons/L01/01e_reproducible_environment.md",
+      "assets": [
+        "assets/T04-environment.html"
+      ]
+    },
+    {
+      "position": 39,
+      "id": "T04-D01",
+      "type": "text",
+      "title": "Настройка рабочей среды",
+      "file": "steps/39-T04-D01.md",
+      "source": "theory/modules/M02/lessons/L01/01f_environment_setup.md",
+      "assets": [
+        "assets/T04-environment.html"
+      ]
+    },
+    {
+      "position": 40,
+      "id": "T04-Q01",
+      "type": "choice_single",
+      "title": "Назначение библиотеки",
+      "file": "steps/40-T04-Q01.md",
+      "options": [
+        {
+          "id": "A",
+          "text": "Для замены всех исходных данных"
+        },
+        {
+          "id": "B",
+          "text": "Для повторного использования готовых программных компонентов"
+        },
+        {
+          "id": "C",
+          "text": "Для изменения операционной системы"
+        },
+        {
+          "id": "D",
+          "text": "Для гарантированного доказательства гипотез"
+        }
+      ],
+      "shuffle": true,
+      "retry": true
+    },
+    {
+      "position": 41,
+      "id": "T04-Q02",
+      "type": "choice_single",
+      "title": "Программная зависимость",
+      "file": "steps/41-T04-Q02.md",
+      "options": [
+        {
+          "id": "A",
+          "text": "Экспериментальным результатом"
+        },
+        {
+          "id": "B",
+          "text": "Операционной системой"
+        },
+        {
+          "id": "C",
+          "text": "Программной зависимостью"
+        },
+        {
+          "id": "D",
+          "text": "Файловой системой"
+        }
+      ],
+      "shuffle": true,
+      "retry": true
+    },
+    {
+      "position": 42,
+      "id": "T04-Q03",
+      "type": "choice_single",
+      "title": "Изоляция окружений",
+      "file": "steps/42-T04-Q03.md",
+      "options": [
+        {
+          "id": "A",
+          "text": "Создать отдельное окружение для каждого проекта"
+        },
+        {
+          "id": "B",
+          "text": "Удалить исходные данные"
+        },
+        {
+          "id": "C",
+          "text": "Обновлять общую библиотеку перед каждым расчётом без фиксации версии"
+        },
+        {
+          "id": "D",
+          "text": "Использовать один Notebook для обоих проектов"
+        }
+      ],
+      "shuffle": true,
+      "retry": true
+    },
+    {
+      "position": 43,
+      "id": "T04-Q04",
+      "type": "choice_single",
+      "title": "Требование к Python",
+      "file": "steps/43-T04-Q04.md",
+      "options": [
+        {
+          "id": "A",
+          "text": "Разрешена только 3.13"
+        },
+        {
+          "id": "B",
+          "text": "Разрешена любая версия"
+        },
+        {
+          "id": "C",
+          "text": "Python не требуется"
+        },
+        {
+          "id": "D",
+          "text": "Допускаются версии от 3.12 включительно до 3.13 исключительно"
+        }
+      ],
+      "shuffle": true,
+      "retry": true
+    },
+    {
+      "position": 44,
+      "id": "T04-Q05",
+      "type": "choice_single",
+      "title": "Назначение lock-файла",
+      "file": "steps/44-T04-Q05.md",
+      "options": [
+        {
+          "id": "A",
+          "text": "Для хранения спектров"
+        },
+        {
+          "id": "B",
+          "text": "Для фиксации разрешённых программных зависимостей"
+        },
+        {
+          "id": "C",
+          "text": "Для сохранения пароля"
+        },
+        {
+          "id": "D",
+          "text": "Для повышения растворимости"
+        }
+      ],
+      "shuffle": true,
+      "retry": true
+    },
+    {
+      "position": 45,
+      "id": "T04-Q06",
+      "type": "choice_single",
+      "title": "Выбор профиля",
+      "file": "steps/45-T04-Q06.md",
+      "options": [
+        {
+          "id": "A",
+          "text": "docking"
+        },
+        {
+          "id": "B",
+          "text": "quantum"
+        },
+        {
+          "id": "C",
+          "text": "base"
+        },
+        {
+          "id": "D",
+          "text": "Все профили"
+        }
+      ],
+      "shuffle": true,
+      "retry": true
+    },
+    {
+      "position": 46,
+      "id": "T04-Q07",
+      "type": "choice_single",
+      "title": "Выбор ядра",
+      "file": "steps/46-T04-Q07.md",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ядро использует другое окружение, в котором RDKit отсутствует"
+        },
+        {
+          "id": "B",
+          "text": "RDKit является файловой системой"
+        },
+        {
+          "id": "C",
+          "text": "Любое ядро видит все пакеты компьютера"
+        },
+        {
+          "id": "D",
+          "text": "Notebook не поддерживает Python"
+        }
+      ],
+      "shuffle": true,
+      "retry": true
+    },
+    {
+      "position": 47,
+      "id": "T04-Q08",
+      "type": "choice_single",
+      "title": "Контроль работоспособности",
+      "file": "steps/47-T04-Q08.md",
+      "options": [
+        {
+          "id": "A",
+          "text": "Все модели доказаны"
+        },
+        {
+          "id": "B",
+          "text": "Дополнительные проверки не нужны"
+        },
+        {
+          "id": "C",
+          "text": "Все библиотеки работают правильно"
+        },
+        {
+          "id": "D",
+          "text": "Конкретный контрольный расчёт выполнен корректно в проверенных условиях"
+        }
+      ],
+      "shuffle": true,
+      "retry": true
+    },
+    {
+      "position": 48,
+      "id": "T04-M01",
+      "type": "matching",
+      "title": "Назначение инструментов",
+      "file": "steps/48-T04-M01.md",
+      "left": [
+        {
+          "id": "L1",
+          "text": "pip"
+        },
+        {
+          "id": "L2",
+          "text": "venv"
+        },
+        {
+          "id": "L3",
+          "text": "pyproject.toml"
+        },
+        {
+          "id": "L4",
+          "text": "uv.lock"
+        },
+        {
+          "id": "L5",
+          "text": "Jupyter kernel"
+        }
+      ],
+      "right": [
+        {
+          "id": "R1",
+          "text": "Установка пакетов Python"
+        },
+        {
+          "id": "R2",
+          "text": "Создание виртуального окружения"
+        },
+        {
+          "id": "R3",
+          "text": "Описание требований проекта"
+        },
+        {
+          "id": "R4",
+          "text": "Фиксация разрешённых зависимостей"
+        },
+        {
+          "id": "R5",
+          "text": "Выполнение кода ячеек"
+        }
+      ],
+      "shuffle": true,
+      "retry": true
+    },
+    {
+      "position": 49,
+      "id": "T04-C01",
+      "type": "open",
+      "title": "Почему установленная библиотека недоступна в Notebook?",
+      "file": "steps/49-T04-C01.md"
+    },
+    {
+      "position": 50,
+      "id": "T04-P01",
+      "type": "practice_text",
+      "title": "Подготовка воспроизводимого вычислительного окружения",
+      "file": "steps/50-T04-P01.md"
     }
   ]
 }

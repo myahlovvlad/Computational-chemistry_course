@@ -276,6 +276,107 @@
       "feedback": "Повтор второй ячейки исправляет текущий вывод, но для воспроизводимости нужно исправить порядок инструкций и проверить в свежем ядре.",
       "grading": "manual_or_self_assessment",
       "show_after_attempt": true
+    },
+    "T04-Q01": {
+      "correct_option_ids": [
+        "B"
+      ],
+      "feedback": "Библиотеки предоставляют готовые инструменты.",
+      "grading": "exact_set",
+      "show_after_attempt": true
+    },
+    "T04-Q02": {
+      "correct_option_ids": [
+        "C"
+      ],
+      "feedback": "RDKit необходим для соответствующих операций.",
+      "grading": "exact_set",
+      "show_after_attempt": true
+    },
+    "T04-Q03": {
+      "correct_option_ids": [
+        "A"
+      ],
+      "feedback": "Раздельные окружения сохраняют независимые наборы пакетов.",
+      "grading": "exact_set",
+      "show_after_attempt": true
+    },
+    "T04-Q04": {
+      "correct_option_ids": [
+        "D"
+      ],
+      "feedback": "Требование задаёт диапазон совместимости.",
+      "grading": "exact_set",
+      "show_after_attempt": true
+    },
+    "T04-Q05": {
+      "correct_option_ids": [
+        "B"
+      ],
+      "feedback": "Lock-файл помогает восстановить согласованный набор зависимостей.",
+      "grading": "exact_set",
+      "show_after_attempt": true
+    },
+    "T04-Q06": {
+      "correct_option_ids": [
+        "C"
+      ],
+      "feedback": "M01/M02 используют base.",
+      "grading": "exact_set",
+      "show_after_attempt": true
+    },
+    "T04-Q07": {
+      "correct_option_ids": [
+        "A"
+      ],
+      "feedback": "Доступность пакетов зависит от окружения.",
+      "grading": "exact_set",
+      "show_after_attempt": true
+    },
+    "T04-Q08": {
+      "correct_option_ids": [
+        "D"
+      ],
+      "feedback": "Один расчёт подтверждает ограниченную часть работоспособности.",
+      "grading": "exact_set",
+      "show_after_attempt": true
+    },
+    "T04-M01": {
+      "pairs": [
+        {
+          "left_id": "L1",
+          "right_id": "R1"
+        },
+        {
+          "left_id": "L2",
+          "right_id": "R2"
+        },
+        {
+          "left_id": "L3",
+          "right_id": "R3"
+        },
+        {
+          "left_id": "L4",
+          "right_id": "R4"
+        },
+        {
+          "left_id": "L5",
+          "right_id": "R5"
+        }
+      ],
+      "grading": "exact_pairs",
+      "show_after_attempt": true
+    },
+    "T04-C01": {
+      "criteria": [
+        "Различие base и chem",
+        "Сравнение интерпретаторов",
+        "Учтены требования задачи",
+        "Выбор подходящего ядра и повторная проверка",
+        "Нет необоснованного изменения системного Python"
+      ],
+      "grading": "manual_or_self_assessment",
+      "show_after_attempt": true
     }
   }
 }
