@@ -1,0 +1,270 @@
+{
+  "schema": "stepik-manual-publication-v1",
+  "lesson_id": "M02-L01",
+  "title": "Воспроизводимая среда",
+  "publication_status": "PARTIAL_AUTHOR_APPROVED",
+  "adapter_status": "NOT_RUN",
+  "step_count": 12,
+  "counts": {
+    "text": 2,
+    "choice_single": 8,
+    "numeric": 1,
+    "open": 1
+  },
+  "steps": [
+    {
+      "position": 1,
+      "id": "T01",
+      "type": "text",
+      "title": "Почему один и тот же расчёт даёт разные результаты?",
+      "file": "steps/01-T01.md",
+      "source": "theory/modules/M02/lessons/L01/01a_reproducibility.md",
+      "assets": [
+        "assets/T01-reproducibility.html"
+      ]
+    },
+    {
+      "position": 2,
+      "id": "T01-D01",
+      "type": "text",
+      "title": "Как измеряется качество вычислительной модели?",
+      "file": "steps/02-T01-D01.md",
+      "source": "theory/modules/M02/lessons/L01/01b_quality_metrics.md",
+      "assets": [
+        "assets/T01-quality-metrics.html"
+      ]
+    },
+    {
+      "position": 3,
+      "id": "T01-Q01",
+      "type": "choice_single",
+      "title": "Причина изменения результата",
+      "file": "steps/03-T01-Q01.md",
+      "options": [
+        {
+          "id": "A",
+          "text": "Модель стала точнее"
+        },
+        {
+          "id": "B",
+          "text": "Изменился набор данных, на котором рассчитана ошибка"
+        },
+        {
+          "id": "C",
+          "text": "Алгоритм автоматически исправился"
+        },
+        {
+          "id": "D",
+          "text": "Первоначальное значение MAE было неверным"
+        }
+      ],
+      "shuffle": true,
+      "retry": true
+    },
+    {
+      "position": 4,
+      "id": "T01-Q02",
+      "type": "choice_single",
+      "title": "Идентичность файлов",
+      "file": "steps/04-T01-Q02.md",
+      "options": [
+        {
+          "id": "A",
+          "text": "Да, всегда"
+        },
+        {
+          "id": "B",
+          "text": "Да, если расширение JSON"
+        },
+        {
+          "id": "C",
+          "text": "Нет, содержимое необходимо проверить отдельно"
+        },
+        {
+          "id": "D",
+          "text": "Да, если файлы открываются в одной программе"
+        }
+      ],
+      "shuffle": true,
+      "retry": true
+    },
+    {
+      "position": 5,
+      "id": "T01-Q03",
+      "type": "choice_single",
+      "title": "Вычислительная среда",
+      "file": "steps/05-T01-Q03.md",
+      "options": [
+        {
+          "id": "A",
+          "text": "Версии программ, библиотек и параметры запуска"
+        },
+        {
+          "id": "B",
+          "text": "Только имя автора"
+        },
+        {
+          "id": "C",
+          "text": "Только размер экрана"
+        },
+        {
+          "id": "D",
+          "text": "Только дату создания отчёта"
+        }
+      ],
+      "shuffle": true,
+      "retry": true
+    },
+    {
+      "position": 6,
+      "id": "T01-Q04",
+      "type": "choice_single",
+      "title": "Научная корректность",
+      "file": "steps/06-T01-Q04.md",
+      "options": [
+        {
+          "id": "A",
+          "text": "Формула обязательно верна"
+        },
+        {
+          "id": "B",
+          "text": "Гипотеза доказана"
+        },
+        {
+          "id": "C",
+          "text": "Эксперимент больше не нужен"
+        },
+        {
+          "id": "D",
+          "text": "Совпадение расчётов само по себе не подтверждает научную корректность"
+        }
+      ],
+      "shuffle": true,
+      "retry": true
+    },
+    {
+      "position": 7,
+      "id": "T01-Q05",
+      "type": "choice_single",
+      "title": "MAE и компенсация",
+      "file": "steps/07-T01-Q05.md",
+      "options": [
+        {
+          "id": "A",
+          "text": "0"
+        },
+        {
+          "id": "B",
+          "text": "3"
+        },
+        {
+          "id": "C",
+          "text": "6"
+        },
+        {
+          "id": "D",
+          "text": "9"
+        }
+      ],
+      "shuffle": true,
+      "retry": true
+    },
+    {
+      "position": 8,
+      "id": "T01-Q06",
+      "type": "choice_single",
+      "title": "Крупные отклонения",
+      "file": "steps/08-T01-Q06.md",
+      "options": [
+        {
+          "id": "A",
+          "text": "Bias"
+        },
+        {
+          "id": "B",
+          "text": "MAE"
+        },
+        {
+          "id": "C",
+          "text": "RMSE"
+        },
+        {
+          "id": "D",
+          "text": "Медиана абсолютной ошибки"
+        }
+      ],
+      "shuffle": true,
+      "retry": true
+    },
+    {
+      "position": 9,
+      "id": "T01-Q07",
+      "type": "choice_single",
+      "title": "Ошибка logS",
+      "file": "steps/09-T01-Q07.md",
+      "options": [
+        {
+          "id": "A",
+          "text": "2"
+        },
+        {
+          "id": "B",
+          "text": "10"
+        },
+        {
+          "id": "C",
+          "text": "20"
+        },
+        {
+          "id": "D",
+          "text": "100"
+        }
+      ],
+      "shuffle": true,
+      "retry": true
+    },
+    {
+      "position": 10,
+      "id": "T01-Q08",
+      "type": "choice_single",
+      "title": "Интерпретация R²",
+      "file": "steps/10-T01-Q08.md",
+      "options": [
+        {
+          "id": "A",
+          "text": "Нет, необходима независимая проверка и оценка области применимости"
+        },
+        {
+          "id": "B",
+          "text": "Да, точность составляет 95%"
+        },
+        {
+          "id": "C",
+          "text": "Да, если модель использует Python"
+        },
+        {
+          "id": "D",
+          "text": "Да, если MAE больше нуля"
+        }
+      ],
+      "shuffle": true,
+      "retry": true
+    },
+    {
+      "position": 11,
+      "id": "T01-N01",
+      "type": "numeric",
+      "title": "Расчёт MAE после потери записи",
+      "file": "steps/11-T01-N01.md",
+      "unit": "",
+      "retry": true
+    },
+    {
+      "position": 12,
+      "id": "T01-C01",
+      "type": "open",
+      "title": "Почему результаты двух исследователей различаются?",
+      "file": "steps/12-T01-C01.md"
+    }
+  ]
+}

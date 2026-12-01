@@ -1,0 +1,88 @@
+{
+  "lesson_id": "M02-L01",
+  "answers": {
+    "T01-Q01": {
+      "correct_option_ids": [
+        "B"
+      ],
+      "feedback": "Уменьшение MAE после изменения состава данных не доказывает улучшения модели.",
+      "grading": "exact_set",
+      "show_after_attempt": true
+    },
+    "T01-Q02": {
+      "correct_option_ids": [
+        "C"
+      ],
+      "feedback": "Замена одного символа другим может изменить содержимое, не изменяя имя и размер.",
+      "grading": "exact_set",
+      "show_after_attempt": true
+    },
+    "T01-Q03": {
+      "correct_option_ids": [
+        "A"
+      ],
+      "feedback": "Описание среды и параметров помогает воспроизвести расчёт и локализовать причины расхождений.",
+      "grading": "exact_set",
+      "show_after_attempt": true
+    },
+    "T01-Q04": {
+      "correct_option_ids": [
+        "D"
+      ],
+      "feedback": "Воспроизвести можно и ошибочный расчёт.",
+      "grading": "exact_set",
+      "show_after_attempt": true
+    },
+    "T01-Q05": {
+      "correct_option_ids": [
+        "B"
+      ],
+      "feedback": "MAE = (3 + 3)/2 = 3; Bias = 0.",
+      "grading": "exact_set",
+      "show_after_attempt": true
+    },
+    "T01-Q06": {
+      "correct_option_ids": [
+        "C"
+      ],
+      "feedback": "При расчёте RMSE остатки возводятся в квадрат.",
+      "grading": "exact_set",
+      "show_after_attempt": true
+    },
+    "T01-Q07": {
+      "correct_option_ids": [
+        "D"
+      ],
+      "feedback": "10² = 100.",
+      "grading": "exact_set",
+      "show_after_attempt": true
+    },
+    "T01-Q08": {
+      "correct_option_ids": [
+        "A"
+      ],
+      "feedback": "Высокий R² не гарантирует точность новых прогнозов.",
+      "grading": "exact_set",
+      "show_after_attempt": true
+    },
+    "T01-N01": {
+      "value": 1,
+      "unit": "",
+      "absolute_tolerance": 0,
+      "feedback": "(1+2+0)/3 = 1. Исходная MAE = 2. Модель не изменилась.",
+      "grading": "numeric_absolute_tolerance",
+      "show_after_attempt": true
+    },
+    "T01-C01": {
+      "criteria": [
+        "Идентичность данных",
+        "Правила обработки и формулы",
+        "Код и среда",
+        "Нет необоснованного причинного вывода о Python",
+        "Контролируемый повторный расчёт"
+      ],
+      "grading": "manual_or_self_assessment",
+      "show_after_attempt": true
+    }
+  }
+}
