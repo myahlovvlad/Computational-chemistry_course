@@ -21,6 +21,17 @@ jobs:
       - run: python -m pip install uv==0.13.8
       - run: python scripts/setup_environment.py --profile base --uv uv
       - run: python scripts/setup_environment.py --profile chem --uv uv
+      - name: M01 offline publication regression
+        run: uv run --project scripts/environment --frozen --group chem python -m unittest discover -s parser/tests -p test_m01_manual.py -v
+      - name: Build M01 offline publication archives
+        run: uv run --project scripts/environment --frozen --group chem python parser/build_m01_manual.py --out tmp/ci-m01-manual
+      - uses: actions/upload-artifact@v4
+        with:
+          name: m01-learner-publication-${{ matrix.os }}
+          path: |
+            tmp/ci-m01-manual/learner.zip
+            tmp/ci-m01-manual/build-report.json
+          if-no-files-found: error
       - run: python scripts/check_les_audit.py
       - run: node web-training/tests/les-regression.cjs
       - run: uv run --project scripts/environment --frozen --group chem python scripts/check_sources.py
