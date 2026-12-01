@@ -23,7 +23,7 @@
           "hours": 3,
           "guided_question": "Что изучают химия, вычислительные модели, аналитика и фармакология; какой объект скрывается за записью об истрадефиллине?",
           "independent_question": "Разделить объект, представление, модель, алгоритм, расчёт и эксперимент в досье аторвастатина",
-          "dossier_result": "`research_question.md`, исходная карта дисциплин",
+          "dossier_result": "`my_research/01_question_and_sources.md`, `my_research/concept_map.json`",
           "profile": "base",
           "theory": "theory/modules/M01/lessons/L01",
           "practice": "practicuum/modules/M01/lessons/L01",
