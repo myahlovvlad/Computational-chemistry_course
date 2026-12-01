@@ -4,12 +4,14 @@
   "title": "Воспроизводимая среда",
   "publication_status": "PARTIAL_AUTHOR_APPROVED",
   "adapter_status": "NOT_RUN",
-  "step_count": 12,
+  "step_count": 23,
   "counts": {
-    "text": 2,
-    "choice_single": 8,
+    "text": 3,
+    "choice_single": 14,
     "numeric": 1,
-    "open": 1
+    "open": 3,
+    "matching": 1,
+    "practice_text": 1
   },
   "steps": [
     {
@@ -265,6 +267,253 @@
       "type": "open",
       "title": "Почему результаты двух исследователей различаются?",
       "file": "steps/12-T01-C01.md"
+    },
+    {
+      "position": 13,
+      "id": "T02",
+      "type": "text",
+      "title": "Как организовать рабочую папку исследователя?",
+      "file": "steps/13-T02.md",
+      "source": "theory/modules/M02/lessons/L01/01c_research_workspace.md",
+      "assets": [
+        "assets/T02-filesystem.html"
+      ]
+    },
+    {
+      "position": 14,
+      "id": "T02-Q01",
+      "type": "choice_single",
+      "title": "Назначение расширения файла",
+      "file": "steps/14-T02-Q01.md",
+      "options": [
+        {
+          "id": "A",
+          "text": "Файл автоматически превратился в корректную таблицу CSV"
+        },
+        {
+          "id": "B",
+          "text": "Изменилось имя файла, но содержимое не было автоматически преобразовано"
+        },
+        {
+          "id": "C",
+          "text": "Python автоматически обработал данные"
+        },
+        {
+          "id": "D",
+          "text": "Исходная информация была удалена"
+        }
+      ],
+      "shuffle": true,
+      "retry": true
+    },
+    {
+      "position": 15,
+      "id": "T02-Q02",
+      "type": "choice_single",
+      "title": "Абсолютный путь",
+      "file": "steps/15-T02-Q02.md",
+      "options": [
+        {
+          "id": "A",
+          "text": "shared/data/esol.csv"
+        },
+        {
+          "id": "B",
+          "text": "./esol.csv"
+        },
+        {
+          "id": "C",
+          "text": "/home/student/data/esol.csv"
+        },
+        {
+          "id": "D",
+          "text": "../data/esol.csv"
+        }
+      ],
+      "shuffle": true,
+      "retry": true
+    },
+    {
+      "position": 16,
+      "id": "T02-Q03",
+      "type": "choice_single",
+      "title": "Относительный путь",
+      "file": "steps/16-T02-Q03.md",
+      "options": [
+        {
+          "id": "A",
+          "text": "practicuum/shared/data/esol.csv"
+        },
+        {
+          "id": "B",
+          "text": "shared/data/esol.csv"
+        },
+        {
+          "id": "C",
+          "text": "esol.csv"
+        },
+        {
+          "id": "D",
+          "text": "workspace/esol.csv"
+        }
+      ],
+      "shuffle": true,
+      "retry": true
+    },
+    {
+      "position": 17,
+      "id": "T02-Q04",
+      "type": "choice_single",
+      "title": "Назначение команды pwd",
+      "file": "steps/17-T02-Q04.md",
+      "options": [
+        {
+          "id": "A",
+          "text": "Создаёт каталог"
+        },
+        {
+          "id": "B",
+          "text": "Запускает Python"
+        },
+        {
+          "id": "C",
+          "text": "Копирует исходный файл"
+        },
+        {
+          "id": "D",
+          "text": "Выводит текущий рабочий каталог"
+        }
+      ],
+      "shuffle": true,
+      "retry": true
+    },
+    {
+      "position": 18,
+      "id": "T02-Q05",
+      "type": "choice_single",
+      "title": "Переход между каталогами",
+      "file": "steps/18-T02-Q05.md",
+      "options": [
+        {
+          "id": "A",
+          "text": "В корне проекта"
+        },
+        {
+          "id": "B",
+          "text": "В practicuum/shared"
+        },
+        {
+          "id": "C",
+          "text": "В workspace"
+        },
+        {
+          "id": "D",
+          "text": "В исходном каталоге data"
+        }
+      ],
+      "shuffle": true,
+      "retry": true
+    },
+    {
+      "position": 19,
+      "id": "T02-Q06",
+      "type": "choice_single",
+      "title": "Сохранность исходных данных",
+      "file": "steps/19-T02-Q06.md",
+      "options": [
+        {
+          "id": "A",
+          "text": "Вместо исходного esol.csv"
+        },
+        {
+          "id": "B",
+          "text": "В системную папку Python"
+        },
+        {
+          "id": "C",
+          "text": "В отдельный файл рабочей папки"
+        },
+        {
+          "id": "D",
+          "text": "Вместо README.md"
+        }
+      ],
+      "shuffle": true,
+      "retry": true
+    },
+    {
+      "position": 20,
+      "id": "T02-M01",
+      "type": "matching",
+      "title": "Назначение команд Bash",
+      "file": "steps/20-T02-M01.md",
+      "left": [
+        {
+          "id": "L1",
+          "text": "pwd"
+        },
+        {
+          "id": "L2",
+          "text": "ls"
+        },
+        {
+          "id": "L3",
+          "text": "cd"
+        },
+        {
+          "id": "L4",
+          "text": "mkdir"
+        },
+        {
+          "id": "L5",
+          "text": "cp"
+        }
+      ],
+      "right": [
+        {
+          "id": "R1",
+          "text": "Вывод текущей папки"
+        },
+        {
+          "id": "R2",
+          "text": "Просмотр содержимого"
+        },
+        {
+          "id": "R3",
+          "text": "Переход между каталогами"
+        },
+        {
+          "id": "R4",
+          "text": "Создание каталога"
+        },
+        {
+          "id": "R5",
+          "text": "Копирование файла"
+        }
+      ],
+      "shuffle": true,
+      "retry": true
+    },
+    {
+      "position": 21,
+      "id": "T02-S01",
+      "type": "open",
+      "title": "Самостоятельное построение пути",
+      "file": "steps/21-T02-S01.md"
+    },
+    {
+      "position": 22,
+      "id": "T02-C01",
+      "type": "open",
+      "title": "Почему программа перестала находить исходные данные?",
+      "file": "steps/22-T02-C01.md"
+    },
+    {
+      "position": 23,
+      "id": "T02-P01",
+      "type": "practice_text",
+      "title": "Первичная настройка рабочей папки",
+      "file": "steps/23-T02-P01.md"
     }
   ]
 }
