@@ -177,6 +177,90 @@
       ],
       "grading": "manual_or_self_assessment",
       "show_after_attempt": true
+    },
+    "T04-Q01": {
+      "correct_option_ids": [
+        "C"
+      ],
+      "feedback": "Отрицательным является показатель степени, а не концентрация. 10⁻³ = 0,001.",
+      "grading": "exact_set",
+      "show_after_attempt": true
+    },
+    "T04-Q02": {
+      "correct_option_ids": [
+        "B"
+      ],
+      "feedback": "Любое ненулевое число в нулевой степени равно единице. Поэтому 10⁰ = 1.",
+      "grading": "exact_set",
+      "show_after_attempt": true
+    },
+    "T04-Q03": {
+      "correct_option_ids": [
+        "D"
+      ],
+      "feedback": "Массовую концентрацию необходимо разделить на молярную массу: 1 / 100 = 0,01 моль/л.",
+      "grading": "exact_set",
+      "show_after_attempt": true
+    },
+    "T04-Q04": {
+      "correct_option_ids": [
+        "C"
+      ],
+      "feedback": "Разность логарифмов составляет 3. Отношение растворимостей равно 10³ = 1000.",
+      "grading": "exact_set",
+      "show_after_attempt": true
+    },
+    "T04-Q05": {
+      "correct_option_ids": [
+        "A"
+      ],
+      "feedback": "Прогноз соответствует 0,01 моль/л, эксперимент — 0,001 моль/л. Прогноз больше в десять раз.",
+      "grading": "exact_set",
+      "show_after_attempt": true
+    },
+    "T04-Q06": {
+      "correct_option_ids": [
+        "B"
+      ],
+      "feedback": "Эксперимент соответствует 0,1 моль/л, прогноз — 0,01 моль/л. Прогноз меньше в десять раз.",
+      "grading": "exact_set",
+      "show_after_attempt": true
+    },
+    "T04-N01": {
+      "value": 0.00001,
+      "unit": "моль/л",
+      "absolute_tolerance": 1e-8,
+      "feedback": "S = 10⁻⁵ = 0,00001 моль/л.",
+      "grading": "numeric_absolute_tolerance",
+      "show_after_attempt": true
+    },
+    "T04-N02": {
+      "value": 0.025,
+      "unit": "г/л",
+      "absolute_tolerance": 0.000025,
+      "feedback": "S = 10⁻⁴ моль/л. Массовая растворимость: 0,0001 × 250 = 0,025 г/л.",
+      "grading": "numeric_absolute_tolerance",
+      "show_after_attempt": true
+    },
+    "T04-N03": {
+      "value": -6,
+      "unit": "",
+      "absolute_tolerance": 0.006,
+      "feedback": "0,000001 = 10⁻⁶. Следовательно, logS = −6.",
+      "grading": "numeric_absolute_tolerance",
+      "show_after_attempt": true
+    },
+    "T04-C01": {
+      "feedback": "S = 10⁻³ = 0,001 моль/л; C_m = 0,001 × 300 = 0,3 г/л. Расчётная растворимость меньше 0,5 г/л. Модель указывает на возможную недостаточность растворимости, но это не окончательный экспериментальный вывод.",
+      "criteria": [
+        "Правильно выполнено обратное логарифмическое преобразование.",
+        "Корректно рассчитана массовая растворимость.",
+        "Результат сопоставлен с требуемой концентрацией.",
+        "Учтены ограничения компьютерного прогноза.",
+        "Предложена экспериментальная проверка при соответствующих условиях."
+      ],
+      "grading": "manual_or_self_assessment",
+      "show_after_attempt": true
     }
   }
 }

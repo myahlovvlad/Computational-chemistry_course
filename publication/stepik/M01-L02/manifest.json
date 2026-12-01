@@ -4,12 +4,13 @@
   "title": "Исследовательский вопрос",
   "publication_status": "DRAFT_PARTIAL",
   "adapter_status": "NOT_RUN",
-  "step_count": 22,
+  "step_count": 33,
   "counts": {
-    "text": 3,
-    "choice_single": 12,
+    "text": 4,
+    "choice_single": 18,
     "choice_multiple": 4,
-    "open": 3
+    "open": 4,
+    "numeric": 3
   },
   "steps": [
     {
@@ -500,6 +501,213 @@
       "type": "open",
       "title": "Можно ли выбрать растворитель на основании модели?",
       "file": "steps/22-T03-C01.md"
+    },
+    {
+      "position": 23,
+      "id": "T04",
+      "type": "text",
+      "title": "Зачем нужна логарифмическая шкала?",
+      "file": "steps/23-T04.md",
+      "source": "theory/modules/M01/lessons/L02/01d_log_solubility.md",
+      "assets": [
+        "assets/T04-log-solubility.html"
+      ]
+    },
+    {
+      "position": 24,
+      "id": "T04-Q01",
+      "type": "choice_single",
+      "title": "Отрицательное значение logS",
+      "file": "steps/24-T04-Q01.md",
+      "options": [
+        {
+          "id": "A",
+          "text": "Растворимость отрицательна"
+        },
+        {
+          "id": "B",
+          "text": "Растворимость равна 3 моль/л"
+        },
+        {
+          "id": "C",
+          "text": "Молярная растворимость равна 0,001 моль/л"
+        },
+        {
+          "id": "D",
+          "text": "Вещество совершенно не растворяется"
+        }
+      ],
+      "shuffle": true,
+      "retry": true
+    },
+    {
+      "position": 25,
+      "id": "T04-Q02",
+      "type": "choice_single",
+      "title": "Нулевое значение logS",
+      "file": "steps/25-T04-Q02.md",
+      "options": [
+        {
+          "id": "A",
+          "text": "0 моль/л"
+        },
+        {
+          "id": "B",
+          "text": "1 моль/л"
+        },
+        {
+          "id": "C",
+          "text": "0,1 моль/л"
+        },
+        {
+          "id": "D",
+          "text": "10 моль/л"
+        }
+      ],
+      "shuffle": true,
+      "retry": true
+    },
+    {
+      "position": 26,
+      "id": "T04-Q03",
+      "type": "choice_single",
+      "title": "Преобразование концентрации",
+      "file": "steps/26-T04-Q03.md",
+      "options": [
+        {
+          "id": "A",
+          "text": "100 моль/л"
+        },
+        {
+          "id": "B",
+          "text": "1 моль/л"
+        },
+        {
+          "id": "C",
+          "text": "0,1 моль/л"
+        },
+        {
+          "id": "D",
+          "text": "0,01 моль/л"
+        }
+      ],
+      "shuffle": true,
+      "retry": true
+    },
+    {
+      "position": 27,
+      "id": "T04-Q04",
+      "type": "choice_single",
+      "title": "Сравнение растворимости",
+      "file": "steps/27-T04-Q04.md",
+      "options": [
+        {
+          "id": "A",
+          "text": "В 3 раза"
+        },
+        {
+          "id": "B",
+          "text": "В 10 раз"
+        },
+        {
+          "id": "C",
+          "text": "В 1000 раз"
+        },
+        {
+          "id": "D",
+          "text": "В 100 раз"
+        }
+      ],
+      "shuffle": true,
+      "retry": true
+    },
+    {
+      "position": 28,
+      "id": "T04-Q05",
+      "type": "choice_single",
+      "title": "Направление ошибки",
+      "file": "steps/28-T04-Q05.md",
+      "options": [
+        {
+          "id": "A",
+          "text": "Модель завысила молярную растворимость в 10 раз"
+        },
+        {
+          "id": "B",
+          "text": "Модель занизила растворимость в 10 раз"
+        },
+        {
+          "id": "C",
+          "text": "Модель завысила растворимость в 2 раза"
+        },
+        {
+          "id": "D",
+          "text": "Прогноз совпадает с экспериментом"
+        }
+      ],
+      "shuffle": true,
+      "retry": true
+    },
+    {
+      "position": 29,
+      "id": "T04-Q06",
+      "type": "choice_single",
+      "title": "Обратное направление ошибки",
+      "file": "steps/29-T04-Q06.md",
+      "options": [
+        {
+          "id": "A",
+          "text": "Модель завысила растворимость в 10 раз"
+        },
+        {
+          "id": "B",
+          "text": "Модель занизила растворимость в 10 раз"
+        },
+        {
+          "id": "C",
+          "text": "Модель занизила растворимость в 2 раза"
+        },
+        {
+          "id": "D",
+          "text": "Различия нет"
+        }
+      ],
+      "shuffle": true,
+      "retry": true
+    },
+    {
+      "position": 30,
+      "id": "T04-N01",
+      "type": "numeric",
+      "title": "Восстановление молярной растворимости",
+      "file": "steps/30-T04-N01.md",
+      "unit": "моль/л",
+      "retry": true
+    },
+    {
+      "position": 31,
+      "id": "T04-N02",
+      "type": "numeric",
+      "title": "Расчёт массовой растворимости",
+      "file": "steps/31-T04-N02.md",
+      "unit": "г/л",
+      "retry": true
+    },
+    {
+      "position": 32,
+      "id": "T04-N03",
+      "type": "numeric",
+      "title": "Определение логарифма растворимости",
+      "file": "steps/32-T04-N03.md",
+      "unit": "",
+      "retry": true
+    },
+    {
+      "position": 33,
+      "id": "T04-C01",
+      "type": "open",
+      "title": "От компьютерного прогноза к лабораторному решению",
+      "file": "steps/33-T04-C01.md"
     }
   ]
 }
