@@ -4,14 +4,14 @@
   "title": "Воспроизводимая среда",
   "publication_status": "PARTIAL_AUTHOR_APPROVED",
   "adapter_status": "NOT_RUN",
-  "step_count": 23,
+  "step_count": 37,
   "counts": {
-    "text": 3,
-    "choice_single": 14,
-    "numeric": 1,
-    "open": 3,
+    "text": 4,
+    "choice_single": 22,
+    "numeric": 4,
+    "open": 4,
     "matching": 1,
-    "practice_text": 1
+    "practice_text": 2
   },
   "steps": [
     {
@@ -514,6 +514,274 @@
       "type": "practice_text",
       "title": "Первичная настройка рабочей папки",
       "file": "steps/23-T02-P01.md"
+    },
+    {
+      "position": 24,
+      "id": "T03",
+      "type": "text",
+      "title": "Как компьютер выполняет программу Python?",
+      "file": "steps/24-T03.md",
+      "source": "theory/modules/M02/lessons/L01/01d_python_execution.md",
+      "assets": [
+        "assets/T03-python-execution.html"
+      ]
+    },
+    {
+      "position": 25,
+      "id": "T03-Q01",
+      "type": "choice_single",
+      "title": "Язык и интерпретатор",
+      "file": "steps/25-T03-Q01.md",
+      "options": [
+        {
+          "id": "A",
+          "text": "Хранит исключительно графики"
+        },
+        {
+          "id": "B",
+          "text": "Обеспечивает обработку и выполнение кода Python"
+        },
+        {
+          "id": "C",
+          "text": "Заменяет операционную систему"
+        },
+        {
+          "id": "D",
+          "text": "Проверяет истинность любой научной гипотезы"
+        }
+      ],
+      "shuffle": true,
+      "retry": true
+    },
+    {
+      "position": 26,
+      "id": "T03-Q02",
+      "type": "choice_single",
+      "title": "Присваивание",
+      "file": "steps/26-T03-Q02.md",
+      "options": [
+        {
+          "id": "A",
+          "text": "Проверку математического равенства"
+        },
+        {
+          "id": "B",
+          "text": "Создание файла observed"
+        },
+        {
+          "id": "C",
+          "text": "Связывание имени observed со значением −3"
+        },
+        {
+          "id": "D",
+          "text": "Вывод значения на экран"
+        }
+      ],
+      "shuffle": true,
+      "retry": true
+    },
+    {
+      "position": 27,
+      "id": "T03-Q03",
+      "type": "choice_single",
+      "title": "Назначение print()",
+      "file": "steps/27-T03-Q03.md",
+      "options": [
+        {
+          "id": "A",
+          "text": "Будет вычислено выражение и выведено число 5"
+        },
+        {
+          "id": "B",
+          "text": "Будет создан файл с названием print"
+        },
+        {
+          "id": "C",
+          "text": "Будет установлена библиотека"
+        },
+        {
+          "id": "D",
+          "text": "Будет изменён рабочий каталог"
+        }
+      ],
+      "shuffle": true,
+      "retry": true
+    },
+    {
+      "position": 28,
+      "id": "T03-Q04",
+      "type": "choice_single",
+      "title": "Назначение редактора",
+      "file": "steps/28-T03-Q04.md",
+      "options": [
+        {
+          "id": "A",
+          "text": "Заменяет язык Python"
+        },
+        {
+          "id": "B",
+          "text": "Заменяет все научные библиотеки"
+        },
+        {
+          "id": "C",
+          "text": "Гарантирует воспроизводимость"
+        },
+        {
+          "id": "D",
+          "text": "Предоставляет инструменты редактирования и запуска кода через интерпретатор"
+        }
+      ],
+      "shuffle": true,
+      "retry": true
+    },
+    {
+      "position": 29,
+      "id": "T03-Q05",
+      "type": "choice_single",
+      "title": "Состояние ядра Jupyter",
+      "file": "steps/29-T03-Q05.md",
+      "options": [
+        {
+          "id": "A",
+          "text": "−1"
+        },
+        {
+          "id": "B",
+          "text": "−2"
+        },
+        {
+          "id": "C",
+          "text": "0"
+        },
+        {
+          "id": "D",
+          "text": "Значение автоматически удаляется"
+        }
+      ],
+      "shuffle": true,
+      "retry": true
+    },
+    {
+      "position": 30,
+      "id": "T03-Q06",
+      "type": "choice_single",
+      "title": "Перезапуск ядра",
+      "file": "steps/30-T03-Q06.md",
+      "options": [
+        {
+          "id": "A",
+          "text": "Для автоматического исправления научной модели"
+        },
+        {
+          "id": "B",
+          "text": "Для увеличения точности экспериментальных данных"
+        },
+        {
+          "id": "C",
+          "text": "Для проверки получения результата из сохранённых инструкций без прежнего состояния памяти"
+        },
+        {
+          "id": "D",
+          "text": "Для удаления исходных файлов"
+        }
+      ],
+      "shuffle": true,
+      "retry": true
+    },
+    {
+      "position": 31,
+      "id": "T03-Q07",
+      "type": "choice_single",
+      "title": "Логическая ошибка",
+      "file": "steps/31-T03-Q07.md",
+      "options": [
+        {
+          "id": "A",
+          "text": "Формула синтаксически допустима, но нарушает исследовательский алгоритм"
+        },
+        {
+          "id": "B",
+          "text": "Любой вывод Python автоматически верен"
+        },
+        {
+          "id": "C",
+          "text": "Ошибки возможны только в эксперименте"
+        },
+        {
+          "id": "D",
+          "text": "Интерпретатор всегда исправляет формулы"
+        }
+      ],
+      "shuffle": true,
+      "retry": true
+    },
+    {
+      "position": 32,
+      "id": "T03-Q08",
+      "type": "choice_single",
+      "title": "Идентификация интерпретатора",
+      "file": "steps/32-T03-Q08.md",
+      "options": [
+        {
+          "id": "A",
+          "text": "print(sys.version)"
+        },
+        {
+          "id": "B",
+          "text": "print(observed)"
+        },
+        {
+          "id": "C",
+          "text": "python --version"
+        },
+        {
+          "id": "D",
+          "text": "print(sys.executable)"
+        }
+      ],
+      "shuffle": true,
+      "retry": true
+    },
+    {
+      "position": 33,
+      "id": "T03-N01",
+      "type": "numeric",
+      "title": "Предсказание результата программы",
+      "file": "steps/33-T03-N01.md",
+      "unit": "",
+      "retry": true
+    },
+    {
+      "position": 34,
+      "id": "T03-N02",
+      "type": "numeric",
+      "title": "Изменение состояния переменных",
+      "file": "steps/34-T03-N02.md",
+      "unit": "",
+      "retry": true
+    },
+    {
+      "position": 35,
+      "id": "T03-N03",
+      "type": "numeric",
+      "title": "Самостоятельный расчёт RMSE",
+      "file": "steps/35-T03-N03.md",
+      "unit": "",
+      "retry": true
+    },
+    {
+      "position": 36,
+      "id": "T03-C01",
+      "type": "open",
+      "title": "Почему научная тетрадь показывает неправильный результат?",
+      "file": "steps/36-T03-C01.md"
+    },
+    {
+      "position": 37,
+      "id": "T03-P01",
+      "type": "practice_text",
+      "title": "Первый воспроизводимый расчёт на Python",
+      "file": "steps/37-T03-P01.md"
     }
   ]
 }

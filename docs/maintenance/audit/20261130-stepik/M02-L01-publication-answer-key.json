@@ -177,6 +177,105 @@
       ],
       "grading": "manual_or_self_assessment",
       "show_after_attempt": true
+    },
+    "T03-Q01": {
+      "correct_option_ids": [
+        "B"
+      ],
+      "feedback": "Интерпретатор обрабатывает инструкции, но не гарантирует научную правильность.",
+      "grading": "exact_set",
+      "show_after_attempt": true
+    },
+    "T03-Q02": {
+      "correct_option_ids": [
+        "C"
+      ],
+      "feedback": "Оператор = выполняет присваивание.",
+      "grading": "exact_set",
+      "show_after_attempt": true
+    },
+    "T03-Q03": {
+      "correct_option_ids": [
+        "A"
+      ],
+      "feedback": "Сначала вычисляется аргумент, затем print() выводит результат.",
+      "grading": "exact_set",
+      "show_after_attempt": true
+    },
+    "T03-Q04": {
+      "correct_option_ids": [
+        "D"
+      ],
+      "feedback": "Вычисления выполняет выбранный интерпретатор.",
+      "grading": "exact_set",
+      "show_after_attempt": true
+    },
+    "T03-Q05": {
+      "correct_option_ids": [
+        "B"
+      ],
+      "feedback": "Редактирование не изменяет состояние ядра.",
+      "grading": "exact_set",
+      "show_after_attempt": true
+    },
+    "T03-Q06": {
+      "correct_option_ids": [
+        "C"
+      ],
+      "feedback": "Проверяется зависимость от скрытого состояния.",
+      "grading": "exact_set",
+      "show_after_attempt": true
+    },
+    "T03-Q07": {
+      "correct_option_ids": [
+        "A"
+      ],
+      "feedback": "Синтаксис и научная корректность — разные требования.",
+      "grading": "exact_set",
+      "show_after_attempt": true
+    },
+    "T03-Q08": {
+      "correct_option_ids": [
+        "D"
+      ],
+      "feedback": "sys.executable содержит путь; sys.version — версию.",
+      "grading": "exact_set",
+      "show_after_attempt": true
+    },
+    "T03-N01": {
+      "value": 4,
+      "unit": "",
+      "absolute_tolerance": 0,
+      "feedback": "e=2; e²=4.",
+      "grading": "numeric_absolute_tolerance",
+      "show_after_attempt": true
+    },
+    "T03-N02": {
+      "value": 1,
+      "unit": "",
+      "absolute_tolerance": 0,
+      "feedback": "Присваивание predicted не пересчитывает error.",
+      "grading": "numeric_absolute_tolerance",
+      "show_after_attempt": true
+    },
+    "T03-N03": {
+      "value": 1.4142135623730951,
+      "unit": "",
+      "absolute_tolerance": 0.0005,
+      "feedback": "MSE=2; RMSE=√2≈1,414.",
+      "grading": "numeric_absolute_tolerance",
+      "show_after_attempt": true
+    },
+    "T03-C01": {
+      "criteria": [
+        "Причина: старое значение mae",
+        "MAE=3",
+        "Окончательные присваивания перед расчётом",
+        "Перезапуск ядра и выполнение всех ячеек"
+      ],
+      "feedback": "Повтор второй ячейки исправляет текущий вывод, но для воспроизводимости нужно исправить порядок инструкций и проверить в свежем ядре.",
+      "grading": "manual_or_self_assessment",
+      "show_after_attempt": true
     }
   }
 }
