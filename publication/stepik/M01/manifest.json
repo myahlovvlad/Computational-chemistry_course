@@ -1,0 +1,3764 @@
+{
+  "schema": "stepik-manual-platform-map-v1",
+  "module_id": "M01",
+  "title": "Предметное введение и научный вопрос",
+  "source_commit": "bbf02f8fc41dd92a8944019349a31a6bcacad2ce",
+  "source_step_count": 133,
+  "platform_step_count": 152,
+  "platform_lesson_count": 14,
+  "max_steps_per_lesson": 16,
+  "counts": {
+    "text": 35,
+    "open": 33,
+    "matching": 1,
+    "choice_single": 59,
+    "choice_multiple": 8,
+    "practice_text": 2,
+    "reflection": 2,
+    "numeric": 12
+  },
+  "status": "MANUAL_STAGING_REVIEW_REQUIRED",
+  "live_status": "NOT_RUN",
+  "source_policy": "Утверждённые тексты разделены по существующим заголовкам; без удаления содержания, задания не объединены. Позиции Stepik локальные.",
+  "lessons": [
+    {
+      "id": "M01-S01",
+      "position": 1,
+      "title": "От вещества к компьютерной модели",
+      "source_lesson": "M01-L01",
+      "original_positions": [
+        1,
+        10
+      ],
+      "step_count": 11,
+      "steps": [
+        {
+          "position": 1,
+          "id": "T01",
+          "type": "text",
+          "title": "Что мы можем узнать о веществе с помощью компьютера?",
+          "file": "publication/stepik/M01-L01/steps/01-T01.md",
+          "source": "theory/modules/M01/lessons/L01/01_problem.md",
+          "source_blob": "5b4534e9433be40bccd553e42a7efb2ff6e50089",
+          "source_id": "T01",
+          "source_lesson": "M01-L01",
+          "source_file": "publication/stepik/M01-L01/steps/01-T01.md",
+          "assets": [],
+          "global_id": "M01-L01:T01",
+          "assessment_key": null
+        },
+        {
+          "position": 2,
+          "id": "T01-Q01",
+          "type": "open",
+          "title": "Строение молекулы",
+          "file": "publication/stepik/M01-L01/steps/02-T01-Q01.md",
+          "source": "theory/modules/M01/lessons/L01/01_problem.md",
+          "source_blob": "5b4534e9433be40bccd553e42a7efb2ff6e50089",
+          "source_id": "T01-Q01",
+          "source_lesson": "M01-L01",
+          "source_file": "publication/stepik/M01-L01/steps/02-T01-Q01.md",
+          "assets": [],
+          "global_id": "M01-L01:T01-Q01",
+          "assessment_key": "T01-Q01"
+        },
+        {
+          "position": 3,
+          "id": "T01-Q02",
+          "type": "open",
+          "title": "Прогноз свойства",
+          "file": "publication/stepik/M01-L01/steps/03-T01-Q02.md",
+          "source": "theory/modules/M01/lessons/L01/01_problem.md",
+          "source_blob": "5b4534e9433be40bccd553e42a7efb2ff6e50089",
+          "source_id": "T01-Q02",
+          "source_lesson": "M01-L01",
+          "source_file": "publication/stepik/M01-L01/steps/03-T01-Q02.md",
+          "assets": [],
+          "global_id": "M01-L01:T01-Q02",
+          "assessment_key": "T01-Q02"
+        },
+        {
+          "position": 4,
+          "id": "T01-Q03",
+          "type": "open",
+          "title": "Экспериментальное измерение",
+          "file": "publication/stepik/M01-L01/steps/04-T01-Q03.md",
+          "source": "theory/modules/M01/lessons/L01/01_problem.md",
+          "source_blob": "5b4534e9433be40bccd553e42a7efb2ff6e50089",
+          "source_id": "T01-Q03",
+          "source_lesson": "M01-L01",
+          "source_file": "publication/stepik/M01-L01/steps/04-T01-Q03.md",
+          "assets": [],
+          "global_id": "M01-L01:T01-Q03",
+          "assessment_key": "T01-Q03"
+        },
+        {
+          "id": "T02",
+          "source_id": "T02",
+          "source_lesson": "M01-L01",
+          "source_file": "publication/stepik/M01-L01/steps/05-T02.md",
+          "file": "publication/stepik/M01/fragments/M01-L01/T02.md",
+          "type": "text",
+          "title": "От реального вещества к компьютерной модели",
+          "part": 1,
+          "parts": 2,
+          "words": 607,
+          "assets": [],
+          "position": 5,
+          "global_id": "M01-L01:T02",
+          "assessment_key": null
+        },
+        {
+          "id": "T02-P02",
+          "source_id": "T02",
+          "source_lesson": "M01-L01",
+          "source_file": "publication/stepik/M01-L01/steps/05-T02.md",
+          "file": "publication/stepik/M01/fragments/M01-L01/T02-P02.md",
+          "type": "text",
+          "title": "Чем модель отличается от алгоритма?",
+          "part": 2,
+          "parts": 2,
+          "words": 554,
+          "assets": [],
+          "position": 6,
+          "global_id": "M01-L01:T02-P02",
+          "assessment_key": null
+        },
+        {
+          "position": 7,
+          "id": "T02-M01",
+          "type": "matching",
+          "title": "Сопоставьте понятия и примеры",
+          "file": "publication/stepik/M01-L01/steps/06-T02-M01.md",
+          "source": "docs/maintenance/audit/20261130-stepik/M01-L01-step-1.1.2-matching.md",
+          "source_blob": "03ab0886903bf61fc598cfd56f9b05dcf8e6c6ec",
+          "shuffle": true,
+          "retry": true,
+          "source_id": "T02-M01",
+          "source_lesson": "M01-L01",
+          "source_file": "publication/stepik/M01-L01/steps/06-T02-M01.md",
+          "assets": [],
+          "global_id": "M01-L01:T02-M01",
+          "assessment_key": "T02-M01"
+        },
+        {
+          "position": 8,
+          "id": "T02-O01",
+          "type": "open",
+          "title": "Достаточность структуры",
+          "file": "publication/stepik/M01-L01/steps/07-T02-O01.md",
+          "source": "theory/modules/M01/lessons/L01/02_domain.md",
+          "source_blob": "fdf2534ed8a80d9feb5b612f59fb79bdd441ce71",
+          "source_id": "T02-O01",
+          "source_lesson": "M01-L01",
+          "source_file": "publication/stepik/M01-L01/steps/07-T02-O01.md",
+          "assets": [],
+          "global_id": "M01-L01:T02-O01",
+          "assessment_key": "T02-O01"
+        },
+        {
+          "position": 9,
+          "id": "T02-O02",
+          "type": "open",
+          "title": "Успешное выполнение программы",
+          "file": "publication/stepik/M01-L01/steps/08-T02-O02.md",
+          "source": "theory/modules/M01/lessons/L01/02_domain.md",
+          "source_blob": "fdf2534ed8a80d9feb5b612f59fb79bdd441ce71",
+          "source_id": "T02-O02",
+          "source_lesson": "M01-L01",
+          "source_file": "publication/stepik/M01-L01/steps/08-T02-O02.md",
+          "assets": [],
+          "global_id": "M01-L01:T02-O02",
+          "assessment_key": "T02-O02"
+        },
+        {
+          "position": 10,
+          "id": "T02-O03",
+          "type": "open",
+          "title": "Проверка прогноза",
+          "file": "publication/stepik/M01-L01/steps/09-T02-O03.md",
+          "source": "theory/modules/M01/lessons/L01/02_domain.md",
+          "source_blob": "fdf2534ed8a80d9feb5b612f59fb79bdd441ce71",
+          "source_id": "T02-O03",
+          "source_lesson": "M01-L01",
+          "source_file": "publication/stepik/M01-L01/steps/09-T02-O03.md",
+          "assets": [],
+          "global_id": "M01-L01:T02-O03",
+          "assessment_key": "T02-O03"
+        },
+        {
+          "position": 11,
+          "id": "T02-C01",
+          "type": "open",
+          "title": "Перенос на взаимодействие с белком",
+          "file": "publication/stepik/M01-L01/steps/10-T02-C01.md",
+          "source": "theory/modules/M01/lessons/L01/02_domain.md",
+          "source_blob": "fdf2534ed8a80d9feb5b612f59fb79bdd441ce71",
+          "source_id": "T02-C01",
+          "source_lesson": "M01-L01",
+          "source_file": "publication/stepik/M01-L01/steps/10-T02-C01.md",
+          "assets": [],
+          "global_id": "M01-L01:T02-C01",
+          "assessment_key": "T02-C01"
+        }
+      ]
+    },
+    {
+      "id": "M01-S02",
+      "position": 2,
+      "title": "Первые источники о лекарственном веществе",
+      "source_lesson": "M01-L01",
+      "original_positions": [
+        11,
+        15
+      ],
+      "step_count": 6,
+      "steps": [
+        {
+          "id": "T03",
+          "source_id": "T03",
+          "source_lesson": "M01-L01",
+          "source_file": "publication/stepik/M01-L01/steps/11-T03.md",
+          "file": "publication/stepik/M01/fragments/M01-L01/T03.md",
+          "type": "text",
+          "title": "С чего начинается исследование лекарственного вещества?",
+          "part": 1,
+          "parts": 2,
+          "words": 555,
+          "assets": [],
+          "position": 1,
+          "global_id": "M01-L01:T03",
+          "assessment_key": null
+        },
+        {
+          "id": "T03-P02",
+          "source_id": "T03",
+          "source_lesson": "M01-L01",
+          "source_file": "publication/stepik/M01-L01/steps/11-T03.md",
+          "file": "publication/stepik/M01/fragments/M01-L01/T03-P02.md",
+          "type": "text",
+          "title": "Какие выводы мы можем сделать?",
+          "part": 2,
+          "parts": 2,
+          "words": 518,
+          "assets": [],
+          "position": 2,
+          "global_id": "M01-L01:T03-P02",
+          "assessment_key": null
+        },
+        {
+          "position": 3,
+          "id": "T03-Q01",
+          "type": "choice_single",
+          "title": "Какие сведения можно получить непосредственно из структурной формулы истрадефиллина?",
+          "file": "publication/stepik/M01-L01/steps/12-T03-Q01.md",
+          "source": "docs/maintenance/audit/20261130-stepik/M01-L01-step-1.1.3-quiz.md",
+          "source_blob": "1800943b56401fb4028efd6c3ec0950f2c97201d",
+          "options": [
+            {
+              "id": "A",
+              "text": "Концентрацию вещества в клетках мозга"
+            },
+            {
+              "id": "B",
+              "text": "Состав молекулы и связность атомов"
+            },
+            {
+              "id": "C",
+              "text": "Клиническую эффективность препарата"
+            },
+            {
+              "id": "D",
+              "text": "Фактическую скорость выведения вещества"
+            }
+          ],
+          "shuffle": true,
+          "retry": true,
+          "source_id": "T03-Q01",
+          "source_lesson": "M01-L01",
+          "source_file": "publication/stepik/M01-L01/steps/12-T03-Q01.md",
+          "assets": [],
+          "global_id": "M01-L01:T03-Q01",
+          "assessment_key": "T03-Q01"
+        },
+        {
+          "position": 4,
+          "id": "T03-Q02",
+          "type": "choice_multiple",
+          "title": "Какие выводы позволяет обосновать опубликованная структурная модель комплекса вещества с белком?",
+          "file": "publication/stepik/M01-L01/steps/13-T03-Q02.md",
+          "source": "docs/maintenance/audit/20261130-stepik/M01-L01-step-1.1.3-quiz.md",
+          "source_blob": "1800943b56401fb4028efd6c3ec0950f2c97201d",
+          "options": [
+            {
+              "id": "A",
+              "text": "Можно исследовать пространственное расположение лиганда относительно белка"
+            },
+            {
+              "id": "B",
+              "text": "Можно установить концентрацию вещества в печени"
+            },
+            {
+              "id": "C",
+              "text": "Можно исследовать особенности участка связывания"
+            },
+            {
+              "id": "D",
+              "text": "Можно гарантировать эффективность препарата у человека"
+            }
+          ],
+          "shuffle": true,
+          "retry": true,
+          "source_id": "T03-Q02",
+          "source_lesson": "M01-L01",
+          "source_file": "publication/stepik/M01-L01/steps/13-T03-Q02.md",
+          "assets": [],
+          "global_id": "M01-L01:T03-Q02",
+          "assessment_key": "T03-Q02"
+        },
+        {
+          "position": 5,
+          "id": "T03-Q03",
+          "type": "choice_single",
+          "title": "Вы исследовали истрадефиллин и переходите к аторвастатину. Что можно перенести на новый объект?",
+          "file": "publication/stepik/M01-L01/steps/14-T03-Q03.md",
+          "source": "docs/maintenance/audit/20261130-stepik/M01-L01-step-1.1.3-quiz.md",
+          "source_blob": "1800943b56401fb4028efd6c3ec0950f2c97201d",
+          "options": [
+            {
+              "id": "A",
+              "text": "Полученные значения физико-химических свойств"
+            },
+            {
+              "id": "B",
+              "text": "Выводы о действии на рецептор A2A"
+            },
+            {
+              "id": "C",
+              "text": "Способ постановки вопросов, поиска и проверки данных"
+            },
+            {
+              "id": "D",
+              "text": "Результаты исследования взаимодействия с белком"
+            }
+          ],
+          "shuffle": true,
+          "retry": true,
+          "source_id": "T03-Q03",
+          "source_lesson": "M01-L01",
+          "source_file": "publication/stepik/M01-L01/steps/14-T03-Q03.md",
+          "assets": [],
+          "global_id": "M01-L01:T03-Q03",
+          "assessment_key": "T03-Q03"
+        },
+        {
+          "position": 6,
+          "id": "T03-C01",
+          "type": "open",
+          "title": "Граница вывода о концентрации",
+          "file": "publication/stepik/M01-L01/steps/15-T03-C01.md",
+          "source": "theory/modules/M01/lessons/L01/03_workflow.md",
+          "source_blob": "319013f9fa20bf9f98ae8ed5cb3c6d3d67985b45",
+          "source_id": "T03-C01",
+          "source_lesson": "M01-L01",
+          "source_file": "publication/stepik/M01-L01/steps/15-T03-C01.md",
+          "assets": [],
+          "global_id": "M01-L01:T03-C01",
+          "assessment_key": "T03-C01"
+        }
+      ]
+    },
+    {
+      "id": "M01-S03",
+      "position": 3,
+      "title": "Научные доказательства и выбор метода",
+      "source_lesson": "M01-L01",
+      "original_positions": [
+        16,
+        27
+      ],
+      "step_count": 13,
+      "steps": [
+        {
+          "id": "T04",
+          "source_id": "T04",
+          "source_lesson": "M01-L01",
+          "source_file": "publication/stepik/M01-L01/steps/16-T04.md",
+          "file": "publication/stepik/M01/fragments/M01-L01/T04.md",
+          "type": "text",
+          "title": "Как выбрать метод исследования и обосновать научный вывод?",
+          "part": 1,
+          "parts": 2,
+          "words": 616,
+          "assets": [],
+          "position": 1,
+          "global_id": "M01-L01:T04",
+          "assessment_key": null
+        },
+        {
+          "id": "T04-P02",
+          "source_id": "T04",
+          "source_lesson": "M01-L01",
+          "source_file": "publication/stepik/M01-L01/steps/16-T04.md",
+          "file": "publication/stepik/M01/fragments/M01-L01/T04-P02.md",
+          "type": "text",
+          "title": "Как узнать, достигает ли вещество нужного органа?",
+          "part": 2,
+          "parts": 2,
+          "words": 816,
+          "assets": [],
+          "position": 2,
+          "global_id": "M01-L01:T04-P02",
+          "assessment_key": null
+        },
+        {
+          "position": 3,
+          "id": "T04-D01",
+          "type": "text",
+          "title": "Учебная демонстрация: клеточный эксперимент",
+          "file": "publication/stepik/M01-L01/steps/17-T04-D01.md",
+          "source": "docs/maintenance/audit/20261130-stepik/M01-L01-step-1.1.4-case.md",
+          "source_blob": "1da154a7022fa669565f32fcddca8ea2fee6a943",
+          "source_id": "T04-D01",
+          "source_lesson": "M01-L01",
+          "source_file": "publication/stepik/M01-L01/steps/17-T04-D01.md",
+          "assets": [],
+          "global_id": "M01-L01:T04-D01",
+          "assessment_key": null
+        },
+        {
+          "position": 4,
+          "id": "T04-O01",
+          "type": "open",
+          "title": "Расчётная гипотеза",
+          "file": "publication/stepik/M01-L01/steps/18-T04-O01.md",
+          "source": "theory/modules/M01/lessons/L01/04_evidence.md",
+          "source_blob": "97d87469b7c521f81bd0a712674d2a9939fd7164",
+          "source_id": "T04-O01",
+          "source_lesson": "M01-L01",
+          "source_file": "publication/stepik/M01-L01/steps/18-T04-O01.md",
+          "assets": [],
+          "global_id": "M01-L01:T04-O01",
+          "assessment_key": "T04-O01"
+        },
+        {
+          "position": 5,
+          "id": "T04-O02",
+          "type": "open",
+          "title": "Наблюдаемый эффект",
+          "file": "publication/stepik/M01-L01/steps/19-T04-O02.md",
+          "source": "theory/modules/M01/lessons/L01/04_evidence.md",
+          "source_blob": "97d87469b7c521f81bd0a712674d2a9939fd7164",
+          "source_id": "T04-O02",
+          "source_lesson": "M01-L01",
+          "source_file": "publication/stepik/M01-L01/steps/19-T04-O02.md",
+          "assets": [],
+          "global_id": "M01-L01:T04-O02",
+          "assessment_key": "T04-O02"
+        },
+        {
+          "position": 6,
+          "id": "T04-O03",
+          "type": "open",
+          "title": "Альтернативные объяснения",
+          "file": "publication/stepik/M01-L01/steps/20-T04-O03.md",
+          "source": "theory/modules/M01/lessons/L01/04_evidence.md",
+          "source_blob": "97d87469b7c521f81bd0a712674d2a9939fd7164",
+          "source_id": "T04-O03",
+          "source_lesson": "M01-L01",
+          "source_file": "publication/stepik/M01-L01/steps/20-T04-O03.md",
+          "assets": [],
+          "global_id": "M01-L01:T04-O03",
+          "assessment_key": "T04-O03"
+        },
+        {
+          "position": 7,
+          "id": "T04-O04",
+          "type": "open",
+          "title": "Проверка механизма",
+          "file": "publication/stepik/M01-L01/steps/21-T04-O04.md",
+          "source": "theory/modules/M01/lessons/L01/04_evidence.md",
+          "source_blob": "97d87469b7c521f81bd0a712674d2a9939fd7164",
+          "source_id": "T04-O04",
+          "source_lesson": "M01-L01",
+          "source_file": "publication/stepik/M01-L01/steps/21-T04-O04.md",
+          "assets": [],
+          "global_id": "M01-L01:T04-O04",
+          "assessment_key": "T04-O04"
+        },
+        {
+          "position": 8,
+          "id": "T04-Q01",
+          "type": "choice_single",
+          "title": "Исследователь получил пространственную модель комплекса лекарственного вещества с ферментом. Какой метод позволит непосредственно исследовать изменение активности фермента?",
+          "file": "publication/stepik/M01-L01/steps/22-T04-Q01.md",
+          "source": "docs/maintenance/audit/20261130-stepik/M01-L01-step-1.1.4-quiz.md",
+          "source_blob": "67458871ed753342be879210b2daa8eab1491c6c",
+          "options": [
+            {
+              "id": "A",
+              "text": "Повторное определение молекулярной формулы"
+            },
+            {
+              "id": "B",
+              "text": "Биохимический эксперимент с измерением скорости реакции"
+            },
+            {
+              "id": "C",
+              "text": "Просмотр трёхмерной модели комплекса"
+            },
+            {
+              "id": "D",
+              "text": "Определение молекулярной массы"
+            }
+          ],
+          "shuffle": true,
+          "retry": true,
+          "source_id": "T04-Q01",
+          "source_lesson": "M01-L01",
+          "source_file": "publication/stepik/M01-L01/steps/22-T04-Q01.md",
+          "assets": [],
+          "global_id": "M01-L01:T04-Q01",
+          "assessment_key": "T04-Q01"
+        },
+        {
+          "position": 9,
+          "id": "T04-Q02",
+          "type": "choice_multiple",
+          "title": "После добавления вещества интенсивность клеточного процесса уменьшилась. Какие альтернативные объяснения необходимо учитывать?",
+          "file": "publication/stepik/M01-L01/steps/23-T04-Q02.md",
+          "source": "docs/maintenance/audit/20261130-stepik/M01-L01-step-1.1.4-quiz.md",
+          "source_blob": "67458871ed753342be879210b2daa8eab1491c6c",
+          "options": [
+            {
+              "id": "A",
+              "text": "Вещество изменило функцию предполагаемого фермента"
+            },
+            {
+              "id": "B",
+              "text": "Вещество повредило клетки"
+            },
+            {
+              "id": "C",
+              "text": "Вещество повлияло на другой белок, участвующий в процессе"
+            },
+            {
+              "id": "D",
+              "text": "Химическая формула вещества обязательно была записана неправильно"
+            }
+          ],
+          "shuffle": true,
+          "retry": true,
+          "source_id": "T04-Q02",
+          "source_lesson": "M01-L01",
+          "source_file": "publication/stepik/M01-L01/steps/23-T04-Q02.md",
+          "assets": [],
+          "global_id": "M01-L01:T04-Q02",
+          "assessment_key": "T04-Q02"
+        },
+        {
+          "position": 10,
+          "id": "T04-Q03",
+          "type": "choice_single",
+          "title": "Что необходимо исследовать, чтобы определить изменение концентрации лекарственного вещества в плазме крови со временем?",
+          "file": "publication/stepik/M01-L01/steps/24-T04-Q03.md",
+          "source": "docs/maintenance/audit/20261130-stepik/M01-L01-step-1.1.4-quiz.md",
+          "source_blob": "67458871ed753342be879210b2daa8eab1491c6c",
+          "options": [
+            {
+              "id": "A",
+              "text": "Молекулярный докинг"
+            },
+            {
+              "id": "B",
+              "text": "Структурную формулу"
+            },
+            {
+              "id": "C",
+              "text": "Фармакокинетические измерения"
+            },
+            {
+              "id": "D",
+              "text": "Геометрию изолированной молекулы"
+            }
+          ],
+          "shuffle": true,
+          "retry": true,
+          "source_id": "T04-Q03",
+          "source_lesson": "M01-L01",
+          "source_file": "publication/stepik/M01-L01/steps/24-T04-Q03.md",
+          "assets": [],
+          "global_id": "M01-L01:T04-Q03",
+          "assessment_key": "T04-Q03"
+        },
+        {
+          "position": 11,
+          "id": "T04-Q04",
+          "type": "choice_single",
+          "title": "Компьютерный расчёт предсказал возможное связывание вещества с белком. Какой вывод корректен?",
+          "file": "publication/stepik/M01-L01/steps/25-T04-Q04.md",
+          "source": "docs/maintenance/audit/20261130-stepik/M01-L01-step-1.1.4-quiz.md",
+          "source_blob": "67458871ed753342be879210b2daa8eab1491c6c",
+          "options": [
+            {
+              "id": "A",
+              "text": "Клиническая эффективность доказана"
+            },
+            {
+              "id": "B",
+              "text": "Вещество гарантированно проникнет в клетку"
+            },
+            {
+              "id": "C",
+              "text": "Активность белка обязательно уменьшится"
+            },
+            {
+              "id": "D",
+              "text": "Получено предположение о взаимодействии, требующее проверки"
+            }
+          ],
+          "shuffle": true,
+          "retry": true,
+          "source_id": "T04-Q04",
+          "source_lesson": "M01-L01",
+          "source_file": "publication/stepik/M01-L01/steps/25-T04-Q04.md",
+          "assets": [],
+          "global_id": "M01-L01:T04-Q04",
+          "assessment_key": "T04-Q04"
+        },
+        {
+          "position": 12,
+          "id": "T04-Q05",
+          "type": "choice_single",
+          "title": "Какое утверждение наиболее точно отражает принцип выбора научного метода?",
+          "file": "publication/stepik/M01-L01/steps/26-T04-Q05.md",
+          "source": "docs/maintenance/audit/20261130-stepik/M01-L01-step-1.1.4-quiz.md",
+          "source_blob": "67458871ed753342be879210b2daa8eab1491c6c",
+          "options": [
+            {
+              "id": "A",
+              "text": "Каждое исследование должно начинаться с докинга"
+            },
+            {
+              "id": "B",
+              "text": "Один эксперимент должен подтвердить все свойства вещества"
+            },
+            {
+              "id": "C",
+              "text": "Метод выбирают в зависимости от исследовательского вопроса и необходимых данных"
+            },
+            {
+              "id": "D",
+              "text": "Вычислительные методы всегда точнее экспериментальных"
+            }
+          ],
+          "shuffle": true,
+          "retry": true,
+          "source_id": "T04-Q05",
+          "source_lesson": "M01-L01",
+          "source_file": "publication/stepik/M01-L01/steps/26-T04-Q05.md",
+          "assets": [],
+          "global_id": "M01-L01:T04-Q05",
+          "assessment_key": "T04-Q05"
+        },
+        {
+          "position": 13,
+          "id": "T04-C01",
+          "type": "open",
+          "title": "Самостоятельный перенос: бактериальная культура",
+          "file": "publication/stepik/M01-L01/steps/27-T04-C01.md",
+          "source": "docs/maintenance/audit/20261130-stepik/M01-L01-step-1.1.4-case.md",
+          "source_blob": "1da154a7022fa669565f32fcddca8ea2fee6a943",
+          "source_id": "T04-C01",
+          "source_lesson": "M01-L01",
+          "source_file": "publication/stepik/M01-L01/steps/27-T04-C01.md",
+          "assets": [],
+          "global_id": "M01-L01:T04-C01",
+          "assessment_key": "T04-C01"
+        }
+      ]
+    },
+    {
+      "id": "M01-S04",
+      "position": 4,
+      "title": "Исследовательское досье и практика A/B",
+      "source_lesson": "M01-L01",
+      "original_positions": [
+        28,
+        41
+      ],
+      "step_count": 15,
+      "steps": [
+        {
+          "id": "T05",
+          "source_id": "T05",
+          "source_lesson": "M01-L01",
+          "source_file": "publication/stepik/M01-L01/steps/28-T05.md",
+          "file": "publication/stepik/M01/fragments/M01-L01/T05.md",
+          "type": "text",
+          "title": "Как организовать собственное научное исследование?",
+          "part": 1,
+          "parts": 2,
+          "words": 670,
+          "assets": [],
+          "position": 1,
+          "global_id": "M01-L01:T05",
+          "assessment_key": null
+        },
+        {
+          "id": "T05-P02",
+          "source_id": "T05",
+          "source_lesson": "M01-L01",
+          "source_file": "publication/stepik/M01-L01/steps/28-T05.md",
+          "file": "publication/stepik/M01/fragments/M01-L01/T05-P02.md",
+          "type": "text",
+          "title": "Как будет устроено наше досье?",
+          "part": 2,
+          "parts": 2,
+          "words": 633,
+          "assets": [],
+          "position": 2,
+          "global_id": "M01-L01:T05-P02",
+          "assessment_key": null
+        },
+        {
+          "position": 3,
+          "id": "T05-Q01",
+          "type": "choice_single",
+          "title": "Два исследователя получили разные значения растворимости одного вещества. Что следует сделать прежде всего?",
+          "file": "publication/stepik/M01-L01/steps/29-T05-Q01.md",
+          "source": "docs/maintenance/audit/20261130-stepik/M01-L01-step-1.1.5-quiz.md",
+          "source_blob": "093d5a5610193ee99d4bc154887b1bc14ed397cf",
+          "options": [
+            {
+              "id": "A",
+              "text": "Признать один результат ошибочным"
+            },
+            {
+              "id": "B",
+              "text": "Сравнить условия, химические формы вещества и методы исследования"
+            },
+            {
+              "id": "C",
+              "text": "Вычислить среднее значение"
+            },
+            {
+              "id": "D",
+              "text": "Выбрать большее значение"
+            }
+          ],
+          "shuffle": true,
+          "retry": true,
+          "source_id": "T05-Q01",
+          "source_lesson": "M01-L01",
+          "source_file": "publication/stepik/M01-L01/steps/29-T05-Q01.md",
+          "assets": [],
+          "global_id": "M01-L01:T05-Q01",
+          "assessment_key": "T05-Q01"
+        },
+        {
+          "position": 4,
+          "id": "T05-Q02",
+          "type": "choice_multiple",
+          "title": "Какие сведения необходимо сохранять вместе с результатом компьютерного расчёта?",
+          "file": "publication/stepik/M01-L01/steps/30-T05-Q02.md",
+          "source": "docs/maintenance/audit/20261130-stepik/M01-L01-step-1.1.5-quiz.md",
+          "source_blob": "093d5a5610193ee99d4bc154887b1bc14ed397cf",
+          "options": [
+            {
+              "id": "A",
+              "text": "Исходные данные"
+            },
+            {
+              "id": "B",
+              "text": "Использованную модель и её параметры"
+            },
+            {
+              "id": "C",
+              "text": "Только итоговый график"
+            },
+            {
+              "id": "D",
+              "text": "Версию программы и условия расчёта"
+            },
+            {
+              "id": "E",
+              "text": "Интерпретацию и ограничения результата"
+            }
+          ],
+          "shuffle": true,
+          "retry": true,
+          "source_id": "T05-Q02",
+          "source_lesson": "M01-L01",
+          "source_file": "publication/stepik/M01-L01/steps/30-T05-Q02.md",
+          "assets": [],
+          "global_id": "M01-L01:T05-Q02",
+          "assessment_key": "T05-Q02"
+        },
+        {
+          "position": 5,
+          "id": "T05-Q03",
+          "type": "choice_single",
+          "title": "Новые экспериментальные данные противоречат первоначальной гипотезе. Как следует поступить с исследовательским досье?",
+          "file": "publication/stepik/M01-L01/steps/31-T05-Q03.md",
+          "source": "docs/maintenance/audit/20261130-stepik/M01-L01-step-1.1.5-quiz.md",
+          "source_blob": "093d5a5610193ee99d4bc154887b1bc14ed397cf",
+          "options": [
+            {
+              "id": "A",
+              "text": "Удалить первоначальную гипотезу"
+            },
+            {
+              "id": "B",
+              "text": "Не включать противоречащие ей данные"
+            },
+            {
+              "id": "C",
+              "text": "Сохранить обе формулировки и объяснить причины пересмотра"
+            },
+            {
+              "id": "D",
+              "text": "Оставить гипотезу без изменений"
+            }
+          ],
+          "shuffle": true,
+          "retry": true,
+          "source_id": "T05-Q03",
+          "source_lesson": "M01-L01",
+          "source_file": "publication/stepik/M01-L01/steps/31-T05-Q03.md",
+          "assets": [],
+          "global_id": "M01-L01:T05-Q03",
+          "assessment_key": "T05-Q03"
+        },
+        {
+          "position": 6,
+          "id": "T05-Q04",
+          "type": "choice_single",
+          "title": "В структурной модели комплекса отсутствуют сведения о концентрации вещества в ткани. Что можно утверждать?",
+          "file": "publication/stepik/M01-L01/steps/32-T05-Q04.md",
+          "source": "docs/maintenance/audit/20261130-stepik/M01-L01-step-1.1.5-quiz.md",
+          "source_blob": "093d5a5610193ee99d4bc154887b1bc14ed397cf",
+          "options": [
+            {
+              "id": "A",
+              "text": "Вещество отсутствует в ткани"
+            },
+            {
+              "id": "B",
+              "text": "Рассматриваемый источник не позволяет установить тканевую концентрацию"
+            },
+            {
+              "id": "C",
+              "text": "Экспериментально доказано отсутствие действия вещества"
+            },
+            {
+              "id": "D",
+              "text": "Структурная модель недостоверна"
+            }
+          ],
+          "shuffle": true,
+          "retry": true,
+          "source_id": "T05-Q04",
+          "source_lesson": "M01-L01",
+          "source_file": "publication/stepik/M01-L01/steps/32-T05-Q04.md",
+          "assets": [],
+          "global_id": "M01-L01:T05-Q04",
+          "assessment_key": "T05-Q04"
+        },
+        {
+          "position": 7,
+          "id": "T05-Q05",
+          "type": "choice_multiple",
+          "title": "Что должна содержать связь между двумя понятиями на научной карте?",
+          "file": "publication/stepik/M01-L01/steps/33-T05-Q05.md",
+          "source": "docs/maintenance/audit/20261130-stepik/M01-L01-step-1.1.5-quiz.md",
+          "source_blob": "093d5a5610193ee99d4bc154887b1bc14ed397cf",
+          "options": [
+            {
+              "id": "A",
+              "text": "Только названия понятий и стрелку"
+            },
+            {
+              "id": "B",
+              "text": "Объяснение характера связи"
+            },
+            {
+              "id": "C",
+              "text": "Источник или основание связи"
+            },
+            {
+              "id": "D",
+              "text": "Указание существенных ограничений"
+            }
+          ],
+          "shuffle": true,
+          "retry": true,
+          "source_id": "T05-Q05",
+          "source_lesson": "M01-L01",
+          "source_file": "publication/stepik/M01-L01/steps/33-T05-Q05.md",
+          "assets": [],
+          "global_id": "M01-L01:T05-Q05",
+          "assessment_key": "T05-Q05"
+        },
+        {
+          "position": 8,
+          "id": "T05-D02",
+          "type": "open",
+          "title": "Можно ли воспроизвести исследование?",
+          "file": "publication/stepik/M01-L01/steps/34-T05-D02.md",
+          "source": "docs/maintenance/audit/20261130-stepik/M01-L01-step-1.1.5-case.md",
+          "source_blob": "0d86235f82f02be97f99bacfe2189e986a5313c5",
+          "source_id": "T05-D02",
+          "source_lesson": "M01-L01",
+          "source_file": "publication/stepik/M01-L01/steps/34-T05-D02.md",
+          "assets": [],
+          "global_id": "M01-L01:T05-D02",
+          "assessment_key": "T05-D02"
+        },
+        {
+          "position": 9,
+          "id": "A-Q01",
+          "type": "open",
+          "title": "Прогноз перед разбором A",
+          "file": "publication/stepik/M01-L01/steps/35-A-Q01.md",
+          "source": "practicuum/modules/M01/lessons/L01/steps/01_case.md",
+          "source_blob": "9e527452cf9d18f320801bad4edd639b39f87018",
+          "source_id": "A-Q01",
+          "source_lesson": "M01-L01",
+          "source_file": "publication/stepik/M01-L01/steps/35-A-Q01.md",
+          "assets": [],
+          "global_id": "M01-L01:A-Q01",
+          "assessment_key": "A-Q01"
+        },
+        {
+          "position": 10,
+          "id": "A-Q02",
+          "type": "open",
+          "title": "Граница структурных сведений",
+          "file": "publication/stepik/M01-L01/steps/36-A-Q02.md",
+          "source": "practicuum/modules/M01/lessons/L01/steps/01_case.md",
+          "source_blob": "9e527452cf9d18f320801bad4edd639b39f87018",
+          "source_id": "A-Q02",
+          "source_lesson": "M01-L01",
+          "source_file": "publication/stepik/M01-L01/steps/36-A-Q02.md",
+          "assets": [],
+          "global_id": "M01-L01:A-Q02",
+          "assessment_key": "A-Q02"
+        },
+        {
+          "position": 11,
+          "id": "A",
+          "type": "practice_text",
+          "title": "Разбор A: истрадефиллин",
+          "file": "publication/stepik/M01-L01/steps/37-A.md",
+          "source": "practicuum/modules/M01/lessons/L01/steps/01_case.md",
+          "source_blob": "9e527452cf9d18f320801bad4edd639b39f87018",
+          "source_id": "A",
+          "source_lesson": "M01-L01",
+          "source_file": "publication/stepik/M01-L01/steps/37-A.md",
+          "assets": [],
+          "global_id": "M01-L01:A",
+          "assessment_key": null
+        },
+        {
+          "position": 12,
+          "id": "B",
+          "type": "practice_text",
+          "title": "Самостоятельная лабораторная B: аторвастатин",
+          "file": "publication/stepik/M01-L01/steps/38-B.md",
+          "source": "practicuum/modules/M01/lessons/L01/steps/02_lab.md",
+          "source_blob": "230b1328b07304c75485206713a89340ad2748e8",
+          "source_id": "B",
+          "source_lesson": "M01-L01",
+          "source_file": "publication/stepik/M01-L01/steps/38-B.md",
+          "assets": [],
+          "global_id": "M01-L01:B",
+          "assessment_key": null
+        },
+        {
+          "position": 13,
+          "id": "B-C01",
+          "type": "open",
+          "title": "Разделить утверждения",
+          "file": "publication/stepik/M01-L01/steps/39-B-C01.md",
+          "source": "practicuum/modules/M01/lessons/L01/steps/02_lab.md",
+          "source_blob": "230b1328b07304c75485206713a89340ad2748e8",
+          "source_id": "B-C01",
+          "source_lesson": "M01-L01",
+          "source_file": "publication/stepik/M01-L01/steps/39-B-C01.md",
+          "assets": [],
+          "global_id": "M01-L01:B-C01",
+          "assessment_key": "B-C01"
+        },
+        {
+          "position": 14,
+          "id": "T05-D01",
+          "type": "open",
+          "title": "Первая исследовательская запись",
+          "file": "publication/stepik/M01-L01/steps/40-T05-D01.md",
+          "source": "docs/maintenance/audit/20261130-stepik/M01-L01-step-1.1.5-case.md",
+          "source_blob": "0d86235f82f02be97f99bacfe2189e986a5313c5",
+          "additional_source": "practicuum/modules/M01/lessons/L01/steps/02_lab.md",
+          "source_id": "T05-D01",
+          "source_lesson": "M01-L01",
+          "source_file": "publication/stepik/M01-L01/steps/40-T05-D01.md",
+          "assets": [],
+          "global_id": "M01-L01:T05-D01",
+          "assessment_key": "T05-D01"
+        },
+        {
+          "position": 15,
+          "id": "B-C03",
+          "type": "open",
+          "title": "Следующее свидетельство и карта понятий",
+          "file": "publication/stepik/M01-L01/steps/41-B-C03.md",
+          "source": "practicuum/modules/M01/lessons/L01/steps/02_lab.md",
+          "source_blob": "230b1328b07304c75485206713a89340ad2748e8",
+          "source_id": "B-C03",
+          "source_lesson": "M01-L01",
+          "source_file": "publication/stepik/M01-L01/steps/41-B-C03.md",
+          "assets": [],
+          "global_id": "M01-L01:B-C03",
+          "assessment_key": "B-C03"
+        }
+      ]
+    },
+    {
+      "id": "M01-S05",
+      "position": 5,
+      "title": "От интереса к научному вопросу",
+      "source_lesson": "M01-L01",
+      "original_positions": [
+        42,
+        48
+      ],
+      "step_count": 7,
+      "steps": [
+        {
+          "position": 1,
+          "id": "T06",
+          "type": "text",
+          "title": "От научного интереса к исследовательской задаче",
+          "file": "publication/stepik/M01-L01/steps/42-T06.md",
+          "source": "theory/modules/M01/lessons/L01/90_research_transition.md",
+          "source_blob": "180a2732d28e7ea01b1136b69065ddd7018a6967",
+          "source_id": "T06",
+          "source_lesson": "M01-L01",
+          "source_file": "publication/stepik/M01-L01/steps/42-T06.md",
+          "assets": [],
+          "global_id": "M01-L01:T06",
+          "assessment_key": null
+        },
+        {
+          "position": 2,
+          "id": "T06-Q01",
+          "type": "choice_single",
+          "title": "Исследователь получил цифровую запись химической структуры вещества. Какой вывод он может сделать непосредственно на основании этой записи?",
+          "file": "publication/stepik/M01-L01/steps/43-T06-Q01.md",
+          "source": "docs/maintenance/audit/20261130-stepik/M01-L01-step-1.1.6-quiz.md",
+          "source_blob": "a5106c2457c7fc92333414119b250430f718fdfd",
+          "options": [
+            {
+              "id": "A",
+              "text": "Определить представленное химическое строение молекулы"
+            },
+            {
+              "id": "B",
+              "text": "Установить чистоту конкретного образца"
+            },
+            {
+              "id": "C",
+              "text": "Определить фактическую растворимость вещества"
+            },
+            {
+              "id": "D",
+              "text": "Доказать эффективность вещества как лекарственного препарата"
+            }
+          ],
+          "shuffle": true,
+          "retry": true,
+          "source_id": "T06-Q01",
+          "source_lesson": "M01-L01",
+          "source_file": "publication/stepik/M01-L01/steps/43-T06-Q01.md",
+          "assets": [],
+          "global_id": "M01-L01:T06-Q01",
+          "assessment_key": "T06-Q01"
+        },
+        {
+          "position": 3,
+          "id": "T06-Q02",
+          "type": "choice_single",
+          "title": "Необходимо выяснить, уменьшает ли некоторое вещество активность фермента. Какой источник данных наиболее непосредственно отвечает на этот вопрос?",
+          "file": "publication/stepik/M01-L01/steps/44-T06-Q02.md",
+          "source": "docs/maintenance/audit/20261130-stepik/M01-L01-step-1.1.6-quiz.md",
+          "source_blob": "a5106c2457c7fc92333414119b250430f718fdfd",
+          "options": [
+            {
+              "id": "A",
+              "text": "Строка SMILES"
+            },
+            {
+              "id": "B",
+              "text": "Прогноз молекулярной массы"
+            },
+            {
+              "id": "C",
+              "text": "Сравнение скорости ферментативной реакции в присутствии и отсутствии вещества при сопоставимых условиях"
+            },
+            {
+              "id": "D",
+              "text": "Структурная формула молекулы"
+            }
+          ],
+          "shuffle": true,
+          "retry": true,
+          "source_id": "T06-Q02",
+          "source_lesson": "M01-L01",
+          "source_file": "publication/stepik/M01-L01/steps/44-T06-Q02.md",
+          "assets": [],
+          "global_id": "M01-L01:T06-Q02",
+          "assessment_key": "T06-Q02"
+        },
+        {
+          "position": 4,
+          "id": "T06-Q03",
+          "type": "choice_single",
+          "title": "Вычислительная программа успешно завершила расчёт свойства вещества. Что это означает?",
+          "file": "publication/stepik/M01-L01/steps/45-T06-Q03.md",
+          "source": "docs/maintenance/audit/20261130-stepik/M01-L01-step-1.1.6-quiz.md",
+          "source_blob": "a5106c2457c7fc92333414119b250430f718fdfd",
+          "options": [
+            {
+              "id": "A",
+              "text": "Модель экспериментально подтверждена"
+            },
+            {
+              "id": "B",
+              "text": "Программа завершила вычисления без обнаруженной ошибки, но научная достоверность результата требует отдельной проверки"
+            },
+            {
+              "id": "C",
+              "text": "Результат обязательно соответствует реальному веществу"
+            },
+            {
+              "id": "D",
+              "text": "Лабораторная проверка больше не требуется"
+            }
+          ],
+          "shuffle": true,
+          "retry": true,
+          "source_id": "T06-Q03",
+          "source_lesson": "M01-L01",
+          "source_file": "publication/stepik/M01-L01/steps/45-T06-Q03.md",
+          "assets": [],
+          "global_id": "M01-L01:T06-Q03",
+          "assessment_key": "T06-Q03"
+        },
+        {
+          "position": 5,
+          "id": "T06-Q04",
+          "type": "choice_single",
+          "title": "Какой вопрос сформулирован наиболее конкретно и допускает экспериментальную проверку?",
+          "file": "publication/stepik/M01-L01/steps/46-T06-Q04.md",
+          "source": "docs/maintenance/audit/20261130-stepik/M01-L01-step-1.1.6-quiz.md",
+          "source_blob": "a5106c2457c7fc92333414119b250430f718fdfd",
+          "options": [
+            {
+              "id": "A",
+              "text": "Хорошее ли это вещество?"
+            },
+            {
+              "id": "B",
+              "text": "Интересна ли его химическая структура?"
+            },
+            {
+              "id": "C",
+              "text": "Можно ли использовать современные вычислительные методы?"
+            },
+            {
+              "id": "D",
+              "text": "Можно ли приготовить водный раствор вещества X с концентрацией 1 г/л при 25 °C и заданном pH?"
+            }
+          ],
+          "shuffle": true,
+          "retry": true,
+          "source_id": "T06-Q04",
+          "source_lesson": "M01-L01",
+          "source_file": "publication/stepik/M01-L01/steps/46-T06-Q04.md",
+          "assets": [],
+          "global_id": "M01-L01:T06-Q04",
+          "assessment_key": "T06-Q04"
+        },
+        {
+          "position": 6,
+          "id": "T06-C01",
+          "type": "open",
+          "title": "От общего вопроса к конкретному исследованию",
+          "file": "publication/stepik/M01-L01/steps/47-T06-C01.md",
+          "source": "docs/maintenance/audit/20261130-stepik/M01-L01-step-1.1.6-case.md",
+          "source_blob": "9f8bed4aaf7a0e8022348eb23e41699118451199",
+          "source_id": "T06-C01",
+          "source_lesson": "M01-L01",
+          "source_file": "publication/stepik/M01-L01/steps/47-T06-C01.md",
+          "assets": [],
+          "global_id": "M01-L01:T06-C01",
+          "assessment_key": "T06-C01"
+        },
+        {
+          "position": 7,
+          "id": "T06-R01",
+          "type": "reflection",
+          "title": "Чему я научился?",
+          "file": "publication/stepik/M01-L01/steps/48-T06-R01.md",
+          "source": "docs/maintenance/audit/20261130-stepik/M01-L01-step-1.1.6-case.md",
+          "source_blob": "9f8bed4aaf7a0e8022348eb23e41699118451199",
+          "grading": "ungraded",
+          "purpose": "self_assessment",
+          "source_id": "T06-R01",
+          "source_lesson": "M01-L01",
+          "source_file": "publication/stepik/M01-L01/steps/48-T06-R01.md",
+          "assets": [],
+          "global_id": "M01-L01:T06-R01",
+          "assessment_key": "T06-R01"
+        }
+      ]
+    },
+    {
+      "id": "M01-S06",
+      "position": 6,
+      "title": "Постановка исследовательского вопроса",
+      "source_lesson": "M01-L02",
+      "original_positions": [
+        1,
+        7
+      ],
+      "step_count": 8,
+      "steps": [
+        {
+          "id": "T01",
+          "source_id": "T01",
+          "source_lesson": "M01-L02",
+          "source_file": "publication/stepik/M01-L02/steps/01-T01.md",
+          "file": "publication/stepik/M01/fragments/M01-L02/T01.md",
+          "type": "text",
+          "title": "Как сформулировать исследовательский вопрос?",
+          "part": 1,
+          "parts": 2,
+          "words": 676,
+          "assets": [],
+          "position": 1,
+          "global_id": "M01-L02:T01",
+          "assessment_key": null
+        },
+        {
+          "id": "T01-P02",
+          "source_id": "T01",
+          "source_lesson": "M01-L02",
+          "source_file": "publication/stepik/M01-L02/steps/01-T01.md",
+          "file": "publication/stepik/M01/fragments/M01-L02/T01-P02.md",
+          "type": "text",
+          "title": "Как определить, достаточна ли растворимость?",
+          "part": 2,
+          "parts": 2,
+          "words": 530,
+          "assets": [],
+          "position": 2,
+          "global_id": "M01-L02:T01-P02",
+          "assessment_key": null
+        },
+        {
+          "position": 3,
+          "id": "T01-Q01",
+          "type": "choice_single",
+          "title": "Понятие равновесной растворимости",
+          "file": "publication/stepik/M01-L02/steps/02-T01-Q01.md",
+          "options": [
+            {
+              "id": "A",
+              "text": "Общее количество вещества, добавленного в растворитель"
+            },
+            {
+              "id": "B",
+              "text": "Концентрацию вещества в насыщенном растворе при заданных условиях равновесия"
+            },
+            {
+              "id": "C",
+              "text": "Скорость перемешивания раствора"
+            },
+            {
+              "id": "D",
+              "text": "Количество вещества, оставшегося в осадке"
+            }
+          ],
+          "shuffle": true,
+          "retry": true,
+          "source_id": "T01-Q01",
+          "source_lesson": "M01-L02",
+          "source_file": "publication/stepik/M01-L02/steps/02-T01-Q01.md",
+          "assets": [],
+          "global_id": "M01-L02:T01-Q01",
+          "assessment_key": "T01-Q01"
+        },
+        {
+          "position": 4,
+          "id": "T01-Q02",
+          "type": "choice_multiple",
+          "title": "Сопоставимость научных данных",
+          "file": "publication/stepik/M01-L02/steps/03-T01-Q02.md",
+          "options": [
+            {
+              "id": "A",
+              "text": "Температуру"
+            },
+            {
+              "id": "B",
+              "text": "Состав растворителя и кислотность среды"
+            },
+            {
+              "id": "C",
+              "text": "Химическую форму вещества"
+            },
+            {
+              "id": "D",
+              "text": "Цвет таблицы с результатами"
+            },
+            {
+              "id": "E",
+              "text": "Условия и способ определения растворимости"
+            }
+          ],
+          "shuffle": true,
+          "retry": true,
+          "source_id": "T01-Q02",
+          "source_lesson": "M01-L02",
+          "source_file": "publication/stepik/M01-L02/steps/03-T01-Q02.md",
+          "assets": [],
+          "global_id": "M01-L02:T01-Q02",
+          "assessment_key": "T01-Q02"
+        },
+        {
+          "position": 5,
+          "id": "T01-Q03",
+          "type": "choice_single",
+          "title": "Выбор исследовательского показателя",
+          "file": "publication/stepik/M01-L02/steps/04-T01-Q03.md",
+          "options": [
+            {
+              "id": "A",
+              "text": "Молекулярная масса"
+            },
+            {
+              "id": "B",
+              "text": "Количество химических связей"
+            },
+            {
+              "id": "C",
+              "text": "Равновесная растворимость при выбранных условиях"
+            },
+            {
+              "id": "D",
+              "text": "Площадь изображения молекулы"
+            }
+          ],
+          "shuffle": true,
+          "retry": true,
+          "source_id": "T01-Q03",
+          "source_lesson": "M01-L02",
+          "source_file": "publication/stepik/M01-L02/steps/04-T01-Q03.md",
+          "assets": [],
+          "global_id": "M01-L02:T01-Q03",
+          "assessment_key": "T01-Q03"
+        },
+        {
+          "position": 6,
+          "id": "T01-Q04",
+          "type": "choice_single",
+          "title": "Принятие решения",
+          "file": "publication/stepik/M01-L02/steps/05-T01-Q04.md",
+          "options": [
+            {
+              "id": "A",
+              "text": "Раствор можно гарантированно приготовить"
+            },
+            {
+              "id": "B",
+              "text": "Растворимость недостаточна для требуемой равновесной концентрации"
+            },
+            {
+              "id": "C",
+              "text": "Необходимо просто дольше перемешивать раствор"
+            },
+            {
+              "id": "D",
+              "text": "Полученный результат не имеет значения"
+            }
+          ],
+          "shuffle": true,
+          "retry": true,
+          "source_id": "T01-Q04",
+          "source_lesson": "M01-L02",
+          "source_file": "publication/stepik/M01-L02/steps/05-T01-Q04.md",
+          "assets": [],
+          "global_id": "M01-L02:T01-Q04",
+          "assessment_key": "T01-Q04"
+        },
+        {
+          "position": 7,
+          "id": "T01-Q05",
+          "type": "choice_single",
+          "title": "Постановка научного вопроса",
+          "file": "publication/stepik/M01-L02/steps/06-T01-Q05.md",
+          "options": [
+            {
+              "id": "A",
+              "text": "Хорошо ли вещество растворяется?"
+            },
+            {
+              "id": "B",
+              "text": "Какими свойствами обладает вещество?"
+            },
+            {
+              "id": "C",
+              "text": "Какова равновесная растворимость свободной кислоты X в воде при 25 °C и поддерживаемом pH 5,0, выраженная в г/л?"
+            },
+            {
+              "id": "D",
+              "text": "Можно ли исследовать вещество на компьютере?"
+            }
+          ],
+          "shuffle": true,
+          "retry": true,
+          "source_id": "T01-Q05",
+          "source_lesson": "M01-L02",
+          "source_file": "publication/stepik/M01-L02/steps/06-T01-Q05.md",
+          "assets": [],
+          "global_id": "M01-L02:T01-Q05",
+          "assessment_key": "T01-Q05"
+        },
+        {
+          "position": 8,
+          "id": "T01-C01",
+          "type": "open",
+          "title": "Выбор растворителя для аторвастатина",
+          "file": "publication/stepik/M01-L02/steps/07-T01-C01.md",
+          "source_id": "T01-C01",
+          "source_lesson": "M01-L02",
+          "source_file": "publication/stepik/M01-L02/steps/07-T01-C01.md",
+          "assets": [],
+          "global_id": "M01-L02:T01-C01",
+          "assessment_key": "T01-C01"
+        }
+      ]
+    },
+    {
+      "id": "M01-S07",
+      "position": 7,
+      "title": "Научная гипотеза и критерий проверки",
+      "source_lesson": "M01-L02",
+      "original_positions": [
+        8,
+        14
+      ],
+      "step_count": 8,
+      "steps": [
+        {
+          "id": "T02",
+          "source_id": "T02",
+          "source_lesson": "M01-L02",
+          "source_file": "publication/stepik/M01-L02/steps/08-T02.md",
+          "file": "publication/stepik/M01/fragments/M01-L02/T02.md",
+          "type": "text",
+          "title": "Что такое научная гипотеза и как её проверить?",
+          "part": 1,
+          "parts": 2,
+          "words": 577,
+          "assets": [],
+          "position": 1,
+          "global_id": "M01-L02:T02",
+          "assessment_key": null
+        },
+        {
+          "id": "T02-P02",
+          "source_id": "T02",
+          "source_lesson": "M01-L02",
+          "source_file": "publication/stepik/M01-L02/steps/08-T02.md",
+          "file": "publication/stepik/M01/fragments/M01-L02/T02-P02.md",
+          "type": "text",
+          "title": "Всегда ли результат позволяет принять однозначное решение?",
+          "part": 2,
+          "parts": 2,
+          "words": 701,
+          "assets": [],
+          "position": 2,
+          "global_id": "M01-L02:T02-P02",
+          "assessment_key": null
+        },
+        {
+          "position": 3,
+          "id": "T02-Q01",
+          "type": "choice_single",
+          "title": "Исследовательский вопрос и гипотеза",
+          "file": "publication/stepik/M01-L02/steps/09-T02-Q01.md",
+          "options": [
+            {
+              "id": "A",
+              "text": "Какова растворимость вещества X?"
+            },
+            {
+              "id": "B",
+              "text": "Вещество X представляет большой научный интерес."
+            },
+            {
+              "id": "C",
+              "text": "Равновесная растворимость вещества X выбранной формы при заданных составе среды и температуре составляет не менее 1 г/л."
+            },
+            {
+              "id": "D",
+              "text": "Необходимо изучать свойства органических соединений."
+            }
+          ],
+          "shuffle": true,
+          "retry": true,
+          "source_id": "T02-Q01",
+          "source_lesson": "M01-L02",
+          "source_file": "publication/stepik/M01-L02/steps/09-T02-Q01.md",
+          "assets": [],
+          "global_id": "M01-L02:T02-Q01",
+          "assessment_key": "T02-Q01"
+        },
+        {
+          "position": 4,
+          "id": "T02-Q02",
+          "type": "choice_single",
+          "title": "Опровержимость гипотезы",
+          "file": "publication/stepik/M01-L02/steps/10-T02-Q02.md",
+          "options": [
+            {
+              "id": "A",
+              "text": "1,8 ± 0,1 г/л"
+            },
+            {
+              "id": "B",
+              "text": "2,0 ± 0,1 г/л"
+            },
+            {
+              "id": "C",
+              "text": "1,5 ± 0,2 г/л"
+            },
+            {
+              "id": "D",
+              "text": "0,3 ± 0,1 г/л"
+            }
+          ],
+          "shuffle": true,
+          "retry": true,
+          "source_id": "T02-Q02",
+          "source_lesson": "M01-L02",
+          "source_file": "publication/stepik/M01-L02/steps/10-T02-Q02.md",
+          "assets": [],
+          "global_id": "M01-L02:T02-Q02",
+          "assessment_key": "T02-Q02"
+        },
+        {
+          "position": 5,
+          "id": "T02-Q03",
+          "type": "choice_single",
+          "title": "Выбор критерия проверки",
+          "file": "publication/stepik/M01-L02/steps/11-T02-Q03.md",
+          "options": [
+            {
+              "id": "A",
+              "text": "Считать первоначальную гипотезу подтверждённой"
+            },
+            {
+              "id": "B",
+              "text": "Сохранить исходный критерий, объяснить его пересмотр и при необходимости провести новую проверку"
+            },
+            {
+              "id": "C",
+              "text": "Удалить первоначальный результат"
+            },
+            {
+              "id": "D",
+              "text": "Не указывать изменение критерия в отчёте"
+            }
+          ],
+          "shuffle": true,
+          "retry": true,
+          "source_id": "T02-Q03",
+          "source_lesson": "M01-L02",
+          "source_file": "publication/stepik/M01-L02/steps/11-T02-Q03.md",
+          "assets": [],
+          "global_id": "M01-L02:T02-Q03",
+          "assessment_key": "T02-Q03"
+        },
+        {
+          "position": 6,
+          "id": "T02-Q04",
+          "type": "choice_single",
+          "title": "Интерпретация неоднозначного результата",
+          "file": "publication/stepik/M01-L02/steps/12-T02-Q04.md",
+          "options": [
+            {
+              "id": "A",
+              "text": "Гипотеза окончательно доказана"
+            },
+            {
+              "id": "B",
+              "text": "Гипотеза окончательно опровергнута"
+            },
+            {
+              "id": "C",
+              "text": "При выбранном правиле принятия решения имеющихся данных недостаточно для однозначного вывода"
+            },
+            {
+              "id": "D",
+              "text": "Неопределённость измерения можно не учитывать"
+            }
+          ],
+          "shuffle": true,
+          "retry": true,
+          "source_id": "T02-Q04",
+          "source_lesson": "M01-L02",
+          "source_file": "publication/stepik/M01-L02/steps/12-T02-Q04.md",
+          "assets": [],
+          "global_id": "M01-L02:T02-Q04",
+          "assessment_key": "T02-Q04"
+        },
+        {
+          "position": 7,
+          "id": "T02-Q05",
+          "type": "choice_multiple",
+          "title": "Проверка пригодности вычислительной модели",
+          "file": "publication/stepik/M01-L02/steps/13-T02-Q05.md",
+          "options": [
+            {
+              "id": "A",
+              "text": "Сопоставить прогнозы с подходящими независимыми экспериментальными данными"
+            },
+            {
+              "id": "B",
+              "text": "Заранее определить показатель ошибки и допустимый критерий"
+            },
+            {
+              "id": "C",
+              "text": "Убедиться в сопоставимости химических форм и условий"
+            },
+            {
+              "id": "D",
+              "text": "Оценить только факт успешного выполнения программы"
+            }
+          ],
+          "shuffle": true,
+          "retry": true,
+          "source_id": "T02-Q05",
+          "source_lesson": "M01-L02",
+          "source_file": "publication/stepik/M01-L02/steps/13-T02-Q05.md",
+          "assets": [],
+          "global_id": "M01-L02:T02-Q05",
+          "assessment_key": "T02-Q05"
+        },
+        {
+          "position": 8,
+          "id": "T02-C01",
+          "type": "open",
+          "title": "Исследование устойчивости раствора",
+          "file": "publication/stepik/M01-L02/steps/14-T02-C01.md",
+          "source_id": "T02-C01",
+          "source_lesson": "M01-L02",
+          "source_file": "publication/stepik/M01-L02/steps/14-T02-C01.md",
+          "assets": [],
+          "global_id": "M01-L02:T02-C01",
+          "assessment_key": "T02-C01"
+        }
+      ]
+    },
+    {
+      "id": "M01-S08",
+      "position": 8,
+      "title": "Модель прогнозирования растворимости",
+      "source_lesson": "M01-L02",
+      "original_positions": [
+        15,
+        22
+      ],
+      "step_count": 9,
+      "steps": [
+        {
+          "id": "T03",
+          "source_id": "T03",
+          "source_lesson": "M01-L02",
+          "source_file": "publication/stepik/M01-L02/steps/15-T03.md",
+          "file": "publication/stepik/M01/fragments/M01-L02/T03.md",
+          "type": "text",
+          "title": "Как предсказывают растворимость вещества?",
+          "part": 1,
+          "parts": 2,
+          "words": 804,
+          "assets": [],
+          "position": 1,
+          "global_id": "M01-L02:T03",
+          "assessment_key": null
+        },
+        {
+          "id": "T03-P02",
+          "source_id": "T03",
+          "source_lesson": "M01-L02",
+          "source_file": "publication/stepik/M01-L02/steps/15-T03.md",
+          "file": "publication/stepik/M01/fragments/M01-L02/T03-P02.md",
+          "type": "text",
+          "title": "Как строится математическая зависимость?",
+          "part": 2,
+          "parts": 2,
+          "words": 715,
+          "assets": [],
+          "position": 2,
+          "global_id": "M01-L02:T03-P02",
+          "assessment_key": null
+        },
+        {
+          "position": 3,
+          "id": "T03-Q01",
+          "type": "choice_single",
+          "title": "Молекулярные дескрипторы",
+          "file": "publication/stepik/M01-L02/steps/16-T03-Q01.md",
+          "options": [
+            {
+              "id": "A",
+              "text": "Реальный образец вещества"
+            },
+            {
+              "id": "B",
+              "text": "Количественную характеристику строения или свойств молекулы"
+            },
+            {
+              "id": "C",
+              "text": "Название компьютерной программы"
+            },
+            {
+              "id": "D",
+              "text": "Любое экспериментальное значение растворимости"
+            }
+          ],
+          "shuffle": true,
+          "retry": true,
+          "source_id": "T03-Q01",
+          "source_lesson": "M01-L02",
+          "source_file": "publication/stepik/M01-L02/steps/16-T03-Q01.md",
+          "assets": [],
+          "global_id": "M01-L02:T03-Q01",
+          "assessment_key": "T03-Q01"
+        },
+        {
+          "position": 4,
+          "id": "T03-Q02",
+          "type": "choice_multiple",
+          "title": "Физико-химические основы растворимости",
+          "file": "publication/stepik/M01-L02/steps/17-T03-Q02.md",
+          "options": [
+            {
+              "id": "A",
+              "text": "Взаимодействия молекул вещества с водой"
+            },
+            {
+              "id": "B",
+              "text": "Взаимодействия в твёрдой фазе"
+            },
+            {
+              "id": "C",
+              "text": "Химическая форма вещества"
+            },
+            {
+              "id": "D",
+              "text": "Цвет изображения структурной формулы"
+            }
+          ],
+          "shuffle": true,
+          "retry": true,
+          "source_id": "T03-Q02",
+          "source_lesson": "M01-L02",
+          "source_file": "publication/stepik/M01-L02/steps/17-T03-Q02.md",
+          "assets": [],
+          "global_id": "M01-L02:T03-Q02",
+          "assessment_key": "T03-Q02"
+        },
+        {
+          "position": 5,
+          "id": "T03-Q03",
+          "type": "choice_multiple",
+          "title": "Характеристики модели ESOL",
+          "file": "publication/stepik/M01-L02/steps/18-T03-Q03.md",
+          "options": [
+            {
+              "id": "A",
+              "text": "cLogP"
+            },
+            {
+              "id": "B",
+              "text": "Молекулярная масса"
+            },
+            {
+              "id": "C",
+              "text": "Количество вращаемых связей"
+            },
+            {
+              "id": "D",
+              "text": "Доля ароматических атомов среди тяжёлых атомов"
+            },
+            {
+              "id": "E",
+              "text": "Температура кипения"
+            },
+            {
+              "id": "F",
+              "text": "Экспериментально измеренная растворимость нового вещества"
+            }
+          ],
+          "shuffle": true,
+          "retry": true,
+          "source_id": "T03-Q03",
+          "source_lesson": "M01-L02",
+          "source_file": "publication/stepik/M01-L02/steps/18-T03-Q03.md",
+          "assets": [],
+          "global_id": "M01-L02:T03-Q03",
+          "assessment_key": "T03-Q03"
+        },
+        {
+          "position": 6,
+          "id": "T03-Q04",
+          "type": "choice_single",
+          "title": "Назначение линейной регрессии",
+          "file": "publication/stepik/M01-L02/steps/19-T03-Q04.md",
+          "options": [
+            {
+              "id": "A",
+              "text": "Установить математическую зависимость между входными характеристиками и исследуемой величиной по имеющимся данным"
+            },
+            {
+              "id": "B",
+              "text": "Заменить все лабораторные измерения"
+            },
+            {
+              "id": "C",
+              "text": "Гарантировать отсутствие ошибок прогнозирования"
+            },
+            {
+              "id": "D",
+              "text": "Преобразовать название вещества в SMILES"
+            }
+          ],
+          "shuffle": true,
+          "retry": true,
+          "source_id": "T03-Q04",
+          "source_lesson": "M01-L02",
+          "source_file": "publication/stepik/M01-L02/steps/19-T03-Q04.md",
+          "assets": [],
+          "global_id": "M01-L02:T03-Q04",
+          "assessment_key": "T03-Q04"
+        },
+        {
+          "position": 7,
+          "id": "T03-Q05",
+          "type": "choice_single",
+          "title": "Интерпретация результата ESOL",
+          "file": "publication/stepik/M01-L02/steps/20-T03-Q05.md",
+          "options": [
+            {
+              "id": "A",
+              "text": "Экспериментально измеренную растворимость"
+            },
+            {
+              "id": "B",
+              "text": "Доказательство пригодности растворителя при любых условиях"
+            },
+            {
+              "id": "C",
+              "text": "Расчётную оценку свойства на основании молекулярных характеристик"
+            },
+            {
+              "id": "D",
+              "text": "Подтверждение чистоты образца"
+            }
+          ],
+          "shuffle": true,
+          "retry": true,
+          "source_id": "T03-Q05",
+          "source_lesson": "M01-L02",
+          "source_file": "publication/stepik/M01-L02/steps/20-T03-Q05.md",
+          "assets": [],
+          "global_id": "M01-L02:T03-Q05",
+          "assessment_key": "T03-Q05"
+        },
+        {
+          "position": 8,
+          "id": "T03-Q06",
+          "type": "choice_single",
+          "title": "Оценка прогностической способности модели",
+          "file": "publication/stepik/M01-L02/steps/21-T03-Q06.md",
+          "options": [
+            {
+              "id": "A",
+              "text": "Модель гарантированно точна для всех новых соединений"
+            },
+            {
+              "id": "B",
+              "text": "Модель пригодна для определения любого физико-химического свойства"
+            },
+            {
+              "id": "C",
+              "text": "Полученный результат характеризует согласие с этими данными; для оценки прогнозов новых соединений необходима независимая проверка"
+            },
+            {
+              "id": "D",
+              "text": "Модель больше не нуждается в оценке"
+            }
+          ],
+          "shuffle": true,
+          "retry": true,
+          "source_id": "T03-Q06",
+          "source_lesson": "M01-L02",
+          "source_file": "publication/stepik/M01-L02/steps/21-T03-Q06.md",
+          "assets": [],
+          "global_id": "M01-L02:T03-Q06",
+          "assessment_key": "T03-Q06"
+        },
+        {
+          "position": 9,
+          "id": "T03-C01",
+          "type": "open",
+          "title": "Можно ли выбрать растворитель на основании модели?",
+          "file": "publication/stepik/M01-L02/steps/22-T03-C01.md",
+          "source_id": "T03-C01",
+          "source_lesson": "M01-L02",
+          "source_file": "publication/stepik/M01-L02/steps/22-T03-C01.md",
+          "assets": [],
+          "global_id": "M01-L02:T03-C01",
+          "assessment_key": "T03-C01"
+        }
+      ]
+    },
+    {
+      "id": "M01-S09",
+      "position": 9,
+      "title": "Логарифмическая шкала растворимости",
+      "source_lesson": "M01-L02",
+      "original_positions": [
+        23,
+        33
+      ],
+      "step_count": 12,
+      "steps": [
+        {
+          "id": "T04",
+          "source_id": "T04",
+          "source_lesson": "M01-L02",
+          "source_file": "publication/stepik/M01-L02/steps/23-T04.md",
+          "file": "publication/stepik/M01/fragments/M01-L02/T04.md",
+          "type": "text",
+          "title": "Зачем нужна логарифмическая шкала?",
+          "part": 1,
+          "parts": 2,
+          "words": 635,
+          "assets": [],
+          "position": 1,
+          "global_id": "M01-L02:T04",
+          "assessment_key": null
+        },
+        {
+          "id": "T04-P02",
+          "source_id": "T04",
+          "source_lesson": "M01-L02",
+          "source_file": "publication/stepik/M01-L02/steps/23-T04.md",
+          "file": "publication/stepik/M01/fragments/M01-L02/T04-P02.md",
+          "type": "text",
+          "title": "Что означает logS?",
+          "part": 2,
+          "parts": 2,
+          "words": 723,
+          "assets": [
+            "publication/stepik/M01-L02/assets/T04-log-solubility.html"
+          ],
+          "position": 2,
+          "global_id": "M01-L02:T04-P02",
+          "assessment_key": null
+        },
+        {
+          "position": 3,
+          "id": "T04-Q01",
+          "type": "choice_single",
+          "title": "Отрицательное значение logS",
+          "file": "publication/stepik/M01-L02/steps/24-T04-Q01.md",
+          "options": [
+            {
+              "id": "A",
+              "text": "Растворимость отрицательна"
+            },
+            {
+              "id": "B",
+              "text": "Растворимость равна 3 моль/л"
+            },
+            {
+              "id": "C",
+              "text": "Молярная растворимость равна 0,001 моль/л"
+            },
+            {
+              "id": "D",
+              "text": "Вещество совершенно не растворяется"
+            }
+          ],
+          "shuffle": true,
+          "retry": true,
+          "source_id": "T04-Q01",
+          "source_lesson": "M01-L02",
+          "source_file": "publication/stepik/M01-L02/steps/24-T04-Q01.md",
+          "assets": [],
+          "global_id": "M01-L02:T04-Q01",
+          "assessment_key": "T04-Q01"
+        },
+        {
+          "position": 4,
+          "id": "T04-Q02",
+          "type": "choice_single",
+          "title": "Нулевое значение logS",
+          "file": "publication/stepik/M01-L02/steps/25-T04-Q02.md",
+          "options": [
+            {
+              "id": "A",
+              "text": "0 моль/л"
+            },
+            {
+              "id": "B",
+              "text": "1 моль/л"
+            },
+            {
+              "id": "C",
+              "text": "0,1 моль/л"
+            },
+            {
+              "id": "D",
+              "text": "10 моль/л"
+            }
+          ],
+          "shuffle": true,
+          "retry": true,
+          "source_id": "T04-Q02",
+          "source_lesson": "M01-L02",
+          "source_file": "publication/stepik/M01-L02/steps/25-T04-Q02.md",
+          "assets": [],
+          "global_id": "M01-L02:T04-Q02",
+          "assessment_key": "T04-Q02"
+        },
+        {
+          "position": 5,
+          "id": "T04-Q03",
+          "type": "choice_single",
+          "title": "Преобразование концентрации",
+          "file": "publication/stepik/M01-L02/steps/26-T04-Q03.md",
+          "options": [
+            {
+              "id": "A",
+              "text": "100 моль/л"
+            },
+            {
+              "id": "B",
+              "text": "1 моль/л"
+            },
+            {
+              "id": "C",
+              "text": "0,1 моль/л"
+            },
+            {
+              "id": "D",
+              "text": "0,01 моль/л"
+            }
+          ],
+          "shuffle": true,
+          "retry": true,
+          "source_id": "T04-Q03",
+          "source_lesson": "M01-L02",
+          "source_file": "publication/stepik/M01-L02/steps/26-T04-Q03.md",
+          "assets": [],
+          "global_id": "M01-L02:T04-Q03",
+          "assessment_key": "T04-Q03"
+        },
+        {
+          "position": 6,
+          "id": "T04-Q04",
+          "type": "choice_single",
+          "title": "Сравнение растворимости",
+          "file": "publication/stepik/M01-L02/steps/27-T04-Q04.md",
+          "options": [
+            {
+              "id": "A",
+              "text": "В 3 раза"
+            },
+            {
+              "id": "B",
+              "text": "В 10 раз"
+            },
+            {
+              "id": "C",
+              "text": "В 1000 раз"
+            },
+            {
+              "id": "D",
+              "text": "В 100 раз"
+            }
+          ],
+          "shuffle": true,
+          "retry": true,
+          "source_id": "T04-Q04",
+          "source_lesson": "M01-L02",
+          "source_file": "publication/stepik/M01-L02/steps/27-T04-Q04.md",
+          "assets": [],
+          "global_id": "M01-L02:T04-Q04",
+          "assessment_key": "T04-Q04"
+        },
+        {
+          "position": 7,
+          "id": "T04-Q05",
+          "type": "choice_single",
+          "title": "Направление ошибки",
+          "file": "publication/stepik/M01-L02/steps/28-T04-Q05.md",
+          "options": [
+            {
+              "id": "A",
+              "text": "Модель завысила молярную растворимость в 10 раз"
+            },
+            {
+              "id": "B",
+              "text": "Модель занизила растворимость в 10 раз"
+            },
+            {
+              "id": "C",
+              "text": "Модель завысила растворимость в 2 раза"
+            },
+            {
+              "id": "D",
+              "text": "Прогноз совпадает с экспериментом"
+            }
+          ],
+          "shuffle": true,
+          "retry": true,
+          "source_id": "T04-Q05",
+          "source_lesson": "M01-L02",
+          "source_file": "publication/stepik/M01-L02/steps/28-T04-Q05.md",
+          "assets": [],
+          "global_id": "M01-L02:T04-Q05",
+          "assessment_key": "T04-Q05"
+        },
+        {
+          "position": 8,
+          "id": "T04-Q06",
+          "type": "choice_single",
+          "title": "Обратное направление ошибки",
+          "file": "publication/stepik/M01-L02/steps/29-T04-Q06.md",
+          "options": [
+            {
+              "id": "A",
+              "text": "Модель завысила растворимость в 10 раз"
+            },
+            {
+              "id": "B",
+              "text": "Модель занизила растворимость в 10 раз"
+            },
+            {
+              "id": "C",
+              "text": "Модель занизила растворимость в 2 раза"
+            },
+            {
+              "id": "D",
+              "text": "Различия нет"
+            }
+          ],
+          "shuffle": true,
+          "retry": true,
+          "source_id": "T04-Q06",
+          "source_lesson": "M01-L02",
+          "source_file": "publication/stepik/M01-L02/steps/29-T04-Q06.md",
+          "assets": [],
+          "global_id": "M01-L02:T04-Q06",
+          "assessment_key": "T04-Q06"
+        },
+        {
+          "position": 9,
+          "id": "T04-N01",
+          "type": "numeric",
+          "title": "Восстановление молярной растворимости",
+          "file": "publication/stepik/M01-L02/steps/30-T04-N01.md",
+          "unit": "моль/л",
+          "retry": true,
+          "source_id": "T04-N01",
+          "source_lesson": "M01-L02",
+          "source_file": "publication/stepik/M01-L02/steps/30-T04-N01.md",
+          "assets": [],
+          "global_id": "M01-L02:T04-N01",
+          "assessment_key": "T04-N01"
+        },
+        {
+          "position": 10,
+          "id": "T04-N02",
+          "type": "numeric",
+          "title": "Расчёт массовой растворимости",
+          "file": "publication/stepik/M01-L02/steps/31-T04-N02.md",
+          "unit": "г/л",
+          "retry": true,
+          "source_id": "T04-N02",
+          "source_lesson": "M01-L02",
+          "source_file": "publication/stepik/M01-L02/steps/31-T04-N02.md",
+          "assets": [],
+          "global_id": "M01-L02:T04-N02",
+          "assessment_key": "T04-N02"
+        },
+        {
+          "position": 11,
+          "id": "T04-N03",
+          "type": "numeric",
+          "title": "Определение логарифма растворимости",
+          "file": "publication/stepik/M01-L02/steps/32-T04-N03.md",
+          "unit": "",
+          "retry": true,
+          "source_id": "T04-N03",
+          "source_lesson": "M01-L02",
+          "source_file": "publication/stepik/M01-L02/steps/32-T04-N03.md",
+          "assets": [],
+          "global_id": "M01-L02:T04-N03",
+          "assessment_key": "T04-N03"
+        },
+        {
+          "position": 12,
+          "id": "T04-C01",
+          "type": "open",
+          "title": "От компьютерного прогноза к лабораторному решению",
+          "file": "publication/stepik/M01-L02/steps/33-T04-C01.md",
+          "source_id": "T04-C01",
+          "source_lesson": "M01-L02",
+          "source_file": "publication/stepik/M01-L02/steps/33-T04-C01.md",
+          "assets": [],
+          "global_id": "M01-L02:T04-C01",
+          "assessment_key": "T04-C01"
+        }
+      ]
+    },
+    {
+      "id": "M01-S10",
+      "position": 10,
+      "title": "Оценка ошибок прогноза",
+      "source_lesson": "M01-L02",
+      "original_positions": [
+        34,
+        44
+      ],
+      "step_count": 13,
+      "steps": [
+        {
+          "id": "T05",
+          "source_id": "T05",
+          "source_lesson": "M01-L02",
+          "source_file": "publication/stepik/M01-L02/steps/34-T05.md",
+          "file": "publication/stepik/M01/fragments/M01-L02/T05.md",
+          "type": "text",
+          "title": "Как оценить ошибку компьютерного прогноза?",
+          "part": 1,
+          "parts": 3,
+          "words": 603,
+          "assets": [],
+          "position": 1,
+          "global_id": "M01-L02:T05",
+          "assessment_key": null
+        },
+        {
+          "position": 2,
+          "id": "T05-Q01",
+          "type": "choice_single",
+          "title": "Интерпретация средней ошибки",
+          "file": "publication/stepik/M01-L02/steps/35-T05-Q01.md",
+          "options": [
+            {
+              "id": "A",
+              "text": "Все прогнозы совпадают с измерениями"
+            },
+            {
+              "id": "B",
+              "text": "Положительные и отрицательные остатки компенсируют друг друга"
+            },
+            {
+              "id": "C",
+              "text": "MAE также равна нулю"
+            },
+            {
+              "id": "D",
+              "text": "Все соединения имеют одинаковую растворимость"
+            }
+          ],
+          "shuffle": true,
+          "retry": true,
+          "source_id": "T05-Q01",
+          "source_lesson": "M01-L02",
+          "source_file": "publication/stepik/M01-L02/steps/35-T05-Q01.md",
+          "assets": [],
+          "global_id": "M01-L02:T05-Q01",
+          "assessment_key": "T05-Q01"
+        },
+        {
+          "position": 3,
+          "id": "T05-Q02",
+          "type": "choice_single",
+          "title": "Назначение абсолютной ошибки",
+          "file": "publication/stepik/M01-L02/steps/36-T05-Q02.md",
+          "options": [
+            {
+              "id": "A",
+              "text": "Чтобы увеличить число наблюдений"
+            },
+            {
+              "id": "B",
+              "text": "Чтобы устранить влияние крупных ошибок"
+            },
+            {
+              "id": "C",
+              "text": "Чтобы устранить взаимную компенсацию остатков противоположных знаков"
+            },
+            {
+              "id": "D",
+              "text": "Чтобы перевести растворимость из моль/л в г/л"
+            }
+          ],
+          "shuffle": true,
+          "retry": true,
+          "source_id": "T05-Q02",
+          "source_lesson": "M01-L02",
+          "source_file": "publication/stepik/M01-L02/steps/36-T05-Q02.md",
+          "assets": [],
+          "global_id": "M01-L02:T05-Q02",
+          "assessment_key": "T05-Q02"
+        },
+        {
+          "position": 4,
+          "id": "T05-N01",
+          "type": "numeric",
+          "title": "Вычисление положительного остатка",
+          "file": "publication/stepik/M01-L02/steps/39-T05-N01.md",
+          "unit": "",
+          "retry": true,
+          "source_id": "T05-N01",
+          "source_lesson": "M01-L02",
+          "source_file": "publication/stepik/M01-L02/steps/39-T05-N01.md",
+          "assets": [],
+          "global_id": "M01-L02:T05-N01",
+          "assessment_key": "T05-N01"
+        },
+        {
+          "position": 5,
+          "id": "T05-N02",
+          "type": "numeric",
+          "title": "Вычисление отрицательного остатка",
+          "file": "publication/stepik/M01-L02/steps/40-T05-N02.md",
+          "unit": "",
+          "retry": true,
+          "source_id": "T05-N02",
+          "source_lesson": "M01-L02",
+          "source_file": "publication/stepik/M01-L02/steps/40-T05-N02.md",
+          "assets": [],
+          "global_id": "M01-L02:T05-N02",
+          "assessment_key": "T05-N02"
+        },
+        {
+          "position": 6,
+          "id": "T05-N03",
+          "type": "numeric",
+          "title": "Расчёт средней ошибки со знаком",
+          "file": "publication/stepik/M01-L02/steps/41-T05-N03.md",
+          "unit": "",
+          "retry": true,
+          "source_id": "T05-N03",
+          "source_lesson": "M01-L02",
+          "source_file": "publication/stepik/M01-L02/steps/41-T05-N03.md",
+          "assets": [],
+          "global_id": "M01-L02:T05-N03",
+          "assessment_key": "T05-N03"
+        },
+        {
+          "position": 7,
+          "id": "T05-N04",
+          "type": "numeric",
+          "title": "Расчёт MAE",
+          "file": "publication/stepik/M01-L02/steps/42-T05-N04.md",
+          "unit": "",
+          "retry": true,
+          "source_id": "T05-N04",
+          "source_lesson": "M01-L02",
+          "source_file": "publication/stepik/M01-L02/steps/42-T05-N04.md",
+          "assets": [],
+          "global_id": "M01-L02:T05-N04",
+          "assessment_key": "T05-N04"
+        },
+        {
+          "id": "T05-P02",
+          "source_id": "T05",
+          "source_lesson": "M01-L02",
+          "source_file": "publication/stepik/M01-L02/steps/34-T05.md",
+          "file": "publication/stepik/M01/fragments/M01-L02/T05-P02.md",
+          "type": "text",
+          "title": "Почему одной средней абсолютной ошибки недостаточно?",
+          "part": 2,
+          "parts": 3,
+          "words": 511,
+          "assets": [],
+          "position": 8,
+          "global_id": "M01-L02:T05-P02",
+          "assessment_key": null
+        },
+        {
+          "position": 9,
+          "id": "T05-Q03",
+          "type": "choice_single",
+          "title": "Чувствительность к крупным ошибкам",
+          "file": "publication/stepik/M01-L02/steps/37-T05-Q03.md",
+          "options": [
+            {
+              "id": "A",
+              "text": "При вычислении RMSE остатки возводятся в квадрат"
+            },
+            {
+              "id": "B",
+              "text": "RMSE учитывает только положительные остатки"
+            },
+            {
+              "id": "C",
+              "text": "RMSE рассчитывается по меньшему числу наблюдений"
+            },
+            {
+              "id": "D",
+              "text": "RMSE исключает значения, равные нулю"
+            }
+          ],
+          "shuffle": true,
+          "retry": true,
+          "source_id": "T05-Q03",
+          "source_lesson": "M01-L02",
+          "source_file": "publication/stepik/M01-L02/steps/37-T05-Q03.md",
+          "assets": [],
+          "global_id": "M01-L02:T05-Q03",
+          "assessment_key": "T05-Q03"
+        },
+        {
+          "position": 10,
+          "id": "T05-N05",
+          "type": "numeric",
+          "title": "Расчёт RMSE",
+          "file": "publication/stepik/M01-L02/steps/43-T05-N05.md",
+          "unit": "",
+          "retry": true,
+          "source_id": "T05-N05",
+          "source_lesson": "M01-L02",
+          "source_file": "publication/stepik/M01-L02/steps/43-T05-N05.md",
+          "assets": [],
+          "global_id": "M01-L02:T05-N05",
+          "assessment_key": "T05-N05"
+        },
+        {
+          "id": "T05-P03",
+          "source_id": "T05",
+          "source_lesson": "M01-L02",
+          "source_file": "publication/stepik/M01-L02/steps/34-T05.md",
+          "file": "publication/stepik/M01/fragments/M01-L02/T05-P03.md",
+          "type": "text",
+          "title": "Попробуем проанализировать реальные данные ESOL",
+          "part": 3,
+          "parts": 3,
+          "words": 684,
+          "assets": [
+            "publication/stepik/M01-L02/assets/T05-error-metrics.html"
+          ],
+          "position": 11,
+          "global_id": "M01-L02:T05-P03",
+          "assessment_key": null
+        },
+        {
+          "position": 12,
+          "id": "T05-Q04",
+          "type": "choice_single",
+          "title": "Границы интерпретации метрик",
+          "file": "publication/stepik/M01-L02/steps/38-T05-Q04.md",
+          "options": [
+            {
+              "id": "A",
+              "text": "Да, если в наборе более тысячи записей"
+            },
+            {
+              "id": "B",
+              "text": "Да, если RMSE также мала"
+            },
+            {
+              "id": "C",
+              "text": "Да, если известна молекулярная масса аторвастатина"
+            },
+            {
+              "id": "D",
+              "text": "Нет, необходимы сведения об области применимости, химической форме, условиях и независимой проверке"
+            }
+          ],
+          "shuffle": true,
+          "retry": true,
+          "source_id": "T05-Q04",
+          "source_lesson": "M01-L02",
+          "source_file": "publication/stepik/M01-L02/steps/38-T05-Q04.md",
+          "assets": [],
+          "global_id": "M01-L02:T05-Q04",
+          "assessment_key": "T05-Q04"
+        },
+        {
+          "position": 13,
+          "id": "T05-C01",
+          "type": "open",
+          "title": "Какую вычислительную модель выбрать?",
+          "file": "publication/stepik/M01-L02/steps/44-T05-C01.md",
+          "source_id": "T05-C01",
+          "source_lesson": "M01-L02",
+          "source_file": "publication/stepik/M01-L02/steps/44-T05-C01.md",
+          "assets": [],
+          "global_id": "M01-L02:T05-C01",
+          "assessment_key": "T05-C01"
+        }
+      ]
+    },
+    {
+      "id": "M01-S11",
+      "position": 11,
+      "title": "Анализ данных ESOL с Python",
+      "source_lesson": "M01-L02",
+      "original_positions": [
+        45,
+        55
+      ],
+      "step_count": 14,
+      "steps": [
+        {
+          "id": "T06",
+          "source_id": "T06",
+          "source_lesson": "M01-L02",
+          "source_file": "publication/stepik/M01-L02/steps/45-T06.md",
+          "file": "publication/stepik/M01/fragments/M01-L02/T06.md",
+          "type": "text",
+          "title": "Как анализировать множество прогнозов?",
+          "part": 1,
+          "parts": 4,
+          "words": 719,
+          "assets": [],
+          "position": 1,
+          "global_id": "M01-L02:T06",
+          "assessment_key": null
+        },
+        {
+          "position": 2,
+          "id": "T06-Q01",
+          "type": "choice_single",
+          "title": "Соответствие научных данных",
+          "file": "publication/stepik/M01-L02/steps/46-T06-Q01.md",
+          "options": [
+            {
+              "id": "A",
+              "text": "Чтобы увеличить количество соединений"
+            },
+            {
+              "id": "B",
+              "text": "Чтобы сохранить связь между прогнозом и наблюдением одной исходной записи"
+            },
+            {
+              "id": "C",
+              "text": "Чтобы изменить молекулярную структуру"
+            },
+            {
+              "id": "D",
+              "text": "Чтобы автоматически уменьшить RMSE"
+            }
+          ],
+          "shuffle": true,
+          "retry": true,
+          "source_id": "T06-Q01",
+          "source_lesson": "M01-L02",
+          "source_file": "publication/stepik/M01-L02/steps/46-T06-Q01.md",
+          "assets": [],
+          "global_id": "M01-L02:T06-Q01",
+          "assessment_key": "T06-Q01"
+        },
+        {
+          "position": 3,
+          "id": "T06-N01",
+          "type": "numeric",
+          "title": "Обращение к записи",
+          "file": "publication/stepik/M01-L02/steps/52-T06-N01.md",
+          "unit": "",
+          "retry": true,
+          "source_id": "T06-N01",
+          "source_lesson": "M01-L02",
+          "source_file": "publication/stepik/M01-L02/steps/52-T06-N01.md",
+          "assets": [],
+          "global_id": "M01-L02:T06-N01",
+          "assessment_key": "T06-N01"
+        },
+        {
+          "id": "T06-P02",
+          "source_id": "T06",
+          "source_lesson": "M01-L02",
+          "source_file": "publication/stepik/M01-L02/steps/45-T06.md",
+          "file": "publication/stepik/M01/fragments/M01-L02/T06-P02.md",
+          "type": "text",
+          "title": "4. Как рассчитать ошибку для всех соединений?",
+          "part": 2,
+          "parts": 4,
+          "words": 425,
+          "assets": [],
+          "position": 4,
+          "global_id": "M01-L02:T06-P02",
+          "assessment_key": null
+        },
+        {
+          "position": 5,
+          "id": "T06-Q02",
+          "type": "choice_single",
+          "title": "Назначение цикла Python",
+          "file": "publication/stepik/M01-L02/steps/47-T06-Q02.md",
+          "options": [
+            {
+              "id": "A",
+              "text": "Обрабатывает только первую запись"
+            },
+            {
+              "id": "B",
+              "text": "Сортирует все прогнозы"
+            },
+            {
+              "id": "C",
+              "text": "Последовательно выполняет заданные действия для каждой записи"
+            },
+            {
+              "id": "D",
+              "text": "Создаёт новую модель растворимости"
+            }
+          ],
+          "shuffle": true,
+          "retry": true,
+          "source_id": "T06-Q02",
+          "source_lesson": "M01-L02",
+          "source_file": "publication/stepik/M01-L02/steps/47-T06-Q02.md",
+          "assets": [],
+          "global_id": "M01-L02:T06-Q02",
+          "assessment_key": "T06-Q02"
+        },
+        {
+          "position": 6,
+          "id": "T06-N02",
+          "type": "numeric",
+          "title": "Обработка списка в цикле",
+          "file": "publication/stepik/M01-L02/steps/53-T06-N02.md",
+          "unit": "",
+          "retry": true,
+          "source_id": "T06-N02",
+          "source_lesson": "M01-L02",
+          "source_file": "publication/stepik/M01-L02/steps/53-T06-N02.md",
+          "assets": [],
+          "global_id": "M01-L02:T06-N02",
+          "assessment_key": "T06-N02"
+        },
+        {
+          "id": "T06-P03",
+          "source_id": "T06",
+          "source_lesson": "M01-L02",
+          "source_file": "publication/stepik/M01-L02/steps/45-T06.md",
+          "file": "publication/stepik/M01/fragments/M01-L02/T06-P03.md",
+          "type": "text",
+          "title": "6. Как увидеть ошибки на графике?",
+          "part": 3,
+          "parts": 4,
+          "words": 431,
+          "assets": [],
+          "position": 7,
+          "global_id": "M01-L02:T06-P03",
+          "assessment_key": null
+        },
+        {
+          "position": 8,
+          "id": "T06-Q03",
+          "type": "choice_single",
+          "title": "Интерпретация диаграммы",
+          "file": "publication/stepik/M01-L02/steps/48-T06-Q03.md",
+          "options": [
+            {
+              "id": "A",
+              "text": "Прогнозируемое значение больше экспериментального"
+            },
+            {
+              "id": "B",
+              "text": "Экспериментальное значение больше прогнозируемого"
+            },
+            {
+              "id": "C",
+              "text": "Оба значения равны"
+            },
+            {
+              "id": "D",
+              "text": "Химическая структура соединения определена неверно"
+            }
+          ],
+          "shuffle": true,
+          "retry": true,
+          "source_id": "T06-Q03",
+          "source_lesson": "M01-L02",
+          "source_file": "publication/stepik/M01-L02/steps/48-T06-Q03.md",
+          "assets": [],
+          "global_id": "M01-L02:T06-Q03",
+          "assessment_key": "T06-Q03"
+        },
+        {
+          "position": 9,
+          "id": "T06-Q04",
+          "type": "choice_single",
+          "title": "Корреляция и согласие",
+          "file": "publication/stepik/M01-L02/steps/49-T06-Q04.md",
+          "options": [
+            {
+              "id": "A",
+              "text": "Прогнозы совпадают с экспериментом"
+            },
+            {
+              "id": "B",
+              "text": "MAE равна нулю"
+            },
+            {
+              "id": "C",
+              "text": "Модель занижает растворимость"
+            },
+            {
+              "id": "D",
+              "text": "Несмотря на идеальную положительную корреляцию, модель завышает молярную растворимость в 100 раз"
+            }
+          ],
+          "shuffle": true,
+          "retry": true,
+          "source_id": "T06-Q04",
+          "source_lesson": "M01-L02",
+          "source_file": "publication/stepik/M01-L02/steps/49-T06-Q04.md",
+          "assets": [],
+          "global_id": "M01-L02:T06-Q04",
+          "assessment_key": "T06-Q04"
+        },
+        {
+          "id": "T06-P04",
+          "source_id": "T06",
+          "source_lesson": "M01-L02",
+          "source_file": "publication/stepik/M01-L02/steps/45-T06.md",
+          "file": "publication/stepik/M01/fragments/M01-L02/T06-P04.md",
+          "type": "text",
+          "title": "8. Одинаково ли модель работает для разных соединений?",
+          "part": 4,
+          "parts": 4,
+          "words": 846,
+          "assets": [
+            "publication/stepik/M01-L02/assets/T06-prediction-analysis.html"
+          ],
+          "position": 10,
+          "global_id": "M01-L02:T06-P04",
+          "assessment_key": null
+        },
+        {
+          "position": 11,
+          "id": "T06-Q05",
+          "type": "choice_single",
+          "title": "Интерпретация групповых метрик",
+          "file": "publication/stepik/M01-L02/steps/50-T06-Q05.md",
+          "options": [
+            {
+              "id": "A",
+              "text": "Модель не допускает ошибок"
+            },
+            {
+              "id": "B",
+              "text": "Общий показатель может скрывать различия направлений ошибок между группами"
+            },
+            {
+              "id": "C",
+              "text": "Все группы имеют одинаковую MAE"
+            },
+            {
+              "id": "D",
+              "text": "Необходимо удалить группу с отрицательным Bias"
+            }
+          ],
+          "shuffle": true,
+          "retry": true,
+          "source_id": "T06-Q05",
+          "source_lesson": "M01-L02",
+          "source_file": "publication/stepik/M01-L02/steps/50-T06-Q05.md",
+          "assets": [],
+          "global_id": "M01-L02:T06-Q05",
+          "assessment_key": "T06-Q05"
+        },
+        {
+          "position": 12,
+          "id": "T06-Q06",
+          "type": "choice_single",
+          "title": "Ограничения группировки",
+          "file": "publication/stepik/M01-L02/steps/51-T06-Q06.md",
+          "options": [
+            {
+              "id": "A",
+              "text": "У нового вещества истинная растворимость заранее неизвестна"
+            },
+            {
+              "id": "B",
+              "text": "В Python нельзя разделять списки"
+            },
+            {
+              "id": "C",
+              "text": "Вычисление MAE возможно только для полного набора"
+            },
+            {
+              "id": "D",
+              "text": "Экспериментальные значения не используются при исследовании моделей"
+            }
+          ],
+          "shuffle": true,
+          "retry": true,
+          "source_id": "T06-Q06",
+          "source_lesson": "M01-L02",
+          "source_file": "publication/stepik/M01-L02/steps/51-T06-Q06.md",
+          "assets": [],
+          "global_id": "M01-L02:T06-Q06",
+          "assessment_key": "T06-Q06"
+        },
+        {
+          "position": 13,
+          "id": "T06-N03",
+          "type": "numeric",
+          "title": "Подсчёт записей по условию",
+          "file": "publication/stepik/M01-L02/steps/54-T06-N03.md",
+          "unit": "",
+          "retry": true,
+          "source_id": "T06-N03",
+          "source_lesson": "M01-L02",
+          "source_file": "publication/stepik/M01-L02/steps/54-T06-N03.md",
+          "assets": [],
+          "global_id": "M01-L02:T06-N03",
+          "assessment_key": "T06-N03"
+        },
+        {
+          "position": 14,
+          "id": "T06-C01",
+          "type": "open",
+          "title": "Что скрывается за общей ошибкой ESOL?",
+          "file": "publication/stepik/M01-L02/steps/55-T06-C01.md",
+          "source_id": "T06-C01",
+          "source_lesson": "M01-L02",
+          "source_file": "publication/stepik/M01-L02/steps/55-T06-C01.md",
+          "assets": [],
+          "global_id": "M01-L02:T06-C01",
+          "assessment_key": "T06-C01"
+        }
+      ]
+    },
+    {
+      "id": "M01-S12",
+      "position": 12,
+      "title": "Область применимости и независимая проверка",
+      "source_lesson": "M01-L02",
+      "original_positions": [
+        56,
+        65
+      ],
+      "step_count": 12,
+      "steps": [
+        {
+          "id": "T07",
+          "source_id": "T07",
+          "source_lesson": "M01-L02",
+          "source_file": "publication/stepik/M01-L02/steps/56-T07.md",
+          "file": "publication/stepik/M01/fragments/M01-L02/T07.md",
+          "type": "text",
+          "title": "Когда можно доверять вычислительной модели?",
+          "part": 1,
+          "parts": 3,
+          "words": 714,
+          "assets": [],
+          "position": 1,
+          "global_id": "M01-L02:T07",
+          "assessment_key": null
+        },
+        {
+          "position": 2,
+          "id": "T07-Q01",
+          "type": "choice_single",
+          "title": "Прогностическая способность",
+          "file": "publication/stepik/M01-L02/steps/57-T07-Q01.md",
+          "options": [
+            {
+              "id": "A",
+              "text": "Модель гарантированно точна для всех новых веществ"
+            },
+            {
+              "id": "B",
+              "text": "Модель хорошо описывает рассматриваемые данные, но её прогностическая способность требует отдельной проверки"
+            },
+            {
+              "id": "C",
+              "text": "Модель не имеет области применимости"
+            },
+            {
+              "id": "D",
+              "text": "Независимые экспериментальные данные больше не нужны"
+            }
+          ],
+          "shuffle": true,
+          "retry": true,
+          "source_id": "T07-Q01",
+          "source_lesson": "M01-L02",
+          "source_file": "publication/stepik/M01-L02/steps/57-T07-Q01.md",
+          "assets": [],
+          "global_id": "M01-L02:T07-Q01",
+          "assessment_key": "T07-Q01"
+        },
+        {
+          "position": 3,
+          "id": "T07-Q02",
+          "type": "choice_single",
+          "title": "Интерполяция и экстраполяция",
+          "file": "publication/stepik/M01-L02/steps/58-T07-Q02.md",
+          "options": [
+            {
+              "id": "A",
+              "text": "Интерполяция"
+            },
+            {
+              "id": "B",
+              "text": "Валидация"
+            },
+            {
+              "id": "C",
+              "text": "Экстраполяция"
+            },
+            {
+              "id": "D",
+              "text": "Нормирование"
+            }
+          ],
+          "shuffle": true,
+          "retry": true,
+          "source_id": "T07-Q02",
+          "source_lesson": "M01-L02",
+          "source_file": "publication/stepik/M01-L02/steps/58-T07-Q02.md",
+          "assets": [],
+          "global_id": "M01-L02:T07-Q02",
+          "assessment_key": "T07-Q02"
+        },
+        {
+          "position": 4,
+          "id": "T07-Q03",
+          "type": "choice_single",
+          "title": "Область применимости",
+          "file": "publication/stepik/M01-L02/steps/59-T07-Q03.md",
+          "options": [
+            {
+              "id": "A",
+              "text": "Нет, необходимо учитывать сочетания дескрипторов, химическую структуру и другие ограничения"
+            },
+            {
+              "id": "B",
+              "text": "Да, всегда"
+            },
+            {
+              "id": "C",
+              "text": "Да, если RMSE меньше MAE"
+            },
+            {
+              "id": "D",
+              "text": "Да, если известна молекулярная масса"
+            }
+          ],
+          "shuffle": true,
+          "retry": true,
+          "source_id": "T07-Q03",
+          "source_lesson": "M01-L02",
+          "source_file": "publication/stepik/M01-L02/steps/59-T07-Q03.md",
+          "assets": [],
+          "global_id": "M01-L02:T07-Q03",
+          "assessment_key": "T07-Q03"
+        },
+        {
+          "id": "T07-P02",
+          "source_id": "T07",
+          "source_lesson": "M01-L02",
+          "source_file": "publication/stepik/M01-L02/steps/56-T07.md",
+          "file": "publication/stepik/M01/fragments/M01-L02/T07-P02.md",
+          "type": "text",
+          "title": "Почему более сложная модель не всегда оказывается лучше?",
+          "part": 2,
+          "parts": 3,
+          "words": 599,
+          "assets": [],
+          "position": 5,
+          "global_id": "M01-L02:T07-P02",
+          "assessment_key": null
+        },
+        {
+          "position": 6,
+          "id": "T07-Q04",
+          "type": "choice_single",
+          "title": "Переобучение",
+          "file": "publication/stepik/M01-L02/steps/60-T07-Q04.md",
+          "options": [
+            {
+              "id": "A",
+              "text": "Модель одинаково точно работает на независимых и обучающих данных"
+            },
+            {
+              "id": "B",
+              "text": "Все ошибки равны нулю на любых объектах"
+            },
+            {
+              "id": "C",
+              "text": "Модель не содержит математических параметров"
+            },
+            {
+              "id": "D",
+              "text": "Модель почти идеально описывает обучающие данные, но существенно хуже прогнозирует новые объекты"
+            }
+          ],
+          "shuffle": true,
+          "retry": true,
+          "source_id": "T07-Q04",
+          "source_lesson": "M01-L02",
+          "source_file": "publication/stepik/M01-L02/steps/60-T07-Q04.md",
+          "assets": [],
+          "global_id": "M01-L02:T07-Q04",
+          "assessment_key": "T07-Q04"
+        },
+        {
+          "position": 7,
+          "id": "T07-Q05",
+          "type": "choice_single",
+          "title": "Назначение тестового набора",
+          "file": "publication/stepik/M01-L02/steps/61-T07-Q05.md",
+          "options": [
+            {
+              "id": "A",
+              "text": "Для многократной настройки параметров модели"
+            },
+            {
+              "id": "B",
+              "text": "Для итоговой оценки модели после завершения её построения и настройки"
+            },
+            {
+              "id": "C",
+              "text": "Для изменения экспериментальных значений"
+            },
+            {
+              "id": "D",
+              "text": "Для исключения всех соединений с крупной ошибкой"
+            }
+          ],
+          "shuffle": true,
+          "retry": true,
+          "source_id": "T07-Q05",
+          "source_lesson": "M01-L02",
+          "source_file": "publication/stepik/M01-L02/steps/61-T07-Q05.md",
+          "assets": [],
+          "global_id": "M01-L02:T07-Q05",
+          "assessment_key": "T07-Q05"
+        },
+        {
+          "position": 8,
+          "id": "T07-Q06",
+          "type": "choice_single",
+          "title": "Утечка данных",
+          "file": "publication/stepik/M01-L02/steps/62-T07-Q06.md",
+          "options": [
+            {
+              "id": "A",
+              "text": "Модель невозможно выполнить на компьютере"
+            },
+            {
+              "id": "B",
+              "text": "Уменьшается количество химических элементов"
+            },
+            {
+              "id": "C",
+              "text": "Нарушается независимость тестовой оценки"
+            },
+            {
+              "id": "D",
+              "text": "Экспериментальные концентрации становятся отрицательными"
+            }
+          ],
+          "shuffle": true,
+          "retry": true,
+          "source_id": "T07-Q06",
+          "source_lesson": "M01-L02",
+          "source_file": "publication/stepik/M01-L02/steps/62-T07-Q06.md",
+          "assets": [],
+          "global_id": "M01-L02:T07-Q06",
+          "assessment_key": "T07-Q06"
+        },
+        {
+          "id": "T07-P03",
+          "source_id": "T07",
+          "source_lesson": "M01-L02",
+          "source_file": "publication/stepik/M01-L02/steps/56-T07.md",
+          "file": "publication/stepik/M01/fragments/M01-L02/T07-P03.md",
+          "type": "text",
+          "title": "Как оценить достоверность конкретного прогноза?",
+          "part": 3,
+          "parts": 3,
+          "words": 678,
+          "assets": [
+            "publication/stepik/M01-L02/assets/T07-model-applicability.html"
+          ],
+          "position": 9,
+          "global_id": "M01-L02:T07-P03",
+          "assessment_key": null
+        },
+        {
+          "position": 10,
+          "id": "T07-Q07",
+          "type": "choice_single",
+          "title": "Неопределённость отдельного прогноза",
+          "file": "publication/stepik/M01-L02/steps/63-T07-Q07.md",
+          "options": [
+            {
+              "id": "A",
+              "text": "Любой прогноз обязательно отклоняется не более чем на 0,7"
+            },
+            {
+              "id": "B",
+              "text": "Истинная растворимость гарантированно находится в интервале прогноз ± 0,7"
+            },
+            {
+              "id": "C",
+              "text": "Модель пригодна для всех лекарственных веществ"
+            },
+            {
+              "id": "D",
+              "text": "Средняя абсолютная величина логарифмических отклонений составляет 0,7 для рассматриваемых данных"
+            }
+          ],
+          "shuffle": true,
+          "retry": true,
+          "source_id": "T07-Q07",
+          "source_lesson": "M01-L02",
+          "source_file": "publication/stepik/M01-L02/steps/63-T07-Q07.md",
+          "assets": [],
+          "global_id": "M01-L02:T07-Q07",
+          "assessment_key": "T07-Q07"
+        },
+        {
+          "position": 11,
+          "id": "T07-C01",
+          "type": "open",
+          "title": "Диагностика переобучения",
+          "file": "publication/stepik/M01-L02/steps/64-T07-C01.md",
+          "source_id": "T07-C01",
+          "source_lesson": "M01-L02",
+          "source_file": "publication/stepik/M01-L02/steps/64-T07-C01.md",
+          "assets": [],
+          "global_id": "M01-L02:T07-C01",
+          "assessment_key": "T07-C01"
+        },
+        {
+          "position": 12,
+          "id": "T07-C02",
+          "type": "open",
+          "title": "Пригодность прогноза растворимости аторвастатина",
+          "file": "publication/stepik/M01-L02/steps/65-T07-C02.md",
+          "source_id": "T07-C02",
+          "source_lesson": "M01-L02",
+          "source_file": "publication/stepik/M01-L02/steps/65-T07-C02.md",
+          "assets": [],
+          "global_id": "M01-L02:T07-C02",
+          "assessment_key": "T07-C02"
+        }
+      ]
+    },
+    {
+      "id": "M01-S13",
+      "position": 13,
+      "title": "Критическое чтение научной статьи",
+      "source_lesson": "M01-L02",
+      "original_positions": [
+        66,
+        74
+      ],
+      "step_count": 11,
+      "steps": [
+        {
+          "id": "T08",
+          "source_id": "T08",
+          "source_lesson": "M01-L02",
+          "source_file": "publication/stepik/M01-L02/steps/66-T08.md",
+          "file": "publication/stepik/M01/fragments/M01-L02/T08.md",
+          "type": "text",
+          "title": "Как читать научную статью и проверять утверждения?",
+          "part": 1,
+          "parts": 3,
+          "words": 808,
+          "assets": [],
+          "position": 1,
+          "global_id": "M01-L02:T08",
+          "assessment_key": null
+        },
+        {
+          "position": 2,
+          "id": "T08-Q01",
+          "type": "choice_single",
+          "title": "Выбор научного источника",
+          "file": "publication/stepik/M01-L02/steps/67-T08-Q01.md",
+          "options": [
+            {
+              "id": "A",
+              "text": "К популярному пересказу исследования"
+            },
+            {
+              "id": "B",
+              "text": "К первичной научной публикации, содержащей результаты эксперимента"
+            },
+            {
+              "id": "C",
+              "text": "К рекламному описанию вещества"
+            },
+            {
+              "id": "D",
+              "text": "Только к названию обзорной статьи"
+            }
+          ],
+          "shuffle": true,
+          "retry": true,
+          "source_id": "T08-Q01",
+          "source_lesson": "M01-L02",
+          "source_file": "publication/stepik/M01-L02/steps/67-T08-Q01.md",
+          "assets": [],
+          "global_id": "M01-L02:T08-Q01",
+          "assessment_key": "T08-Q01"
+        },
+        {
+          "position": 3,
+          "id": "T08-Q02",
+          "type": "choice_single",
+          "title": "Структура научной статьи",
+          "file": "publication/stepik/M01-L02/steps/68-T08-Q02.md",
+          "options": [
+            {
+              "id": "A",
+              "text": "Abstract"
+            },
+            {
+              "id": "B",
+              "text": "References"
+            },
+            {
+              "id": "C",
+              "text": "Materials and Methods или Experimental"
+            },
+            {
+              "id": "D",
+              "text": "Title"
+            }
+          ],
+          "shuffle": true,
+          "retry": true,
+          "source_id": "T08-Q02",
+          "source_lesson": "M01-L02",
+          "source_file": "publication/stepik/M01-L02/steps/68-T08-Q02.md",
+          "assets": [],
+          "global_id": "M01-L02:T08-Q02",
+          "assessment_key": "T08-Q02"
+        },
+        {
+          "id": "T08-P02",
+          "source_id": "T08",
+          "source_lesson": "M01-L02",
+          "source_file": "publication/stepik/M01-L02/steps/66-T08.md",
+          "file": "publication/stepik/M01/fragments/M01-L02/T08-P02.md",
+          "type": "text",
+          "title": "Как определить цель исследования?",
+          "part": 2,
+          "parts": 3,
+          "words": 620,
+          "assets": [],
+          "position": 4,
+          "global_id": "M01-L02:T08-P02",
+          "assessment_key": null
+        },
+        {
+          "position": 5,
+          "id": "T08-Q03",
+          "type": "choice_single",
+          "title": "Наблюдение и вычисление",
+          "file": "publication/stepik/M01-L02/steps/69-T08-Q03.md",
+          "options": [
+            {
+              "id": "A",
+              "text": "Собственное вычисление на основании опубликованных данных"
+            },
+            {
+              "id": "B",
+              "text": "Новое экспериментальное измерение читателя"
+            },
+            {
+              "id": "C",
+              "text": "Концентрацию вещества в плазме"
+            },
+            {
+              "id": "D",
+              "text": "Показатель биологической активности"
+            }
+          ],
+          "shuffle": true,
+          "retry": true,
+          "source_id": "T08-Q03",
+          "source_lesson": "M01-L02",
+          "source_file": "publication/stepik/M01-L02/steps/69-T08-Q03.md",
+          "assets": [],
+          "global_id": "M01-L02:T08-Q03",
+          "assessment_key": "T08-Q03"
+        },
+        {
+          "position": 6,
+          "id": "T08-Q04",
+          "type": "choice_single",
+          "title": "Интерпретация хроматографических данных",
+          "file": "publication/stepik/M01-L02/steps/70-T08-Q04.md",
+          "options": [
+            {
+              "id": "A",
+              "text": "Пики гарантированно полностью разделены"
+            },
+            {
+              "id": "B",
+              "text": "Хроматографическое разрешение равно разности времён удерживания"
+            },
+            {
+              "id": "C",
+              "text": "Концентрации обоих соединений одинаковы"
+            },
+            {
+              "id": "D",
+              "text": "Для количественной оценки разрешения необходимы дополнительные сведения о пиках"
+            }
+          ],
+          "shuffle": true,
+          "retry": true,
+          "source_id": "T08-Q04",
+          "source_lesson": "M01-L02",
+          "source_file": "publication/stepik/M01-L02/steps/70-T08-Q04.md",
+          "assets": [],
+          "global_id": "M01-L02:T08-Q04",
+          "assessment_key": "T08-Q04"
+        },
+        {
+          "position": 7,
+          "id": "T08-N01",
+          "type": "numeric",
+          "title": "Воспроизведение расчёта по первичному источнику",
+          "file": "publication/stepik/M01-L02/steps/73-T08-N01.md",
+          "unit": "мин",
+          "retry": true,
+          "source_id": "T08-N01",
+          "source_lesson": "M01-L02",
+          "source_file": "publication/stepik/M01-L02/steps/73-T08-N01.md",
+          "assets": [],
+          "global_id": "M01-L02:T08-N01",
+          "assessment_key": "T08-N01"
+        },
+        {
+          "id": "T08-P03",
+          "source_id": "T08",
+          "source_lesson": "M01-L02",
+          "source_file": "publication/stepik/M01-L02/steps/66-T08.md",
+          "file": "publication/stepik/M01/fragments/M01-L02/T08-P03.md",
+          "type": "text",
+          "title": "Можно ли из анализа плазмы сделать вывод о накоплении вещества в печени?",
+          "part": 3,
+          "parts": 3,
+          "words": 751,
+          "assets": [
+            "publication/stepik/M01-L02/assets/T08-critical-reading.html"
+          ],
+          "position": 8,
+          "global_id": "M01-L02:T08-P03",
+          "assessment_key": null
+        },
+        {
+          "position": 9,
+          "id": "T08-Q05",
+          "type": "choice_single",
+          "title": "Границы научного вывода",
+          "file": "publication/stepik/M01-L02/steps/71-T08-Q05.md",
+          "options": [
+            {
+              "id": "A",
+              "text": "Да, поскольку плазма является биологической средой"
+            },
+            {
+              "id": "B",
+              "text": "Нет, для такого вывода необходимы релевантные данные о распределении вещества в тканях"
+            },
+            {
+              "id": "C",
+              "text": "Да, если использовалась ВЭЖХ"
+            },
+            {
+              "id": "D",
+              "text": "Да, если статья опубликована в рецензируемом журнале"
+            }
+          ],
+          "shuffle": true,
+          "retry": true,
+          "source_id": "T08-Q05",
+          "source_lesson": "M01-L02",
+          "source_file": "publication/stepik/M01-L02/steps/71-T08-Q05.md",
+          "assets": [],
+          "global_id": "M01-L02:T08-Q05",
+          "assessment_key": "T08-Q05"
+        },
+        {
+          "position": 10,
+          "id": "T08-Q06",
+          "type": "choice_single",
+          "title": "Работа с отсутствующими данными",
+          "file": "publication/stepik/M01-L02/steps/72-T08-Q06.md",
+          "options": [
+            {
+              "id": "A",
+              "text": "Подобрать правдоподобные числа"
+            },
+            {
+              "id": "B",
+              "text": "Считать отсутствующие значения равными нулю"
+            },
+            {
+              "id": "C",
+              "text": "Зафиксировать недостающие сведения и объяснить, какую проверку невозможно выполнить"
+            },
+            {
+              "id": "D",
+              "text": "Сделать вывод, что вся статья научно несостоятельна"
+            }
+          ],
+          "shuffle": true,
+          "retry": true,
+          "source_id": "T08-Q06",
+          "source_lesson": "M01-L02",
+          "source_file": "publication/stepik/M01-L02/steps/72-T08-Q06.md",
+          "assets": [],
+          "global_id": "M01-L02:T08-Q06",
+          "assessment_key": "T08-Q06"
+        },
+        {
+          "position": 11,
+          "id": "T08-C01",
+          "type": "open",
+          "title": "Можно ли установить распределение аторвастатина в организме по результатам анализа плазмы?",
+          "file": "publication/stepik/M01-L02/steps/74-T08-C01.md",
+          "source_id": "T08-C01",
+          "source_lesson": "M01-L02",
+          "source_file": "publication/stepik/M01-L02/steps/74-T08-C01.md",
+          "assets": [],
+          "global_id": "M01-L02:T08-C01",
+          "assessment_key": "T08-C01"
+        }
+      ]
+    },
+    {
+      "id": "M01-S14",
+      "position": 14,
+      "title": "Исследовательский протокол и итоговый практикум",
+      "source_lesson": "M01-L02",
+      "original_positions": [
+        75,
+        85
+      ],
+      "step_count": 13,
+      "steps": [
+        {
+          "id": "T09",
+          "source_id": "T09",
+          "source_lesson": "M01-L02",
+          "source_file": "publication/stepik/M01-L02/steps/75-T09.md",
+          "file": "publication/stepik/M01/fragments/M01-L02/T09.md",
+          "type": "text",
+          "title": "От гипотезы к протоколу исследования",
+          "part": 1,
+          "parts": 3,
+          "words": 762,
+          "assets": [],
+          "position": 1,
+          "global_id": "M01-L02:T09",
+          "assessment_key": null
+        },
+        {
+          "position": 2,
+          "id": "T09-Q01",
+          "type": "choice_single",
+          "title": "Назначение исследовательского протокола",
+          "file": "publication/stepik/M01-L02/steps/76-T09-Q01.md",
+          "options": [
+            {
+              "id": "A",
+              "text": "Заменить экспериментальные измерения"
+            },
+            {
+              "id": "B",
+              "text": "Заранее определить цель, методы, условия и критерии исследовательской работы"
+            },
+            {
+              "id": "C",
+              "text": "Сохранить только положительные результаты"
+            },
+            {
+              "id": "D",
+              "text": "Описать исключительно окончательные выводы"
+            }
+          ],
+          "shuffle": true,
+          "retry": true,
+          "source_id": "T09-Q01",
+          "source_lesson": "M01-L02",
+          "source_file": "publication/stepik/M01-L02/steps/76-T09-Q01.md",
+          "assets": [],
+          "global_id": "M01-L02:T09-Q01",
+          "assessment_key": "T09-Q01"
+        },
+        {
+          "id": "T09-P02",
+          "source_id": "T09",
+          "source_lesson": "M01-L02",
+          "source_file": "publication/stepik/M01-L02/steps/75-T09.md",
+          "file": "publication/stepik/M01/fragments/M01-L02/T09-P02.md",
+          "type": "text",
+          "title": "Зачем необходимы контрольные образцы?",
+          "part": 2,
+          "parts": 3,
+          "words": 642,
+          "assets": [],
+          "position": 3,
+          "global_id": "M01-L02:T09-P02",
+          "assessment_key": null
+        },
+        {
+          "position": 4,
+          "id": "T09-Q02",
+          "type": "choice_single",
+          "title": "Назначение холостой пробы",
+          "file": "publication/stepik/M01-L02/steps/77-T09-Q02.md",
+          "options": [
+            {
+              "id": "A",
+              "text": "Чтобы гарантировать правильность любого результата"
+            },
+            {
+              "id": "B",
+              "text": "Чтобы повысить растворимость вещества"
+            },
+            {
+              "id": "C",
+              "text": "Чтобы оценить вклад среды и процедуры в аналитический сигнал при отсутствии определяемого вещества"
+            },
+            {
+              "id": "D",
+              "text": "Чтобы заменить стандартные образцы"
+            }
+          ],
+          "shuffle": true,
+          "retry": true,
+          "source_id": "T09-Q02",
+          "source_lesson": "M01-L02",
+          "source_file": "publication/stepik/M01-L02/steps/77-T09-Q02.md",
+          "assets": [],
+          "global_id": "M01-L02:T09-Q02",
+          "assessment_key": "T09-Q02"
+        },
+        {
+          "position": 5,
+          "id": "T09-Q03",
+          "type": "choice_single",
+          "title": "Повторные определения",
+          "file": "publication/stepik/M01-L02/steps/78-T09-Q03.md",
+          "options": [
+            {
+              "id": "A",
+              "text": "Позволяет дополнительно исследовать вариацию приготовления образцов"
+            },
+            {
+              "id": "B",
+              "text": "Гарантирует отсутствие систематических ошибок"
+            },
+            {
+              "id": "C",
+              "text": "Не имеет никаких отличий"
+            },
+            {
+              "id": "D",
+              "text": "Исключает необходимость контрольных образцов"
+            }
+          ],
+          "shuffle": true,
+          "retry": true,
+          "source_id": "T09-Q03",
+          "source_lesson": "M01-L02",
+          "source_file": "publication/stepik/M01-L02/steps/78-T09-Q03.md",
+          "assets": [],
+          "global_id": "M01-L02:T09-Q03",
+          "assessment_key": "T09-Q03"
+        },
+        {
+          "position": 6,
+          "id": "T09-Q04",
+          "type": "choice_single",
+          "title": "Принятие исследовательского решения",
+          "file": "publication/stepik/M01-L02/steps/79-T09-Q04.md",
+          "options": [
+            {
+              "id": "A",
+              "text": "Гипотеза однозначно подтверждена"
+            },
+            {
+              "id": "B",
+              "text": "Гипотеза однозначно опровергнута"
+            },
+            {
+              "id": "C",
+              "text": "Растворимость равна точно 1 г/л"
+            },
+            {
+              "id": "D",
+              "text": "Имеющихся данных недостаточно для однозначного решения"
+            }
+          ],
+          "shuffle": true,
+          "retry": true,
+          "source_id": "T09-Q04",
+          "source_lesson": "M01-L02",
+          "source_file": "publication/stepik/M01-L02/steps/79-T09-Q04.md",
+          "assets": [],
+          "global_id": "M01-L02:T09-Q04",
+          "assessment_key": "T09-Q04"
+        },
+        {
+          "id": "T09-P03",
+          "source_id": "T09",
+          "source_lesson": "M01-L02",
+          "source_file": "publication/stepik/M01-L02/steps/75-T09.md",
+          "file": "publication/stepik/M01/fragments/M01-L02/T09-P03.md",
+          "type": "text",
+          "title": "Как сохранить исследовательский протокол в цифровой форме?",
+          "part": 3,
+          "parts": 3,
+          "words": 914,
+          "assets": [
+            "publication/stepik/M01-L02/assets/T09-research-protocol.html"
+          ],
+          "position": 7,
+          "global_id": "M01-L02:T09-P03",
+          "assessment_key": null
+        },
+        {
+          "position": 8,
+          "id": "T09-Q05",
+          "type": "choice_single",
+          "title": "История научных гипотез",
+          "file": "publication/stepik/M01-L02/steps/80-T09-Q05.md",
+          "options": [
+            {
+              "id": "A",
+              "text": "Удалить прежние записи"
+            },
+            {
+              "id": "B",
+              "text": "Сохранить первоначальную гипотезу, новые свидетельства и причину пересмотра"
+            },
+            {
+              "id": "C",
+              "text": "Изменить исходные измерения"
+            },
+            {
+              "id": "D",
+              "text": "Представить новую гипотезу как первоначальную"
+            }
+          ],
+          "shuffle": true,
+          "retry": true,
+          "source_id": "T09-Q05",
+          "source_lesson": "M01-L02",
+          "source_file": "publication/stepik/M01-L02/steps/80-T09-Q05.md",
+          "assets": [],
+          "global_id": "M01-L02:T09-Q05",
+          "assessment_key": "T09-Q05"
+        },
+        {
+          "position": 9,
+          "id": "T09-B01",
+          "type": "open",
+          "title": "Исследование выбранной группы соединений ESOL",
+          "file": "publication/stepik/M01-L02/steps/81-T09-B01.md",
+          "source_id": "T09-B01",
+          "source_lesson": "M01-L02",
+          "source_file": "publication/stepik/M01-L02/steps/81-T09-B01.md",
+          "assets": [],
+          "global_id": "M01-L02:T09-B01",
+          "assessment_key": "T09-B01"
+        },
+        {
+          "position": 10,
+          "id": "T09-B02",
+          "type": "open",
+          "title": "Может ли неправильная обработка данных улучшить показатели модели?",
+          "file": "publication/stepik/M01-L02/steps/82-T09-B02.md",
+          "source_id": "T09-B02",
+          "source_lesson": "M01-L02",
+          "source_file": "publication/stepik/M01-L02/steps/82-T09-B02.md",
+          "assets": [],
+          "global_id": "M01-L02:T09-B02",
+          "assessment_key": "T09-B02"
+        },
+        {
+          "position": 11,
+          "id": "T09-B03",
+          "type": "open",
+          "title": "Разработайте исследовательский протокол для аторвастатина",
+          "file": "publication/stepik/M01-L02/steps/83-T09-B03.md",
+          "source_id": "T09-B03",
+          "source_lesson": "M01-L02",
+          "source_file": "publication/stepik/M01-L02/steps/83-T09-B03.md",
+          "assets": [],
+          "global_id": "M01-L02:T09-B03",
+          "assessment_key": "T09-B03"
+        },
+        {
+          "position": 12,
+          "id": "T09-C01",
+          "type": "open",
+          "title": "От вычислительного прогноза к проверке нового свойства",
+          "file": "publication/stepik/M01-L02/steps/84-T09-C01.md",
+          "source_id": "T09-C01",
+          "source_lesson": "M01-L02",
+          "source_file": "publication/stepik/M01-L02/steps/84-T09-C01.md",
+          "assets": [],
+          "global_id": "M01-L02:T09-C01",
+          "assessment_key": "T09-C01"
+        },
+        {
+          "position": 13,
+          "id": "T09-R01",
+          "type": "reflection",
+          "title": "Как изменилось моё понимание научного исследования?",
+          "file": "publication/stepik/M01-L02/steps/85-T09-R01.md",
+          "source_id": "T09-R01",
+          "source_lesson": "M01-L02",
+          "source_file": "publication/stepik/M01-L02/steps/85-T09-R01.md",
+          "assets": [],
+          "global_id": "M01-L02:T09-R01",
+          "assessment_key": "T09-R01"
+        }
+      ]
+    }
+  ]
+}
