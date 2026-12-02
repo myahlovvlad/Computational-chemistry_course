@@ -4,14 +4,14 @@
   "title": "Python как инструмент исследования",
   "publication_status": "PARTIAL_AUTHOR_APPROVED",
   "adapter_status": "NOT_RUN",
-  "step_count": 84,
+  "step_count": 104,
   "counts": {
-    "text": 25,
-    "choice_single": 39,
-    "numeric": 6,
-    "sorting": 2,
-    "open": 5,
-    "practice_text": 5,
+    "text": 32,
+    "choice_single": 47,
+    "numeric": 8,
+    "sorting": 3,
+    "open": 6,
+    "practice_text": 6,
     "matching": 2
   },
   "steps": [
@@ -1646,6 +1646,362 @@
       "type": "practice_text",
       "title": "Разработка и тестирование вычислительного ядра",
       "file": "steps/84-T05-P01.md"
+    },
+    {
+      "position": 85,
+      "id": "T06",
+      "type": "text",
+      "title": "Как обработать сотни записей без потери данных?",
+      "file": "steps/85-T06.md",
+      "source": "theory/modules/M02/lessons/L02/01z_batch_intro.md",
+      "assets": [
+        "assets/T06-batch.html"
+      ]
+    },
+    {
+      "position": 86,
+      "id": "T06-D01",
+      "type": "text",
+      "title": "Цикл for и range",
+      "file": "steps/86-T06-D01.md",
+      "source": "theory/modules/M02/lessons/L02/02a_loops_range.md",
+      "assets": [
+        "assets/T06-batch.html"
+      ]
+    },
+    {
+      "position": 87,
+      "id": "T06-D02",
+      "type": "text",
+      "title": "Накопление результатов и enumerate",
+      "file": "steps/87-T06-D02.md",
+      "source": "theory/modules/M02/lessons/L02/02b_enumerate_records.md",
+      "assets": [
+        "assets/T06-batch.html"
+      ]
+    },
+    {
+      "position": 88,
+      "id": "T06-D03",
+      "type": "text",
+      "title": "Обработка ожидаемых исключений",
+      "file": "steps/88-T06-D03.md",
+      "source": "theory/modules/M02/lessons/L02/02c_exception_handling.md",
+      "assets": [
+        "assets/T06-batch.html"
+      ]
+    },
+    {
+      "position": 89,
+      "id": "T06-D04",
+      "type": "text",
+      "title": "Интеграция функций T05",
+      "file": "steps/89-T06-D04.md",
+      "source": "theory/modules/M02/lessons/L02/02d_integrated_evaluator.md",
+      "assets": [
+        "assets/T06-batch.html"
+      ]
+    },
+    {
+      "position": 90,
+      "id": "T06-D05",
+      "type": "text",
+      "title": "Пакетная обработка и повторяющиеся ID",
+      "file": "steps/90-T06-D05.md",
+      "source": "theory/modules/M02/lessons/L02/02e_batch_processing.md",
+      "assets": [
+        "assets/T06-batch.html"
+      ]
+    },
+    {
+      "position": 91,
+      "id": "T06-D06",
+      "type": "text",
+      "title": "Списковые включения, генераторы и целостность",
+      "file": "steps/91-T06-D06.md",
+      "source": "theory/modules/M02/lessons/L02/02f_batch_integrity.md",
+      "assets": [
+        "assets/T06-batch.html"
+      ]
+    },
+    {
+      "position": 92,
+      "id": "T06-Q01",
+      "type": "choice_single",
+      "title": "Цикл for",
+      "file": "steps/92-T06-Q01.md",
+      "options": [
+        {
+          "id": "A",
+          "text": "Всегда первый элемент"
+        },
+        {
+          "id": "B",
+          "text": "Последовательно получает элементы коллекции"
+        },
+        {
+          "id": "C",
+          "text": "Автоматически вычисляет среднее"
+        },
+        {
+          "id": "D",
+          "text": "Становится неизменяемой"
+        }
+      ],
+      "shuffle": true,
+      "retry": true
+    },
+    {
+      "position": 93,
+      "id": "T06-Q02",
+      "type": "choice_single",
+      "title": "range",
+      "file": "steps/93-T06-Q02.md",
+      "options": [
+        {
+          "id": "A",
+          "text": "0, 1, 2, 3"
+        },
+        {
+          "id": "B",
+          "text": "1, 2, 3, 4"
+        },
+        {
+          "id": "C",
+          "text": "1, 2, 3"
+        },
+        {
+          "id": "D",
+          "text": "2, 3, 4"
+        }
+      ],
+      "shuffle": true,
+      "retry": true
+    },
+    {
+      "position": 94,
+      "id": "T06-Q03",
+      "type": "choice_single",
+      "title": "enumerate",
+      "file": "steps/94-T06-Q03.md",
+      "options": [
+        {
+          "id": "A",
+          "text": "Пары счётчик–элемент"
+        },
+        {
+          "id": "B",
+          "text": "Только уникальные CID"
+        },
+        {
+          "id": "C",
+          "text": "Отсортированные записи"
+        },
+        {
+          "id": "D",
+          "text": "Сумму полей"
+        }
+      ],
+      "shuffle": true,
+      "retry": true
+    },
+    {
+      "position": 95,
+      "id": "T06-Q04",
+      "type": "choice_single",
+      "title": "Исключения",
+      "file": "steps/95-T06-Q04.md",
+      "options": [
+        {
+          "id": "A",
+          "text": "После любого исключения"
+        },
+        {
+          "id": "B",
+          "text": "До try"
+        },
+        {
+          "id": "C",
+          "text": "Только при ValueError"
+        },
+        {
+          "id": "D",
+          "text": "При нормальном завершении try"
+        }
+      ],
+      "shuffle": true,
+      "retry": true
+    },
+    {
+      "position": 96,
+      "id": "T06-Q05",
+      "type": "choice_single",
+      "title": "Политика отказа",
+      "file": "steps/96-T06-Q05.md",
+      "options": [
+        {
+          "id": "A",
+          "text": "Удалить без регистрации"
+        },
+        {
+          "id": "B",
+          "text": "Сохранить вход и причину отказа"
+        },
+        {
+          "id": "C",
+          "text": "Присвоить c=0"
+        },
+        {
+          "id": "D",
+          "text": "Заменить V на 1 мл"
+        }
+      ],
+      "shuffle": true,
+      "retry": true
+    },
+    {
+      "position": 97,
+      "id": "T06-Q06",
+      "type": "choice_single",
+      "title": "Дублирование",
+      "file": "steps/97-T06-Q06.md",
+      "options": [
+        {
+          "id": "A",
+          "text": "Обязательно одна молекула"
+        },
+        {
+          "id": "B",
+          "text": "Концентрации всегда равны"
+        },
+        {
+          "id": "C",
+          "text": "Установить однозначность идентификаторов"
+        },
+        {
+          "id": "D",
+          "text": "Обе всегда численно неверны"
+        }
+      ],
+      "shuffle": true,
+      "retry": true
+    },
+    {
+      "position": 98,
+      "id": "T06-Q07",
+      "type": "choice_single",
+      "title": "Кратность",
+      "file": "steps/98-T06-Q07.md",
+      "options": [
+        {
+          "id": "A",
+          "text": "Counter"
+        },
+        {
+          "id": "B",
+          "text": "set"
+        },
+        {
+          "id": "C",
+          "text": "len"
+        },
+        {
+          "id": "D",
+          "text": "type"
+        }
+      ],
+      "shuffle": true,
+      "retry": true
+    },
+    {
+      "position": 99,
+      "id": "T06-Q08",
+      "type": "choice_single",
+      "title": "Содержание",
+      "file": "steps/99-T06-Q08.md",
+      "options": [
+        {
+          "id": "A",
+          "text": "Да, при наличии CID"
+        },
+        {
+          "id": "B",
+          "text": "Да, если enumerate"
+        },
+        {
+          "id": "C",
+          "text": "Да, при положительных концентрациях"
+        },
+        {
+          "id": "D",
+          "text": "Нет, нужна отдельная проверка содержания"
+        }
+      ],
+      "shuffle": true,
+      "retry": true
+    },
+    {
+      "position": 100,
+      "id": "T06-N01",
+      "type": "numeric",
+      "title": "Баланс записей",
+      "file": "steps/100-T06-N01.md",
+      "unit": "записей",
+      "retry": true
+    },
+    {
+      "position": 101,
+      "id": "T06-N02",
+      "type": "numeric",
+      "title": "Количество итераций",
+      "file": "steps/101-T06-N02.md",
+      "unit": "опытов",
+      "retry": true
+    },
+    {
+      "position": 102,
+      "id": "T06-S01",
+      "type": "sorting",
+      "title": "Последовательность пакетной обработки",
+      "file": "steps/102-T06-S01.md",
+      "items": [
+        {
+          "id": "S1",
+          "text": "Проверить полноту, кратность и содержание итоговых записей"
+        },
+        {
+          "id": "S2",
+          "text": "Прочитать исходную коллекцию и определить контракт"
+        },
+        {
+          "id": "S3",
+          "text": "Выполнить проверку идентификаторов всей коллекции"
+        },
+        {
+          "id": "S4",
+          "text": "Разделить отчёты по статусам"
+        },
+        {
+          "id": "S5",
+          "text": "Последовательно обработать записи и зарегистрировать решения"
+        }
+      ],
+      "shuffle": true,
+      "retry": true
+    },
+    {
+      "position": 103,
+      "id": "T06-C01",
+      "type": "open",
+      "title": "Куда исчезли результаты?",
+      "file": "steps/103-T06-C01.md"
+    },
+    {
+      "position": 104,
+      "id": "T06-P01",
+      "type": "practice_text",
+      "title": "Научный вычислительный конвейер",
+      "file": "steps/104-T06-P01.md"
     }
   ]
 }
