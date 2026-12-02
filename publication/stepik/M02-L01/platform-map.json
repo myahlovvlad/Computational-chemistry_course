@@ -1,0 +1,2887 @@
+{
+  "schema": "stepik-manual-platform-map-v1",
+  "source_lesson": "M02-L01",
+  "source_commit": "7c2345b9ba14cad267b2dfea3ac58e039f610ec7",
+  "source_step_count": 109,
+  "platform_step_count": 109,
+  "platform_lesson_count": 9,
+  "max_steps_per_lesson": 16,
+  "counts": {
+    "text": 17,
+    "choice_single": 62,
+    "numeric": 9,
+    "open": 9,
+    "matching": 3,
+    "practice_text": 7,
+    "sorting": 1,
+    "reflection": 1
+  },
+  "status": "MANUAL_SOURCE_PREPARED",
+  "live_status": "NOT_RUN",
+  "source_policy": "T01–T07 по одному физическому уроку; T08 разделён на передачу и приёмку. Q01–Q04 перемещены после D01; D02–D03 перед Q05–Q08. Исходные ID и тексты не изменены.",
+  "lessons": [
+    {
+      "id": "M02-L01-S01",
+      "position": 1,
+      "title": "Воспроизводимость и метрики",
+      "step_count": 12,
+      "steps": [
+        {
+          "position": 1,
+          "id": "T01",
+          "type": "text",
+          "title": "Почему один и тот же расчёт даёт разные результаты?",
+          "file": "publication/stepik/M02-L01/steps/01-T01.md",
+          "source": "theory/modules/M02/lessons/L01/01a_reproducibility.md",
+          "assets": [
+            "publication/stepik/M02-L01/assets/T01-reproducibility.html"
+          ],
+          "original_position": 1,
+          "source_blob": "976964599bc6fa3b493ad4a8b4ad8fb46d5b18cb",
+          "global_id": "M02-L01:T01",
+          "assessment_key": null
+        },
+        {
+          "position": 2,
+          "id": "T01-D01",
+          "type": "text",
+          "title": "Как измеряется качество вычислительной модели?",
+          "file": "publication/stepik/M02-L01/steps/02-T01-D01.md",
+          "source": "theory/modules/M02/lessons/L01/01b_quality_metrics.md",
+          "assets": [
+            "publication/stepik/M02-L01/assets/T01-quality-metrics.html"
+          ],
+          "original_position": 2,
+          "source_blob": "5b00cd53495118e64cd1b53551977fc8f03e56ff",
+          "global_id": "M02-L01:T01-D01",
+          "assessment_key": null
+        },
+        {
+          "position": 3,
+          "id": "T01-Q01",
+          "type": "choice_single",
+          "title": "Причина изменения результата",
+          "file": "publication/stepik/M02-L01/steps/03-T01-Q01.md",
+          "options": [
+            {
+              "id": "A",
+              "text": "Модель стала точнее"
+            },
+            {
+              "id": "B",
+              "text": "Изменился набор данных, на котором рассчитана ошибка"
+            },
+            {
+              "id": "C",
+              "text": "Алгоритм автоматически исправился"
+            },
+            {
+              "id": "D",
+              "text": "Первоначальное значение MAE было неверным"
+            }
+          ],
+          "shuffle": true,
+          "retry": true,
+          "original_position": 3,
+          "assets": [],
+          "source_blob": "f88d6856229a7fe16a1563f760298e50f05bf7df",
+          "global_id": "M02-L01:T01-Q01",
+          "assessment_key": "T01-Q01"
+        },
+        {
+          "position": 4,
+          "id": "T01-Q02",
+          "type": "choice_single",
+          "title": "Идентичность файлов",
+          "file": "publication/stepik/M02-L01/steps/04-T01-Q02.md",
+          "options": [
+            {
+              "id": "A",
+              "text": "Да, всегда"
+            },
+            {
+              "id": "B",
+              "text": "Да, если расширение JSON"
+            },
+            {
+              "id": "C",
+              "text": "Нет, содержимое необходимо проверить отдельно"
+            },
+            {
+              "id": "D",
+              "text": "Да, если файлы открываются в одной программе"
+            }
+          ],
+          "shuffle": true,
+          "retry": true,
+          "original_position": 4,
+          "assets": [],
+          "source_blob": "a29ea7c670cf1ef33befa0064b0e516d6de3c14d",
+          "global_id": "M02-L01:T01-Q02",
+          "assessment_key": "T01-Q02"
+        },
+        {
+          "position": 5,
+          "id": "T01-Q03",
+          "type": "choice_single",
+          "title": "Вычислительная среда",
+          "file": "publication/stepik/M02-L01/steps/05-T01-Q03.md",
+          "options": [
+            {
+              "id": "A",
+              "text": "Версии программ, библиотек и параметры запуска"
+            },
+            {
+              "id": "B",
+              "text": "Только имя автора"
+            },
+            {
+              "id": "C",
+              "text": "Только размер экрана"
+            },
+            {
+              "id": "D",
+              "text": "Только дату создания отчёта"
+            }
+          ],
+          "shuffle": true,
+          "retry": true,
+          "original_position": 5,
+          "assets": [],
+          "source_blob": "eea26991829159e41d9e24b9f5c0a77fef8285fd",
+          "global_id": "M02-L01:T01-Q03",
+          "assessment_key": "T01-Q03"
+        },
+        {
+          "position": 6,
+          "id": "T01-Q04",
+          "type": "choice_single",
+          "title": "Научная корректность",
+          "file": "publication/stepik/M02-L01/steps/06-T01-Q04.md",
+          "options": [
+            {
+              "id": "A",
+              "text": "Формула обязательно верна"
+            },
+            {
+              "id": "B",
+              "text": "Гипотеза доказана"
+            },
+            {
+              "id": "C",
+              "text": "Эксперимент больше не нужен"
+            },
+            {
+              "id": "D",
+              "text": "Совпадение расчётов само по себе не подтверждает научную корректность"
+            }
+          ],
+          "shuffle": true,
+          "retry": true,
+          "original_position": 6,
+          "assets": [],
+          "source_blob": "d475224008ae3b5c90915cd236d2da23a9a1f398",
+          "global_id": "M02-L01:T01-Q04",
+          "assessment_key": "T01-Q04"
+        },
+        {
+          "position": 7,
+          "id": "T01-Q05",
+          "type": "choice_single",
+          "title": "MAE и компенсация",
+          "file": "publication/stepik/M02-L01/steps/07-T01-Q05.md",
+          "options": [
+            {
+              "id": "A",
+              "text": "0"
+            },
+            {
+              "id": "B",
+              "text": "3"
+            },
+            {
+              "id": "C",
+              "text": "6"
+            },
+            {
+              "id": "D",
+              "text": "9"
+            }
+          ],
+          "shuffle": true,
+          "retry": true,
+          "original_position": 7,
+          "assets": [],
+          "source_blob": "8dda4f55bd8036412b211d0244875b4d584d98db",
+          "global_id": "M02-L01:T01-Q05",
+          "assessment_key": "T01-Q05"
+        },
+        {
+          "position": 8,
+          "id": "T01-Q06",
+          "type": "choice_single",
+          "title": "Крупные отклонения",
+          "file": "publication/stepik/M02-L01/steps/08-T01-Q06.md",
+          "options": [
+            {
+              "id": "A",
+              "text": "Bias"
+            },
+            {
+              "id": "B",
+              "text": "MAE"
+            },
+            {
+              "id": "C",
+              "text": "RMSE"
+            },
+            {
+              "id": "D",
+              "text": "Медиана абсолютной ошибки"
+            }
+          ],
+          "shuffle": true,
+          "retry": true,
+          "original_position": 8,
+          "assets": [],
+          "source_blob": "0eb88d22464beabf6e726477e6546f5190f6fda2",
+          "global_id": "M02-L01:T01-Q06",
+          "assessment_key": "T01-Q06"
+        },
+        {
+          "position": 9,
+          "id": "T01-Q07",
+          "type": "choice_single",
+          "title": "Ошибка logS",
+          "file": "publication/stepik/M02-L01/steps/09-T01-Q07.md",
+          "options": [
+            {
+              "id": "A",
+              "text": "2"
+            },
+            {
+              "id": "B",
+              "text": "10"
+            },
+            {
+              "id": "C",
+              "text": "20"
+            },
+            {
+              "id": "D",
+              "text": "100"
+            }
+          ],
+          "shuffle": true,
+          "retry": true,
+          "original_position": 9,
+          "assets": [],
+          "source_blob": "2cbb35125606a6e4fbcef603e54239716fe3f4a2",
+          "global_id": "M02-L01:T01-Q07",
+          "assessment_key": "T01-Q07"
+        },
+        {
+          "position": 10,
+          "id": "T01-Q08",
+          "type": "choice_single",
+          "title": "Интерпретация R²",
+          "file": "publication/stepik/M02-L01/steps/10-T01-Q08.md",
+          "options": [
+            {
+              "id": "A",
+              "text": "Нет, необходима независимая проверка и оценка области применимости"
+            },
+            {
+              "id": "B",
+              "text": "Да, точность составляет 95%"
+            },
+            {
+              "id": "C",
+              "text": "Да, если модель использует Python"
+            },
+            {
+              "id": "D",
+              "text": "Да, если MAE больше нуля"
+            }
+          ],
+          "shuffle": true,
+          "retry": true,
+          "original_position": 10,
+          "assets": [],
+          "source_blob": "f288ee59511ad25c97ed9475bb4611c62092f0e4",
+          "global_id": "M02-L01:T01-Q08",
+          "assessment_key": "T01-Q08"
+        },
+        {
+          "position": 11,
+          "id": "T01-N01",
+          "type": "numeric",
+          "title": "Расчёт MAE после потери записи",
+          "file": "publication/stepik/M02-L01/steps/11-T01-N01.md",
+          "unit": "",
+          "retry": true,
+          "original_position": 11,
+          "assets": [],
+          "source_blob": "3ea5da73a1d957b24d7b6e8a85e1e857ec5c5606",
+          "global_id": "M02-L01:T01-N01",
+          "assessment_key": "T01-N01"
+        },
+        {
+          "position": 12,
+          "id": "T01-C01",
+          "type": "open",
+          "title": "Почему результаты двух исследователей различаются?",
+          "file": "publication/stepik/M02-L01/steps/12-T01-C01.md",
+          "original_position": 12,
+          "assets": [],
+          "source_blob": "34ce91d15b4dee94a63704602ebbb257363304a9",
+          "global_id": "M02-L01:T01-C01",
+          "assessment_key": "T01-C01"
+        }
+      ]
+    },
+    {
+      "id": "M02-L01-S02",
+      "position": 2,
+      "title": "Рабочая папка исследователя",
+      "step_count": 11,
+      "steps": [
+        {
+          "position": 1,
+          "id": "T02",
+          "type": "text",
+          "title": "Как организовать рабочую папку исследователя?",
+          "file": "publication/stepik/M02-L01/steps/13-T02.md",
+          "source": "theory/modules/M02/lessons/L01/01c_research_workspace.md",
+          "assets": [
+            "publication/stepik/M02-L01/assets/T02-filesystem.html"
+          ],
+          "original_position": 13,
+          "source_blob": "8a72fb568e6ff6d110d009202ad2d30f999109dc",
+          "global_id": "M02-L01:T02",
+          "assessment_key": null
+        },
+        {
+          "position": 2,
+          "id": "T02-Q01",
+          "type": "choice_single",
+          "title": "Назначение расширения файла",
+          "file": "publication/stepik/M02-L01/steps/14-T02-Q01.md",
+          "options": [
+            {
+              "id": "A",
+              "text": "Файл автоматически превратился в корректную таблицу CSV"
+            },
+            {
+              "id": "B",
+              "text": "Изменилось имя файла, но содержимое не было автоматически преобразовано"
+            },
+            {
+              "id": "C",
+              "text": "Python автоматически обработал данные"
+            },
+            {
+              "id": "D",
+              "text": "Исходная информация была удалена"
+            }
+          ],
+          "shuffle": true,
+          "retry": true,
+          "original_position": 14,
+          "assets": [],
+          "source_blob": "cbe784ec35b39ea3c08523d637f1ddaa4c05f9eb",
+          "global_id": "M02-L01:T02-Q01",
+          "assessment_key": "T02-Q01"
+        },
+        {
+          "position": 3,
+          "id": "T02-Q02",
+          "type": "choice_single",
+          "title": "Абсолютный путь",
+          "file": "publication/stepik/M02-L01/steps/15-T02-Q02.md",
+          "options": [
+            {
+              "id": "A",
+              "text": "shared/data/esol.csv"
+            },
+            {
+              "id": "B",
+              "text": "./esol.csv"
+            },
+            {
+              "id": "C",
+              "text": "/home/student/data/esol.csv"
+            },
+            {
+              "id": "D",
+              "text": "../data/esol.csv"
+            }
+          ],
+          "shuffle": true,
+          "retry": true,
+          "original_position": 15,
+          "assets": [],
+          "source_blob": "3c3bdb1214d60c5612330f25c8701373bd43f91b",
+          "global_id": "M02-L01:T02-Q02",
+          "assessment_key": "T02-Q02"
+        },
+        {
+          "position": 4,
+          "id": "T02-Q03",
+          "type": "choice_single",
+          "title": "Относительный путь",
+          "file": "publication/stepik/M02-L01/steps/16-T02-Q03.md",
+          "options": [
+            {
+              "id": "A",
+              "text": "practicuum/shared/data/esol.csv"
+            },
+            {
+              "id": "B",
+              "text": "shared/data/esol.csv"
+            },
+            {
+              "id": "C",
+              "text": "esol.csv"
+            },
+            {
+              "id": "D",
+              "text": "workspace/esol.csv"
+            }
+          ],
+          "shuffle": true,
+          "retry": true,
+          "original_position": 16,
+          "assets": [],
+          "source_blob": "3c38cbed63cac8d9fbfb2a7b7ad285cd38135e17",
+          "global_id": "M02-L01:T02-Q03",
+          "assessment_key": "T02-Q03"
+        },
+        {
+          "position": 5,
+          "id": "T02-Q04",
+          "type": "choice_single",
+          "title": "Назначение команды pwd",
+          "file": "publication/stepik/M02-L01/steps/17-T02-Q04.md",
+          "options": [
+            {
+              "id": "A",
+              "text": "Создаёт каталог"
+            },
+            {
+              "id": "B",
+              "text": "Запускает Python"
+            },
+            {
+              "id": "C",
+              "text": "Копирует исходный файл"
+            },
+            {
+              "id": "D",
+              "text": "Выводит текущий рабочий каталог"
+            }
+          ],
+          "shuffle": true,
+          "retry": true,
+          "original_position": 17,
+          "assets": [],
+          "source_blob": "dafa4c803c1f722039230a1264f406b1532cb55c",
+          "global_id": "M02-L01:T02-Q04",
+          "assessment_key": "T02-Q04"
+        },
+        {
+          "position": 6,
+          "id": "T02-Q05",
+          "type": "choice_single",
+          "title": "Переход между каталогами",
+          "file": "publication/stepik/M02-L01/steps/18-T02-Q05.md",
+          "options": [
+            {
+              "id": "A",
+              "text": "В корне проекта"
+            },
+            {
+              "id": "B",
+              "text": "В practicuum/shared"
+            },
+            {
+              "id": "C",
+              "text": "В workspace"
+            },
+            {
+              "id": "D",
+              "text": "В исходном каталоге data"
+            }
+          ],
+          "shuffle": true,
+          "retry": true,
+          "original_position": 18,
+          "assets": [],
+          "source_blob": "78ea4e5a9d03424eec0476a4e1b7411fa70b9fdc",
+          "global_id": "M02-L01:T02-Q05",
+          "assessment_key": "T02-Q05"
+        },
+        {
+          "position": 7,
+          "id": "T02-Q06",
+          "type": "choice_single",
+          "title": "Сохранность исходных данных",
+          "file": "publication/stepik/M02-L01/steps/19-T02-Q06.md",
+          "options": [
+            {
+              "id": "A",
+              "text": "Вместо исходного esol.csv"
+            },
+            {
+              "id": "B",
+              "text": "В системную папку Python"
+            },
+            {
+              "id": "C",
+              "text": "В отдельный файл рабочей папки"
+            },
+            {
+              "id": "D",
+              "text": "Вместо README.md"
+            }
+          ],
+          "shuffle": true,
+          "retry": true,
+          "original_position": 19,
+          "assets": [],
+          "source_blob": "d133a4f3bcf44b775524fd2fe06b2a6d36d8e878",
+          "global_id": "M02-L01:T02-Q06",
+          "assessment_key": "T02-Q06"
+        },
+        {
+          "position": 8,
+          "id": "T02-M01",
+          "type": "matching",
+          "title": "Назначение команд Bash",
+          "file": "publication/stepik/M02-L01/steps/20-T02-M01.md",
+          "left": [
+            {
+              "id": "L1",
+              "text": "pwd"
+            },
+            {
+              "id": "L2",
+              "text": "ls"
+            },
+            {
+              "id": "L3",
+              "text": "cd"
+            },
+            {
+              "id": "L4",
+              "text": "mkdir"
+            },
+            {
+              "id": "L5",
+              "text": "cp"
+            }
+          ],
+          "right": [
+            {
+              "id": "R1",
+              "text": "Вывод текущей папки"
+            },
+            {
+              "id": "R2",
+              "text": "Просмотр содержимого"
+            },
+            {
+              "id": "R3",
+              "text": "Переход между каталогами"
+            },
+            {
+              "id": "R4",
+              "text": "Создание каталога"
+            },
+            {
+              "id": "R5",
+              "text": "Копирование файла"
+            }
+          ],
+          "shuffle": true,
+          "retry": true,
+          "original_position": 20,
+          "assets": [],
+          "source_blob": "832aa16c108a9563a5e19fddb843edc5c8df7d96",
+          "global_id": "M02-L01:T02-M01",
+          "assessment_key": "T02-M01"
+        },
+        {
+          "position": 9,
+          "id": "T02-S01",
+          "type": "open",
+          "title": "Самостоятельное построение пути",
+          "file": "publication/stepik/M02-L01/steps/21-T02-S01.md",
+          "original_position": 21,
+          "assets": [],
+          "source_blob": "272b582b9bf00a5f96dc08b9fbfc8add20e405d1",
+          "global_id": "M02-L01:T02-S01",
+          "assessment_key": "T02-S01"
+        },
+        {
+          "position": 10,
+          "id": "T02-C01",
+          "type": "open",
+          "title": "Почему программа перестала находить исходные данные?",
+          "file": "publication/stepik/M02-L01/steps/22-T02-C01.md",
+          "original_position": 22,
+          "assets": [],
+          "source_blob": "6a0a5444d04f4d5ad46cda78ddad52fcb722ae90",
+          "global_id": "M02-L01:T02-C01",
+          "assessment_key": "T02-C01"
+        },
+        {
+          "position": 11,
+          "id": "T02-P01",
+          "type": "practice_text",
+          "title": "Первичная настройка рабочей папки",
+          "file": "publication/stepik/M02-L01/steps/23-T02-P01.md",
+          "original_position": 23,
+          "assets": [],
+          "source_blob": "1aaa700da93fa272464f8af3c89b066b6233e077",
+          "global_id": "M02-L01:T02-P01",
+          "assessment_key": null
+        }
+      ]
+    },
+    {
+      "id": "M02-L01-S03",
+      "position": 3,
+      "title": "Выполнение программ Python",
+      "step_count": 14,
+      "steps": [
+        {
+          "position": 1,
+          "id": "T03",
+          "type": "text",
+          "title": "Как компьютер выполняет программу Python?",
+          "file": "publication/stepik/M02-L01/steps/24-T03.md",
+          "source": "theory/modules/M02/lessons/L01/01d_python_execution.md",
+          "assets": [
+            "publication/stepik/M02-L01/assets/T03-python-execution.html"
+          ],
+          "original_position": 24,
+          "source_blob": "5b6d7d6218ab7c468bfebdb3843042207db66648",
+          "global_id": "M02-L01:T03",
+          "assessment_key": null
+        },
+        {
+          "position": 2,
+          "id": "T03-Q01",
+          "type": "choice_single",
+          "title": "Язык и интерпретатор",
+          "file": "publication/stepik/M02-L01/steps/25-T03-Q01.md",
+          "options": [
+            {
+              "id": "A",
+              "text": "Хранит исключительно графики"
+            },
+            {
+              "id": "B",
+              "text": "Обеспечивает обработку и выполнение кода Python"
+            },
+            {
+              "id": "C",
+              "text": "Заменяет операционную систему"
+            },
+            {
+              "id": "D",
+              "text": "Проверяет истинность любой научной гипотезы"
+            }
+          ],
+          "shuffle": true,
+          "retry": true,
+          "original_position": 25,
+          "assets": [],
+          "source_blob": "fbe93b6057d5be0552195ff43cfcdc6148380b26",
+          "global_id": "M02-L01:T03-Q01",
+          "assessment_key": "T03-Q01"
+        },
+        {
+          "position": 3,
+          "id": "T03-Q02",
+          "type": "choice_single",
+          "title": "Присваивание",
+          "file": "publication/stepik/M02-L01/steps/26-T03-Q02.md",
+          "options": [
+            {
+              "id": "A",
+              "text": "Проверку математического равенства"
+            },
+            {
+              "id": "B",
+              "text": "Создание файла observed"
+            },
+            {
+              "id": "C",
+              "text": "Связывание имени observed со значением −3"
+            },
+            {
+              "id": "D",
+              "text": "Вывод значения на экран"
+            }
+          ],
+          "shuffle": true,
+          "retry": true,
+          "original_position": 26,
+          "assets": [],
+          "source_blob": "d88403883c526c655d10c06023435d0d9ff221c8",
+          "global_id": "M02-L01:T03-Q02",
+          "assessment_key": "T03-Q02"
+        },
+        {
+          "position": 4,
+          "id": "T03-Q03",
+          "type": "choice_single",
+          "title": "Назначение print()",
+          "file": "publication/stepik/M02-L01/steps/27-T03-Q03.md",
+          "options": [
+            {
+              "id": "A",
+              "text": "Будет вычислено выражение и выведено число 5"
+            },
+            {
+              "id": "B",
+              "text": "Будет создан файл с названием print"
+            },
+            {
+              "id": "C",
+              "text": "Будет установлена библиотека"
+            },
+            {
+              "id": "D",
+              "text": "Будет изменён рабочий каталог"
+            }
+          ],
+          "shuffle": true,
+          "retry": true,
+          "original_position": 27,
+          "assets": [],
+          "source_blob": "cdb8422c54028eae8b711f5a378fad00dfa89d7b",
+          "global_id": "M02-L01:T03-Q03",
+          "assessment_key": "T03-Q03"
+        },
+        {
+          "position": 5,
+          "id": "T03-Q04",
+          "type": "choice_single",
+          "title": "Назначение редактора",
+          "file": "publication/stepik/M02-L01/steps/28-T03-Q04.md",
+          "options": [
+            {
+              "id": "A",
+              "text": "Заменяет язык Python"
+            },
+            {
+              "id": "B",
+              "text": "Заменяет все научные библиотеки"
+            },
+            {
+              "id": "C",
+              "text": "Гарантирует воспроизводимость"
+            },
+            {
+              "id": "D",
+              "text": "Предоставляет инструменты редактирования и запуска кода через интерпретатор"
+            }
+          ],
+          "shuffle": true,
+          "retry": true,
+          "original_position": 28,
+          "assets": [],
+          "source_blob": "5d71ddf594f37d9a81062f9033db0874b2751e57",
+          "global_id": "M02-L01:T03-Q04",
+          "assessment_key": "T03-Q04"
+        },
+        {
+          "position": 6,
+          "id": "T03-Q05",
+          "type": "choice_single",
+          "title": "Состояние ядра Jupyter",
+          "file": "publication/stepik/M02-L01/steps/29-T03-Q05.md",
+          "options": [
+            {
+              "id": "A",
+              "text": "−1"
+            },
+            {
+              "id": "B",
+              "text": "−2"
+            },
+            {
+              "id": "C",
+              "text": "0"
+            },
+            {
+              "id": "D",
+              "text": "Значение автоматически удаляется"
+            }
+          ],
+          "shuffle": true,
+          "retry": true,
+          "original_position": 29,
+          "assets": [],
+          "source_blob": "80870f193d4fbaedb7565239cfb9575b51305ea1",
+          "global_id": "M02-L01:T03-Q05",
+          "assessment_key": "T03-Q05"
+        },
+        {
+          "position": 7,
+          "id": "T03-Q06",
+          "type": "choice_single",
+          "title": "Перезапуск ядра",
+          "file": "publication/stepik/M02-L01/steps/30-T03-Q06.md",
+          "options": [
+            {
+              "id": "A",
+              "text": "Для автоматического исправления научной модели"
+            },
+            {
+              "id": "B",
+              "text": "Для увеличения точности экспериментальных данных"
+            },
+            {
+              "id": "C",
+              "text": "Для проверки получения результата из сохранённых инструкций без прежнего состояния памяти"
+            },
+            {
+              "id": "D",
+              "text": "Для удаления исходных файлов"
+            }
+          ],
+          "shuffle": true,
+          "retry": true,
+          "original_position": 30,
+          "assets": [],
+          "source_blob": "42575ad8c5f3a1db26d937adc2cab6f256ff8a6a",
+          "global_id": "M02-L01:T03-Q06",
+          "assessment_key": "T03-Q06"
+        },
+        {
+          "position": 8,
+          "id": "T03-Q07",
+          "type": "choice_single",
+          "title": "Логическая ошибка",
+          "file": "publication/stepik/M02-L01/steps/31-T03-Q07.md",
+          "options": [
+            {
+              "id": "A",
+              "text": "Формула синтаксически допустима, но нарушает исследовательский алгоритм"
+            },
+            {
+              "id": "B",
+              "text": "Любой вывод Python автоматически верен"
+            },
+            {
+              "id": "C",
+              "text": "Ошибки возможны только в эксперименте"
+            },
+            {
+              "id": "D",
+              "text": "Интерпретатор всегда исправляет формулы"
+            }
+          ],
+          "shuffle": true,
+          "retry": true,
+          "original_position": 31,
+          "assets": [],
+          "source_blob": "ebc789d33e25d7aacf564c5b8d545c533bdbbdb4",
+          "global_id": "M02-L01:T03-Q07",
+          "assessment_key": "T03-Q07"
+        },
+        {
+          "position": 9,
+          "id": "T03-Q08",
+          "type": "choice_single",
+          "title": "Идентификация интерпретатора",
+          "file": "publication/stepik/M02-L01/steps/32-T03-Q08.md",
+          "options": [
+            {
+              "id": "A",
+              "text": "print(sys.version)"
+            },
+            {
+              "id": "B",
+              "text": "print(observed)"
+            },
+            {
+              "id": "C",
+              "text": "python --version"
+            },
+            {
+              "id": "D",
+              "text": "print(sys.executable)"
+            }
+          ],
+          "shuffle": true,
+          "retry": true,
+          "original_position": 32,
+          "assets": [],
+          "source_blob": "2bc924928b7104fded54d3ff5e63527121f7f7bd",
+          "global_id": "M02-L01:T03-Q08",
+          "assessment_key": "T03-Q08"
+        },
+        {
+          "position": 10,
+          "id": "T03-N01",
+          "type": "numeric",
+          "title": "Предсказание результата программы",
+          "file": "publication/stepik/M02-L01/steps/33-T03-N01.md",
+          "unit": "",
+          "retry": true,
+          "original_position": 33,
+          "assets": [],
+          "source_blob": "ed01b4d1e5f4595060b60f32fc9b030dc81d72f7",
+          "global_id": "M02-L01:T03-N01",
+          "assessment_key": "T03-N01"
+        },
+        {
+          "position": 11,
+          "id": "T03-N02",
+          "type": "numeric",
+          "title": "Изменение состояния переменных",
+          "file": "publication/stepik/M02-L01/steps/34-T03-N02.md",
+          "unit": "",
+          "retry": true,
+          "original_position": 34,
+          "assets": [],
+          "source_blob": "7740d4d17f6cbe46837561abd9eda6c6effbc936",
+          "global_id": "M02-L01:T03-N02",
+          "assessment_key": "T03-N02"
+        },
+        {
+          "position": 12,
+          "id": "T03-N03",
+          "type": "numeric",
+          "title": "Самостоятельный расчёт RMSE",
+          "file": "publication/stepik/M02-L01/steps/35-T03-N03.md",
+          "unit": "",
+          "retry": true,
+          "original_position": 35,
+          "assets": [],
+          "source_blob": "75c2ec3f80e8d7dd2533cf738c39a838bbfa4bef",
+          "global_id": "M02-L01:T03-N03",
+          "assessment_key": "T03-N03"
+        },
+        {
+          "position": 13,
+          "id": "T03-C01",
+          "type": "open",
+          "title": "Почему научная тетрадь показывает неправильный результат?",
+          "file": "publication/stepik/M02-L01/steps/36-T03-C01.md",
+          "original_position": 36,
+          "assets": [],
+          "source_blob": "008c56988de4c38d7a425835264c5b7c9c289b9e",
+          "global_id": "M02-L01:T03-C01",
+          "assessment_key": "T03-C01"
+        },
+        {
+          "position": 14,
+          "id": "T03-P01",
+          "type": "practice_text",
+          "title": "Первый воспроизводимый расчёт на Python",
+          "file": "publication/stepik/M02-L01/steps/37-T03-P01.md",
+          "original_position": 37,
+          "assets": [],
+          "source_blob": "5483ebc3fb2ef5e01aa0b267b2975273a245a703",
+          "global_id": "M02-L01:T03-P01",
+          "assessment_key": null
+        }
+      ]
+    },
+    {
+      "id": "M02-L01-S04",
+      "position": 4,
+      "title": "Вычислительная среда",
+      "step_count": 13,
+      "steps": [
+        {
+          "position": 1,
+          "id": "T04",
+          "type": "text",
+          "title": "Как настроить воспроизводимую вычислительную среду?",
+          "file": "publication/stepik/M02-L01/steps/38-T04.md",
+          "source": "theory/modules/M02/lessons/L01/01e_reproducible_environment.md",
+          "assets": [
+            "publication/stepik/M02-L01/assets/T04-environment.html"
+          ],
+          "original_position": 38,
+          "source_blob": "bfd71e3a81d823df2bba6d0fb9768329d04d71e0",
+          "global_id": "M02-L01:T04",
+          "assessment_key": null
+        },
+        {
+          "position": 2,
+          "id": "T04-D01",
+          "type": "text",
+          "title": "Настройка рабочей среды",
+          "file": "publication/stepik/M02-L01/steps/39-T04-D01.md",
+          "source": "theory/modules/M02/lessons/L01/01f_environment_setup.md",
+          "assets": [
+            "publication/stepik/M02-L01/assets/T04-environment.html"
+          ],
+          "original_position": 39,
+          "source_blob": "627937e154921d7758a7af785820832cacf520c2",
+          "global_id": "M02-L01:T04-D01",
+          "assessment_key": null
+        },
+        {
+          "position": 3,
+          "id": "T04-Q01",
+          "type": "choice_single",
+          "title": "Назначение библиотеки",
+          "file": "publication/stepik/M02-L01/steps/40-T04-Q01.md",
+          "options": [
+            {
+              "id": "A",
+              "text": "Для замены всех исходных данных"
+            },
+            {
+              "id": "B",
+              "text": "Для повторного использования готовых программных компонентов"
+            },
+            {
+              "id": "C",
+              "text": "Для изменения операционной системы"
+            },
+            {
+              "id": "D",
+              "text": "Для гарантированного доказательства гипотез"
+            }
+          ],
+          "shuffle": true,
+          "retry": true,
+          "original_position": 40,
+          "assets": [],
+          "source_blob": "d9d45b7991be616f0dccdff30aad62d9ab9e9678",
+          "global_id": "M02-L01:T04-Q01",
+          "assessment_key": "T04-Q01"
+        },
+        {
+          "position": 4,
+          "id": "T04-Q02",
+          "type": "choice_single",
+          "title": "Программная зависимость",
+          "file": "publication/stepik/M02-L01/steps/41-T04-Q02.md",
+          "options": [
+            {
+              "id": "A",
+              "text": "Экспериментальным результатом"
+            },
+            {
+              "id": "B",
+              "text": "Операционной системой"
+            },
+            {
+              "id": "C",
+              "text": "Программной зависимостью"
+            },
+            {
+              "id": "D",
+              "text": "Файловой системой"
+            }
+          ],
+          "shuffle": true,
+          "retry": true,
+          "original_position": 41,
+          "assets": [],
+          "source_blob": "a7cfe36e41464da1ecab728877fa7ffcfc182c78",
+          "global_id": "M02-L01:T04-Q02",
+          "assessment_key": "T04-Q02"
+        },
+        {
+          "position": 5,
+          "id": "T04-Q03",
+          "type": "choice_single",
+          "title": "Изоляция окружений",
+          "file": "publication/stepik/M02-L01/steps/42-T04-Q03.md",
+          "options": [
+            {
+              "id": "A",
+              "text": "Создать отдельное окружение для каждого проекта"
+            },
+            {
+              "id": "B",
+              "text": "Удалить исходные данные"
+            },
+            {
+              "id": "C",
+              "text": "Обновлять общую библиотеку перед каждым расчётом без фиксации версии"
+            },
+            {
+              "id": "D",
+              "text": "Использовать один Notebook для обоих проектов"
+            }
+          ],
+          "shuffle": true,
+          "retry": true,
+          "original_position": 42,
+          "assets": [],
+          "source_blob": "b6bb627e50dcd12bdd1d920a84624e5f1519784a",
+          "global_id": "M02-L01:T04-Q03",
+          "assessment_key": "T04-Q03"
+        },
+        {
+          "position": 6,
+          "id": "T04-Q04",
+          "type": "choice_single",
+          "title": "Требование к Python",
+          "file": "publication/stepik/M02-L01/steps/43-T04-Q04.md",
+          "options": [
+            {
+              "id": "A",
+              "text": "Разрешена только 3.13"
+            },
+            {
+              "id": "B",
+              "text": "Разрешена любая версия"
+            },
+            {
+              "id": "C",
+              "text": "Python не требуется"
+            },
+            {
+              "id": "D",
+              "text": "Допускаются версии от 3.12 включительно до 3.13 исключительно"
+            }
+          ],
+          "shuffle": true,
+          "retry": true,
+          "original_position": 43,
+          "assets": [],
+          "source_blob": "3edf77812ffc67097440f6ac294ec63dd4521239",
+          "global_id": "M02-L01:T04-Q04",
+          "assessment_key": "T04-Q04"
+        },
+        {
+          "position": 7,
+          "id": "T04-Q05",
+          "type": "choice_single",
+          "title": "Назначение lock-файла",
+          "file": "publication/stepik/M02-L01/steps/44-T04-Q05.md",
+          "options": [
+            {
+              "id": "A",
+              "text": "Для хранения спектров"
+            },
+            {
+              "id": "B",
+              "text": "Для фиксации разрешённых программных зависимостей"
+            },
+            {
+              "id": "C",
+              "text": "Для сохранения пароля"
+            },
+            {
+              "id": "D",
+              "text": "Для повышения растворимости"
+            }
+          ],
+          "shuffle": true,
+          "retry": true,
+          "original_position": 44,
+          "assets": [],
+          "source_blob": "36a97c666cc3aea959980616111f3bdd6ecf66d7",
+          "global_id": "M02-L01:T04-Q05",
+          "assessment_key": "T04-Q05"
+        },
+        {
+          "position": 8,
+          "id": "T04-Q06",
+          "type": "choice_single",
+          "title": "Выбор профиля",
+          "file": "publication/stepik/M02-L01/steps/45-T04-Q06.md",
+          "options": [
+            {
+              "id": "A",
+              "text": "docking"
+            },
+            {
+              "id": "B",
+              "text": "quantum"
+            },
+            {
+              "id": "C",
+              "text": "base"
+            },
+            {
+              "id": "D",
+              "text": "Все профили"
+            }
+          ],
+          "shuffle": true,
+          "retry": true,
+          "original_position": 45,
+          "assets": [],
+          "source_blob": "27b2daeb0cc5fa340b1b53ae67d8fb6d71982994",
+          "global_id": "M02-L01:T04-Q06",
+          "assessment_key": "T04-Q06"
+        },
+        {
+          "position": 9,
+          "id": "T04-Q07",
+          "type": "choice_single",
+          "title": "Выбор ядра",
+          "file": "publication/stepik/M02-L01/steps/46-T04-Q07.md",
+          "options": [
+            {
+              "id": "A",
+              "text": "Ядро использует другое окружение, в котором RDKit отсутствует"
+            },
+            {
+              "id": "B",
+              "text": "RDKit является файловой системой"
+            },
+            {
+              "id": "C",
+              "text": "Любое ядро видит все пакеты компьютера"
+            },
+            {
+              "id": "D",
+              "text": "Notebook не поддерживает Python"
+            }
+          ],
+          "shuffle": true,
+          "retry": true,
+          "original_position": 46,
+          "assets": [],
+          "source_blob": "ce7ba0b479ac162961daae8a7a56fab859347e94",
+          "global_id": "M02-L01:T04-Q07",
+          "assessment_key": "T04-Q07"
+        },
+        {
+          "position": 10,
+          "id": "T04-Q08",
+          "type": "choice_single",
+          "title": "Контроль работоспособности",
+          "file": "publication/stepik/M02-L01/steps/47-T04-Q08.md",
+          "options": [
+            {
+              "id": "A",
+              "text": "Все модели доказаны"
+            },
+            {
+              "id": "B",
+              "text": "Дополнительные проверки не нужны"
+            },
+            {
+              "id": "C",
+              "text": "Все библиотеки работают правильно"
+            },
+            {
+              "id": "D",
+              "text": "Конкретный контрольный расчёт выполнен корректно в проверенных условиях"
+            }
+          ],
+          "shuffle": true,
+          "retry": true,
+          "original_position": 47,
+          "assets": [],
+          "source_blob": "9dc487c54ed75aff2d8452c3ee8d10edfc5d4de6",
+          "global_id": "M02-L01:T04-Q08",
+          "assessment_key": "T04-Q08"
+        },
+        {
+          "position": 11,
+          "id": "T04-M01",
+          "type": "matching",
+          "title": "Назначение инструментов",
+          "file": "publication/stepik/M02-L01/steps/48-T04-M01.md",
+          "left": [
+            {
+              "id": "L1",
+              "text": "pip"
+            },
+            {
+              "id": "L2",
+              "text": "venv"
+            },
+            {
+              "id": "L3",
+              "text": "pyproject.toml"
+            },
+            {
+              "id": "L4",
+              "text": "uv.lock"
+            },
+            {
+              "id": "L5",
+              "text": "Jupyter kernel"
+            }
+          ],
+          "right": [
+            {
+              "id": "R1",
+              "text": "Установка пакетов Python"
+            },
+            {
+              "id": "R2",
+              "text": "Создание виртуального окружения"
+            },
+            {
+              "id": "R3",
+              "text": "Описание требований проекта"
+            },
+            {
+              "id": "R4",
+              "text": "Фиксация разрешённых зависимостей"
+            },
+            {
+              "id": "R5",
+              "text": "Выполнение кода ячеек"
+            }
+          ],
+          "shuffle": true,
+          "retry": true,
+          "original_position": 48,
+          "assets": [],
+          "source_blob": "48b4ef56229450f6002cf8abed0bfea066a56eb7",
+          "global_id": "M02-L01:T04-M01",
+          "assessment_key": "T04-M01"
+        },
+        {
+          "position": 12,
+          "id": "T04-C01",
+          "type": "open",
+          "title": "Почему установленная библиотека недоступна в Notebook?",
+          "file": "publication/stepik/M02-L01/steps/49-T04-C01.md",
+          "original_position": 49,
+          "assets": [],
+          "source_blob": "7723c14ce621bd9d8c6fcc5a94b0ba8d34f17c96",
+          "global_id": "M02-L01:T04-C01",
+          "assessment_key": "T04-C01"
+        },
+        {
+          "position": 13,
+          "id": "T04-P01",
+          "type": "practice_text",
+          "title": "Подготовка воспроизводимого вычислительного окружения",
+          "file": "publication/stepik/M02-L01/steps/50-T04-P01.md",
+          "original_position": 50,
+          "assets": [],
+          "source_blob": "0c6c9173a86a9a82df7524848754cc8da2a01e2a",
+          "global_id": "M02-L01:T04-P01",
+          "assessment_key": null
+        }
+      ]
+    },
+    {
+      "id": "M02-L01-S05",
+      "position": 5,
+      "title": "Чтение научных данных",
+      "step_count": 14,
+      "steps": [
+        {
+          "position": 1,
+          "id": "T05",
+          "type": "text",
+          "title": "Как компьютер читает научные данные?",
+          "file": "publication/stepik/M02-L01/steps/51-T05.md",
+          "source": "theory/modules/M02/lessons/L01/01g_scientific_data.md",
+          "assets": [
+            "publication/stepik/M02-L01/assets/T05-scientific-data.html"
+          ],
+          "original_position": 51,
+          "source_blob": "dd00bf16a8ed8f59c08ba95eeac20fcc43cfd7ae",
+          "global_id": "M02-L01:T05",
+          "assessment_key": null
+        },
+        {
+          "position": 2,
+          "id": "T05-D01",
+          "type": "text",
+          "title": "Чтение реальных научных данных",
+          "file": "publication/stepik/M02-L01/steps/52-T05-D01.md",
+          "source": "theory/modules/M02/lessons/L01/01h_reading_json_csv.md",
+          "assets": [
+            "publication/stepik/M02-L01/assets/T05-scientific-data.html"
+          ],
+          "original_position": 52,
+          "source_blob": "a9469a69598d0d517eebe462812e536b66ebaadf",
+          "global_id": "M02-L01:T05-D01",
+          "assessment_key": null
+        },
+        {
+          "position": 3,
+          "id": "T05-Q01",
+          "type": "choice_single",
+          "title": "Бит и байт",
+          "file": "publication/stepik/M02-L01/steps/53-T05-Q01.md",
+          "options": [
+            {
+              "id": "A",
+              "text": "2"
+            },
+            {
+              "id": "B",
+              "text": "4"
+            },
+            {
+              "id": "C",
+              "text": "8"
+            },
+            {
+              "id": "D",
+              "text": "256"
+            }
+          ],
+          "shuffle": true,
+          "retry": true,
+          "original_position": 53,
+          "assets": [],
+          "source_blob": "2ffab7bd6214126645864a8d72d950835ca41097",
+          "global_id": "M02-L01:T05-Q01",
+          "assessment_key": "T05-Q01"
+        },
+        {
+          "position": 4,
+          "id": "T05-Q02",
+          "type": "choice_single",
+          "title": "Кодировка UTF-8",
+          "file": "publication/stepik/M02-L01/steps/54-T05-Q02.md",
+          "options": [
+            {
+              "id": "A",
+              "text": "Разные символы могут кодироваться разным количеством байтов"
+            },
+            {
+              "id": "B",
+              "text": "Все символы занимают ровно четыре байта"
+            },
+            {
+              "id": "C",
+              "text": "Байты используются только для чисел"
+            },
+            {
+              "id": "D",
+              "text": "Python удаляет часть символов"
+            }
+          ],
+          "shuffle": true,
+          "retry": true,
+          "original_position": 54,
+          "assets": [],
+          "source_blob": "a1975fe171ed556894a722715fafd527a9c22cab",
+          "global_id": "M02-L01:T05-Q02",
+          "assessment_key": "T05-Q02"
+        },
+        {
+          "position": 5,
+          "id": "T05-Q03",
+          "type": "choice_single",
+          "title": "Кодирование и декодирование",
+          "file": "publication/stepik/M02-L01/steps/55-T05-Q03.md",
+          "options": [
+            {
+              "id": "A",
+              "text": "Удаляет файл"
+            },
+            {
+              "id": "B",
+              "text": "Преобразует число в CID"
+            },
+            {
+              "id": "C",
+              "text": "Разбирает JSON в словарь"
+            },
+            {
+              "id": "D",
+              "text": "Преобразует байты в текст"
+            }
+          ],
+          "shuffle": true,
+          "retry": true,
+          "original_position": 55,
+          "assets": [],
+          "source_blob": "b4a62e8fd4e5adc8ef3d3e4cd91b24a13f3067cd",
+          "global_id": "M02-L01:T05-Q03",
+          "assessment_key": "T05-Q03"
+        },
+        {
+          "position": 6,
+          "id": "T05-Q04",
+          "type": "choice_single",
+          "title": "Разбор JSON",
+          "file": "publication/stepik/M02-L01/steps/56-T05-Q04.md",
+          "options": [
+            {
+              "id": "A",
+              "text": "Изображение"
+            },
+            {
+              "id": "B",
+              "text": "Список Python, содержащий словари"
+            },
+            {
+              "id": "C",
+              "text": "Вычислительное ядро"
+            },
+            {
+              "id": "D",
+              "text": "Всегда одну строку"
+            }
+          ],
+          "shuffle": true,
+          "retry": true,
+          "original_position": 56,
+          "assets": [],
+          "source_blob": "1a53d2e365cb2816fa72cea0ad3b4951955eae96",
+          "global_id": "M02-L01:T05-Q04",
+          "assessment_key": "T05-Q04"
+        },
+        {
+          "position": 7,
+          "id": "T05-Q05",
+          "type": "choice_single",
+          "title": "Пропущенное значение",
+          "file": "publication/stepik/M02-L01/steps/57-T05-Q05.md",
+          "options": [
+            {
+              "id": "A",
+              "text": "Экспериментально подтверждённый ноль"
+            },
+            {
+              "id": "B",
+              "text": "Отрицательную растворимость"
+            },
+            {
+              "id": "C",
+              "text": "Отсутствующее численное значение"
+            },
+            {
+              "id": "D",
+              "text": "Доказанную гидрофильность"
+            }
+          ],
+          "shuffle": true,
+          "retry": true,
+          "original_position": 57,
+          "assets": [],
+          "source_blob": "ef868c0f18cfcb4446771a9eda0fc127d7837a99",
+          "global_id": "M02-L01:T05-Q05",
+          "assessment_key": "T05-Q05"
+        },
+        {
+          "position": 8,
+          "id": "T05-Q06",
+          "type": "choice_single",
+          "title": "Чтение CSV",
+          "file": "publication/stepik/M02-L01/steps/58-T05-Q06.md",
+          "options": [
+            {
+              "id": "A",
+              "text": "float('-0.77')"
+            },
+            {
+              "id": "B",
+              "text": "print('-0.77')"
+            },
+            {
+              "id": "C",
+              "text": "len('-0.77')"
+            },
+            {
+              "id": "D",
+              "text": "str('-0.77')"
+            }
+          ],
+          "shuffle": true,
+          "retry": true,
+          "original_position": 58,
+          "assets": [],
+          "source_blob": "683181d7b4f2f0c230696bb6f1fa3d051db5fbb3",
+          "global_id": "M02-L01:T05-Q06",
+          "assessment_key": "T05-Q06"
+        },
+        {
+          "position": 9,
+          "id": "T05-Q07",
+          "type": "choice_single",
+          "title": "Идентификация химического объекта",
+          "file": "publication/stepik/M02-L01/steps/59-T05-Q07.md",
+          "options": [
+            {
+              "id": "A",
+              "text": "Это обязательно одно вещество"
+            },
+            {
+              "id": "B",
+              "text": "Любые их свойства одинаковы"
+            },
+            {
+              "id": "C",
+              "text": "Записи взаимозаменяемы"
+            },
+            {
+              "id": "D",
+              "text": "Для различения нужны идентификаторы и химические структуры"
+            }
+          ],
+          "shuffle": true,
+          "retry": true,
+          "original_position": 59,
+          "assets": [],
+          "source_blob": "ace15c79ff4e5e3de6461cec67cbe3115a57a396",
+          "global_id": "M02-L01:T05-Q07",
+          "assessment_key": "T05-Q07"
+        },
+        {
+          "position": 10,
+          "id": "T05-Q08",
+          "type": "choice_single",
+          "title": "Представление и содержание",
+          "file": "publication/stepik/M02-L01/steps/60-T05-Q08.md",
+          "options": [
+            {
+              "id": "A",
+              "text": "Обязательно изменится химическая структура"
+            },
+            {
+              "id": "B",
+              "text": "Байты изменятся, разобранный объект останется равным исходному"
+            },
+            {
+              "id": "C",
+              "text": "Python удалит запись"
+            },
+            {
+              "id": "D",
+              "text": "Численные поля станут строками"
+            }
+          ],
+          "shuffle": true,
+          "retry": true,
+          "original_position": 60,
+          "assets": [],
+          "source_blob": "45fe8f1ce5f62555278c4726a96298f7c7391392",
+          "global_id": "M02-L01:T05-Q08",
+          "assessment_key": "T05-Q08"
+        },
+        {
+          "position": 11,
+          "id": "T05-N01",
+          "type": "numeric",
+          "title": "Размер закодированной строки",
+          "file": "publication/stepik/M02-L01/steps/61-T05-N01.md",
+          "unit": "",
+          "retry": true,
+          "original_position": 61,
+          "assets": [],
+          "source_blob": "54475b696204877b7401be30f66368f5f8ca0be9",
+          "global_id": "M02-L01:T05-N01",
+          "assessment_key": "T05-N01"
+        },
+        {
+          "position": 12,
+          "id": "T05-N02",
+          "type": "numeric",
+          "title": "Остаток Fenfuram",
+          "file": "publication/stepik/M02-L01/steps/62-T05-N02.md",
+          "unit": "",
+          "retry": true,
+          "original_position": 62,
+          "assets": [],
+          "source_blob": "c3684a6ef2b8a54b2f04de6cf40c3fd9182d05c6",
+          "global_id": "M02-L01:T05-N02",
+          "assessment_key": "T05-N02"
+        },
+        {
+          "position": 13,
+          "id": "T05-C01",
+          "type": "open",
+          "title": "Можно ли объединять данные разных химических форм?",
+          "file": "publication/stepik/M02-L01/steps/63-T05-C01.md",
+          "original_position": 63,
+          "assets": [],
+          "source_blob": "24fb441dbb44cf9bc569fcc2e416a0e272c1a873",
+          "global_id": "M02-L01:T05-C01",
+          "assessment_key": "T05-C01"
+        },
+        {
+          "position": 14,
+          "id": "T05-P01",
+          "type": "practice_text",
+          "title": "Чтение и первичная проверка научных данных",
+          "file": "publication/stepik/M02-L01/steps/64-T05-P01.md",
+          "original_position": 64,
+          "assets": [],
+          "source_blob": "71ac814c10e64e3e0314db54e2c63d77fe49ffff",
+          "global_id": "M02-L01:T05-P01",
+          "assessment_key": null
+        }
+      ]
+    },
+    {
+      "id": "M02-L01-S06",
+      "position": 6,
+      "title": "Целостность исходных файлов",
+      "step_count": 14,
+      "steps": [
+        {
+          "position": 1,
+          "id": "T06",
+          "type": "text",
+          "title": "Как обнаружить изменение исходного файла?",
+          "file": "publication/stepik/M02-L01/steps/65-T06.md",
+          "source": "theory/modules/M02/lessons/L01/01i_file_integrity.md",
+          "assets": [
+            "publication/stepik/M02-L01/assets/T06-file-integrity.html"
+          ],
+          "original_position": 65,
+          "source_blob": "396f386dc6989e2ef62769f4286f17bffaf114ef",
+          "global_id": "M02-L01:T06",
+          "assessment_key": null
+        },
+        {
+          "position": 2,
+          "id": "T06-D01",
+          "type": "text",
+          "title": "Контроль целостности научных данных",
+          "file": "publication/stepik/M02-L01/steps/66-T06-D01.md",
+          "source": "theory/modules/M02/lessons/L01/01j_hash_experiment.md",
+          "assets": [
+            "publication/stepik/M02-L01/assets/T06-file-integrity.html"
+          ],
+          "original_position": 66,
+          "source_blob": "8e35ba6270c4cf41caba2ce4c37bfbaef4e82eb1",
+          "global_id": "M02-L01:T06-D01",
+          "assessment_key": null
+        },
+        {
+          "position": 3,
+          "id": "T06-Q01",
+          "type": "choice_single",
+          "title": "Назначение SHA-256",
+          "file": "publication/stepik/M02-L01/steps/67-T06-Q01.md",
+          "options": [
+            {
+              "id": "A",
+              "text": "Для определения растворимости"
+            },
+            {
+              "id": "B",
+              "text": "Для получения контрольного цифрового отпечатка содержимого"
+            },
+            {
+              "id": "C",
+              "text": "Для восстановления удалённого файла"
+            },
+            {
+              "id": "D",
+              "text": "Для автоматической проверки гипотезы"
+            }
+          ],
+          "shuffle": true,
+          "retry": true,
+          "original_position": 67,
+          "assets": [],
+          "source_blob": "d456316087d27fbcd57c2e1eb7e1e5ba1f19cd06",
+          "global_id": "M02-L01:T06-Q01",
+          "assessment_key": "T06-Q01"
+        },
+        {
+          "position": 4,
+          "id": "T06-Q02",
+          "type": "choice_single",
+          "title": "Детерминированность",
+          "file": "publication/stepik/M02-L01/steps/68-T06-Q02.md",
+          "options": [
+            {
+              "id": "A",
+              "text": "Обязательно различными"
+            },
+            {
+              "id": "B",
+              "text": "Зависящими от имён"
+            },
+            {
+              "id": "C",
+              "text": "Одинаковыми"
+            },
+            {
+              "id": "D",
+              "text": "Зависящими от монитора"
+            }
+          ],
+          "shuffle": true,
+          "retry": true,
+          "original_position": 68,
+          "assets": [],
+          "source_blob": "09376772b488d4fdc8b45617d1628aa5d146c6f8",
+          "global_id": "M02-L01:T06-Q02",
+          "assessment_key": "T06-Q02"
+        },
+        {
+          "position": 5,
+          "id": "T06-Q03",
+          "type": "choice_single",
+          "title": "Размер хеша",
+          "file": "publication/stepik/M02-L01/steps/69-T06-Q03.md",
+          "options": [
+            {
+              "id": "A",
+              "text": "64 символа"
+            },
+            {
+              "id": "B",
+              "text": "32 символа"
+            },
+            {
+              "id": "C",
+              "text": "256 символов"
+            },
+            {
+              "id": "D",
+              "text": "Зависит от размера файла"
+            }
+          ],
+          "shuffle": true,
+          "retry": true,
+          "original_position": 69,
+          "assets": [],
+          "source_blob": "09679b2f2268af0c53d582d0d6714c392d4892de",
+          "global_id": "M02-L01:T06-Q03",
+          "assessment_key": "T06-Q03"
+        },
+        {
+          "position": 6,
+          "id": "T06-Q04",
+          "type": "choice_single",
+          "title": "Хеширование и шифрование",
+          "file": "publication/stepik/M02-L01/steps/70-T06-Q04.md",
+          "options": [
+            {
+              "id": "A",
+              "text": "Да, всегда"
+            },
+            {
+              "id": "B",
+              "text": "Да, если JSON"
+            },
+            {
+              "id": "C",
+              "text": "Да, если известен размер"
+            },
+            {
+              "id": "D",
+              "text": "Нет, хеш не является обратимым представлением файла"
+            }
+          ],
+          "shuffle": true,
+          "retry": true,
+          "original_position": 70,
+          "assets": [],
+          "source_blob": "459e3e74a250e6b959ea55cbc7169ab842575ad4",
+          "global_id": "M02-L01:T06-Q04",
+          "assessment_key": "T06-Q04"
+        },
+        {
+          "position": 7,
+          "id": "T06-Q05",
+          "type": "choice_single",
+          "title": "Изменение форматирования",
+          "file": "publication/stepik/M02-L01/steps/71-T06-Q05.md",
+          "options": [
+            {
+              "id": "A",
+              "text": "Байты и хеш обязательно прежние"
+            },
+            {
+              "id": "B",
+              "text": "Байты изменятся, хеш практически наверняка изменится, разобранный объект равен"
+            },
+            {
+              "id": "C",
+              "text": "JSON обязательно некорректен"
+            },
+            {
+              "id": "D",
+              "text": "Все свойства вещества изменятся"
+            }
+          ],
+          "shuffle": true,
+          "retry": true,
+          "original_position": 71,
+          "assets": [],
+          "source_blob": "234b31f3aff1970df6aae64f4030659f8d963562",
+          "global_id": "M02-L01:T06-Q05",
+          "assessment_key": "T06-Q05"
+        },
+        {
+          "position": 8,
+          "id": "T06-Q06",
+          "type": "choice_single",
+          "title": "Изменение научного значения",
+          "file": "publication/stepik/M02-L01/steps/72-T06-Q06.md",
+          "options": [
+            {
+              "id": "A",
+              "text": "Только имя"
+            },
+            {
+              "id": "B",
+              "text": "Только ОС"
+            },
+            {
+              "id": "C",
+              "text": "Значение поля и байтовое представление"
+            },
+            {
+              "id": "D",
+              "text": "Ничего, если файл открывается"
+            }
+          ],
+          "shuffle": true,
+          "retry": true,
+          "original_position": 72,
+          "assets": [],
+          "source_blob": "5350b9bff32247382bdc1042104c6a943df83cd5",
+          "global_id": "M02-L01:T06-Q06",
+          "assessment_key": "T06-Q06"
+        },
+        {
+          "position": 9,
+          "id": "T06-Q07",
+          "type": "choice_single",
+          "title": "Границы проверки",
+          "file": "publication/stepik/M02-L01/steps/73-T06-Q07.md",
+          "options": [
+            {
+              "id": "A",
+              "text": "Нет, целостность не заменяет научную проверку"
+            },
+            {
+              "id": "B",
+              "text": "Да, всегда"
+            },
+            {
+              "id": "C",
+              "text": "Да, если 64 символа"
+            },
+            {
+              "id": "D",
+              "text": "Да, если Python 3.12"
+            }
+          ],
+          "shuffle": true,
+          "retry": true,
+          "original_position": 73,
+          "assets": [],
+          "source_blob": "3f2de2c4a09c92dbf88d0ea665a87f3569ada770",
+          "global_id": "M02-L01:T06-Q07",
+          "assessment_key": "T06-Q07"
+        },
+        {
+          "position": 10,
+          "id": "T06-Q08",
+          "type": "choice_single",
+          "title": "Диагностика расхождения",
+          "file": "publication/stepik/M02-L01/steps/74-T06-Q08.md",
+          "options": [
+            {
+              "id": "A",
+              "text": "Немедленно заменить эталон"
+            },
+            {
+              "id": "B",
+              "text": "Удалить большие ошибки"
+            },
+            {
+              "id": "C",
+              "text": "Игнорировать"
+            },
+            {
+              "id": "D",
+              "text": "Остановить расчёт и проверить происхождение и характер изменения"
+            }
+          ],
+          "shuffle": true,
+          "retry": true,
+          "original_position": 74,
+          "assets": [],
+          "source_blob": "50869310ed5fb61e72bc703a08c7f34bc33ab6e4",
+          "global_id": "M02-L01:T06-Q08",
+          "assessment_key": "T06-Q08"
+        },
+        {
+          "position": 11,
+          "id": "T06-N01",
+          "type": "numeric",
+          "title": "Длина хеша",
+          "file": "publication/stepik/M02-L01/steps/75-T06-N01.md",
+          "unit": "",
+          "retry": true,
+          "original_position": 75,
+          "assets": [],
+          "source_blob": "e27957eaf63751092adbb812a8bbdd509bb7bb2a",
+          "global_id": "M02-L01:T06-N01",
+          "assessment_key": "T06-N01"
+        },
+        {
+          "position": 12,
+          "id": "T06-N02",
+          "type": "numeric",
+          "title": "Изменение размера файла",
+          "file": "publication/stepik/M02-L01/steps/76-T06-N02.md",
+          "unit": "",
+          "retry": true,
+          "original_position": 76,
+          "assets": [],
+          "source_blob": "e566feb477b5140aa159a7c252af6b018f355602",
+          "global_id": "M02-L01:T06-N02",
+          "assessment_key": "T06-N02"
+        },
+        {
+          "position": 13,
+          "id": "T06-C01",
+          "type": "open",
+          "title": "Можно ли продолжать исследование с изменённым файлом?",
+          "file": "publication/stepik/M02-L01/steps/77-T06-C01.md",
+          "original_position": 77,
+          "assets": [],
+          "source_blob": "423aa9d1f3d769c37b3f1cc1a8d39c2c83108acd",
+          "global_id": "M02-L01:T06-C01",
+          "assessment_key": "T06-C01"
+        },
+        {
+          "position": 14,
+          "id": "T06-P01",
+          "type": "practice_text",
+          "title": "Контроль целостности исходных научных данных",
+          "file": "publication/stepik/M02-L01/steps/78-T06-P01.md",
+          "original_position": 78,
+          "assets": [],
+          "source_blob": "bf9182082a6559a6612b69ffbd1dc2936d189b51",
+          "global_id": "M02-L01:T06-P01",
+          "assessment_key": null
+        }
+      ]
+    },
+    {
+      "id": "M02-L01-S07",
+      "position": 7,
+      "title": "Документирование условий исследования",
+      "step_count": 14,
+      "steps": [
+        {
+          "position": 1,
+          "id": "T07",
+          "type": "text",
+          "title": "Как документировать условия вычислительного исследования?",
+          "file": "publication/stepik/M02-L01/steps/79-T07.md",
+          "source": "theory/modules/M02/lessons/L01/01k_research_documentation.md",
+          "assets": [
+            "publication/stepik/M02-L01/assets/T07-documentation.html"
+          ],
+          "original_position": 79,
+          "source_blob": "0e3d105868da5622672a03bb8ec69917273beabd",
+          "global_id": "M02-L01:T07",
+          "assessment_key": null
+        },
+        {
+          "position": 2,
+          "id": "T07-D01",
+          "type": "text",
+          "title": "Паспорт исходных данных",
+          "file": "publication/stepik/M02-L01/steps/80-T07-D01.md",
+          "source": "theory/modules/M02/lessons/L01/01l_input_manifest.md",
+          "assets": [
+            "publication/stepik/M02-L01/assets/T07-documentation.html"
+          ],
+          "original_position": 80,
+          "source_blob": "7f8975f447dd0458aa0ecb891fba19497894ff4f",
+          "global_id": "M02-L01:T07-D01",
+          "assessment_key": null
+        },
+        {
+          "position": 3,
+          "id": "T07-D02",
+          "type": "text",
+          "title": "Паспорт среды и вычислительное свидетельство",
+          "file": "publication/stepik/M02-L01/steps/81-T07-D02.md",
+          "source": "theory/modules/M02/lessons/L01/01m_environment_evidence.md",
+          "assets": [
+            "publication/stepik/M02-L01/assets/T07-documentation.html"
+          ],
+          "original_position": 81,
+          "source_blob": "94f706103c0dc93aebbdc0b52f7198a741024029",
+          "global_id": "M02-L01:T07-D02",
+          "assessment_key": null
+        },
+        {
+          "position": 4,
+          "id": "T07-Q01",
+          "type": "choice_single",
+          "title": "Метаданные",
+          "file": "publication/stepik/M02-L01/steps/82-T07-Q01.md",
+          "options": [
+            {
+              "id": "A",
+              "text": "Только вычисленная MAE"
+            },
+            {
+              "id": "B",
+              "text": "Сведения об источнике, единицах и условиях получения данных"
+            },
+            {
+              "id": "C",
+              "text": "Только химические формулы"
+            },
+            {
+              "id": "D",
+              "text": "Только прогнозируемая растворимость"
+            }
+          ],
+          "shuffle": true,
+          "retry": true,
+          "original_position": 82,
+          "assets": [],
+          "source_blob": "a6245bbbce90eda7520efce80e4ec309f01dd9e1",
+          "global_id": "M02-L01:T07-Q01",
+          "assessment_key": "T07-Q01"
+        },
+        {
+          "position": 5,
+          "id": "T07-Q02",
+          "type": "choice_single",
+          "title": "Паспорт исходных данных",
+          "file": "publication/stepik/M02-L01/steps/83-T07-Q02.md",
+          "options": [
+            {
+              "id": "A",
+              "text": "environment.json"
+            },
+            {
+              "id": "B",
+              "text": "README.md"
+            },
+            {
+              "id": "C",
+              "text": "input_manifest.json"
+            },
+            {
+              "id": "D",
+              "text": "Файл изображения графика"
+            }
+          ],
+          "shuffle": true,
+          "retry": true,
+          "original_position": 83,
+          "assets": [],
+          "source_blob": "758f91083f092a079f79b830e977f74f5137a0ac",
+          "global_id": "M02-L01:T07-Q02",
+          "assessment_key": "T07-Q02"
+        },
+        {
+          "position": 6,
+          "id": "T07-Q03",
+          "type": "choice_single",
+          "title": "Паспорт среды",
+          "file": "publication/stepik/M02-L01/steps/84-T07-Q03.md",
+          "options": [
+            {
+              "id": "A",
+              "text": "version(\"matplotlib\")"
+            },
+            {
+              "id": "B",
+              "text": "len(matplotlib)"
+            },
+            {
+              "id": "C",
+              "text": "print(384.4)"
+            },
+            {
+              "id": "D",
+              "text": "hashlib.sha256(matplotlib)"
+            }
+          ],
+          "shuffle": true,
+          "retry": true,
+          "original_position": 84,
+          "assets": [],
+          "source_blob": "bbd8ec949b9a277ebd684340eefabd1488105bf0",
+          "global_id": "M02-L01:T07-Q03",
+          "assessment_key": "T07-Q03"
+        },
+        {
+          "position": 7,
+          "id": "T07-Q04",
+          "type": "choice_single",
+          "title": "Относительные пути",
+          "file": "publication/stepik/M02-L01/steps/85-T07-Q04.md",
+          "options": [
+            {
+              "id": "A",
+              "text": "Чтобы уменьшить MAE"
+            },
+            {
+              "id": "B",
+              "text": "Чтобы зашифровать данные"
+            },
+            {
+              "id": "C",
+              "text": "Чтобы изменить структуру молекулы"
+            },
+            {
+              "id": "D",
+              "text": "Чтобы не привязывать описание входа к расположению проекта на одном компьютере"
+            }
+          ],
+          "shuffle": true,
+          "retry": true,
+          "original_position": 85,
+          "assets": [],
+          "source_blob": "8eb2987db571fcea58d1d4d694c2801f2198bc5d",
+          "global_id": "M02-L01:T07-Q04",
+          "assessment_key": "T07-Q04"
+        },
+        {
+          "position": 8,
+          "id": "T07-Q05",
+          "type": "choice_single",
+          "title": "Характер свидетельства",
+          "file": "publication/stepik/M02-L01/steps/86-T07-Q05.md",
+          "options": [
+            {
+              "id": "A",
+              "text": "measured"
+            },
+            {
+              "id": "B",
+              "text": "calculated"
+            },
+            {
+              "id": "C",
+              "text": "hypothesis"
+            },
+            {
+              "id": "D",
+              "text": "literature"
+            }
+          ],
+          "shuffle": true,
+          "retry": true,
+          "original_position": 86,
+          "assets": [],
+          "source_blob": "00941967b69935561ac45405e990e41dccc4da1e",
+          "global_id": "M02-L01:T07-Q05",
+          "assessment_key": "T07-Q05"
+        },
+        {
+          "position": 9,
+          "id": "T07-Q06",
+          "type": "choice_single",
+          "title": "Фактическое выполнение",
+          "file": "publication/stepik/M02-L01/steps/87-T07-Q06.md",
+          "options": [
+            {
+              "id": "A",
+              "text": "PASS"
+            },
+            {
+              "id": "B",
+              "text": "FAIL"
+            },
+            {
+              "id": "C",
+              "text": "NOT_RUN"
+            },
+            {
+              "id": "D",
+              "text": "Воспроизводимость доказана"
+            }
+          ],
+          "shuffle": true,
+          "retry": true,
+          "original_position": 87,
+          "assets": [],
+          "source_blob": "8dd43edd7f1467dacef1db0e62072892ba2bdc6d",
+          "global_id": "M02-L01:T07-Q06",
+          "assessment_key": "T07-Q06"
+        },
+        {
+          "position": 10,
+          "id": "T07-Q07",
+          "type": "choice_single",
+          "title": "Сравнение окружений",
+          "file": "publication/stepik/M02-L01/steps/88-T07-Q07.md",
+          "options": [
+            {
+              "id": "A",
+              "text": "Нет, пути могут различаться при соблюдении остальных требований"
+            },
+            {
+              "id": "B",
+              "text": "Да, всегда"
+            },
+            {
+              "id": "C",
+              "text": "Да, если используется Linux"
+            },
+            {
+              "id": "D",
+              "text": "Да, если используется Jupyter"
+            }
+          ],
+          "shuffle": true,
+          "retry": true,
+          "original_position": 88,
+          "assets": [],
+          "source_blob": "eb06ec88ff1b2daead61198fd40042a2a6cf16c7",
+          "global_id": "M02-L01:T07-Q07",
+          "assessment_key": "T07-Q07"
+        },
+        {
+          "position": 11,
+          "id": "T07-Q08",
+          "type": "choice_single",
+          "title": "Границы контроля",
+          "file": "publication/stepik/M02-L01/steps/89-T07-Q08.md",
+          "options": [
+            {
+              "id": "A",
+              "text": "Цвет интерфейса"
+            },
+            {
+              "id": "B",
+              "text": "Имя пользователя"
+            },
+            {
+              "id": "C",
+              "text": "Размер изображения"
+            },
+            {
+              "id": "D",
+              "text": "Фактические версии пакетов, интерпретатор и результаты выполнения"
+            }
+          ],
+          "shuffle": true,
+          "retry": true,
+          "original_position": 89,
+          "assets": [],
+          "source_blob": "47a98975350ae224eacc6acd6fdd2c8ab02037ec",
+          "global_id": "M02-L01:T07-Q08",
+          "assessment_key": "T07-Q08"
+        },
+        {
+          "position": 12,
+          "id": "T07-M01",
+          "type": "matching",
+          "title": "Назначение инструментов",
+          "file": "publication/stepik/M02-L01/steps/90-T07-M01.md",
+          "left": [
+            {
+              "id": "L1",
+              "text": "sys.executable"
+            },
+            {
+              "id": "L2",
+              "text": "platform.platform()"
+            },
+            {
+              "id": "L3",
+              "text": "version(\"matplotlib\")"
+            },
+            {
+              "id": "L4",
+              "text": "SHA-256"
+            },
+            {
+              "id": "L5",
+              "text": "created_utc"
+            },
+            {
+              "id": "L6",
+              "text": "append_record()"
+            }
+          ],
+          "right": [
+            {
+              "id": "R1",
+              "text": "Путь интерпретатора"
+            },
+            {
+              "id": "R2",
+              "text": "Описание платформы"
+            },
+            {
+              "id": "R3",
+              "text": "Версия пакета"
+            },
+            {
+              "id": "R4",
+              "text": "Отпечаток байтов"
+            },
+            {
+              "id": "R5",
+              "text": "Время UTC"
+            },
+            {
+              "id": "R6",
+              "text": "Новая версия свидетельства"
+            }
+          ],
+          "shuffle": true,
+          "retry": true,
+          "original_position": 90,
+          "assets": [],
+          "source_blob": "6a471f75cba653a5ba7abd9865659391bce5cf49",
+          "global_id": "M02-L01:T07-M01",
+          "assessment_key": "T07-M01"
+        },
+        {
+          "position": 13,
+          "id": "T07-C01",
+          "type": "open",
+          "title": "Достаточно ли сведений для объяснения расхождения?",
+          "file": "publication/stepik/M02-L01/steps/91-T07-C01.md",
+          "original_position": 91,
+          "assets": [],
+          "source_blob": "3dcb41ad81cc8df67f682dc1fabac50d6ffd9603",
+          "global_id": "M02-L01:T07-C01",
+          "assessment_key": "T07-C01"
+        },
+        {
+          "position": 14,
+          "id": "T07-P01",
+          "type": "practice_text",
+          "title": "Документирование условий собственного исследования",
+          "file": "publication/stepik/M02-L01/steps/92-T07-P01.md",
+          "original_position": 92,
+          "assets": [],
+          "source_blob": "580e015698429b0484e37a930369766edc3f95b3",
+          "global_id": "M02-L01:T07-P01",
+          "assessment_key": null
+        }
+      ]
+    },
+    {
+      "id": "M02-L01-S08",
+      "position": 8,
+      "title": "Передача исследовательского пакета",
+      "step_count": 6,
+      "steps": [
+        {
+          "position": 1,
+          "id": "T08",
+          "type": "text",
+          "title": "Как передать исследование другому специалисту?",
+          "file": "publication/stepik/M02-L01/steps/93-T08.md",
+          "source": "theory/modules/M02/lessons/L01/01n_research_handoff.md",
+          "assets": [
+            "publication/stepik/M02-L01/assets/T08-handoff.html"
+          ],
+          "original_position": 93,
+          "source_blob": "f8982ef692c0f8b01067494628b9837db0905859",
+          "global_id": "M02-L01:T08",
+          "assessment_key": null
+        },
+        {
+          "position": 2,
+          "id": "T08-D01",
+          "type": "text",
+          "title": "Формирование исследовательского пакета",
+          "file": "publication/stepik/M02-L01/steps/94-T08-D01.md",
+          "source": "theory/modules/M02/lessons/L01/01o_research_package.md",
+          "assets": [
+            "publication/stepik/M02-L01/assets/T08-handoff.html"
+          ],
+          "original_position": 94,
+          "source_blob": "518512f4a8181bd6c5fbe7e86e5fabc0075e5a75",
+          "global_id": "M02-L01:T08-D01",
+          "assessment_key": null
+        },
+        {
+          "position": 3,
+          "id": "T08-Q01",
+          "type": "choice_single",
+          "title": "Назначение исследовательского пакета",
+          "file": "publication/stepik/M02-L01/steps/97-T08-Q01.md",
+          "options": [
+            {
+              "id": "A",
+              "text": "Уменьшить размер научных данных"
+            },
+            {
+              "id": "B",
+              "text": "Позволить другому специалисту выполнить и проверить исследование"
+            },
+            {
+              "id": "C",
+              "text": "Заменить научную экспертизу"
+            },
+            {
+              "id": "D",
+              "text": "Скрыть программный код"
+            }
+          ],
+          "shuffle": true,
+          "retry": true,
+          "original_position": 97,
+          "assets": [],
+          "source_blob": "e269d18457cfab2aafc96e2bb08cf692e95e3fd3",
+          "global_id": "M02-L01:T08-Q01",
+          "assessment_key": "T08-Q01"
+        },
+        {
+          "position": 4,
+          "id": "T08-Q02",
+          "type": "choice_single",
+          "title": "Переносимость",
+          "file": "publication/stepik/M02-L01/steps/98-T08-Q02.md",
+          "options": [
+            {
+              "id": "A",
+              "text": "C:/Users/Author/Desktop/data.json"
+            },
+            {
+              "id": "B",
+              "text": "Путь к личному каталогу автора"
+            },
+            {
+              "id": "C",
+              "text": "data/compounds.json относительно корня пакета"
+            },
+            {
+              "id": "D",
+              "text": "Путь к временному каталогу автора"
+            }
+          ],
+          "shuffle": true,
+          "retry": true,
+          "original_position": 98,
+          "assets": [],
+          "source_blob": "b1728d5c67e5f6edd6d0bd55318e0adeaa5bb513",
+          "global_id": "M02-L01:T08-Q02",
+          "assessment_key": "T08-Q02"
+        },
+        {
+          "position": 5,
+          "id": "T08-Q03",
+          "type": "choice_single",
+          "title": "Скрытые зависимости",
+          "file": "publication/stepik/M02-L01/steps/99-T08-Q03.md",
+          "options": [
+            {
+              "id": "A",
+              "text": "Для обнаружения зависимостей от ранее созданного состояния"
+            },
+            {
+              "id": "B",
+              "text": "Для изменения SHA-256 научных данных"
+            },
+            {
+              "id": "C",
+              "text": "Для увеличения точности модели"
+            },
+            {
+              "id": "D",
+              "text": "Для автоматической проверки химической идентичности"
+            }
+          ],
+          "shuffle": true,
+          "retry": true,
+          "original_position": 99,
+          "assets": [],
+          "source_blob": "503ec8d66064324c6b4b9f5bf3040d280378a874",
+          "global_id": "M02-L01:T08-Q03",
+          "assessment_key": "T08-Q03"
+        },
+        {
+          "position": 6,
+          "id": "T08-Q04",
+          "type": "choice_single",
+          "title": "Инструкция README",
+          "file": "publication/stepik/M02-L01/steps/100-T08-Q04.md",
+          "options": [
+            {
+              "id": "A",
+              "text": "Только имя автора"
+            },
+            {
+              "id": "B",
+              "text": "Только итоговые значения"
+            },
+            {
+              "id": "C",
+              "text": "Только скриншоты"
+            },
+            {
+              "id": "D",
+              "text": "Цель, требования, порядок запуска, критерии и ограничения"
+            }
+          ],
+          "shuffle": true,
+          "retry": true,
+          "original_position": 100,
+          "assets": [],
+          "source_blob": "b9551079c86f9de265b090ee010550bff0ad9778",
+          "global_id": "M02-L01:T08-Q04",
+          "assessment_key": "T08-Q04"
+        }
+      ]
+    },
+    {
+      "id": "M02-L01-S09",
+      "position": 9,
+      "title": "Приёмка, итоговый практикум и рефлексия",
+      "step_count": 11,
+      "steps": [
+        {
+          "position": 1,
+          "id": "T08-D02",
+          "type": "text",
+          "title": "Протокол приёмки исследования",
+          "file": "publication/stepik/M02-L01/steps/95-T08-D02.md",
+          "source": "theory/modules/M02/lessons/L01/01p_acceptance_protocol.md",
+          "assets": [
+            "publication/stepik/M02-L01/assets/T08-handoff.html"
+          ],
+          "original_position": 95,
+          "source_blob": "fd25d2ca0e647f8bdc123dab7d5f06774f25083f",
+          "global_id": "M02-L01:T08-D02",
+          "assessment_key": null
+        },
+        {
+          "position": 2,
+          "id": "T08-D03",
+          "type": "text",
+          "title": "Документирование независимой проверки",
+          "file": "publication/stepik/M02-L01/steps/96-T08-D03.md",
+          "source": "theory/modules/M02/lessons/L01/01q_independent_review.md",
+          "assets": [
+            "publication/stepik/M02-L01/assets/T08-handoff.html"
+          ],
+          "original_position": 96,
+          "source_blob": "e070d401fb85b960d6e9f3968defe83151daac6a",
+          "global_id": "M02-L01:T08-D03",
+          "assessment_key": null
+        },
+        {
+          "position": 3,
+          "id": "T08-Q05",
+          "type": "choice_single",
+          "title": "Целостность пакета",
+          "file": "publication/stepik/M02-L01/steps/101-T08-Q05.md",
+          "options": [
+            {
+              "id": "A",
+              "text": "Научная гипотеза доказана"
+            },
+            {
+              "id": "B",
+              "text": "Полученные файлы соответствуют контрольным отпечаткам"
+            },
+            {
+              "id": "C",
+              "text": "Все библиотеки работают"
+            },
+            {
+              "id": "D",
+              "text": "Результат обязательно воспроизведён"
+            }
+          ],
+          "shuffle": true,
+          "retry": true,
+          "original_position": 101,
+          "assets": [],
+          "source_blob": "b030901406445d577fd3d7cab8943fe4da4c9dae",
+          "global_id": "M02-L01:T08-Q05",
+          "assessment_key": "T08-Q05"
+        },
+        {
+          "position": 4,
+          "id": "T08-Q06",
+          "type": "choice_single",
+          "title": "Критерии приёмки",
+          "file": "publication/stepik/M02-L01/steps/102-T08-Q06.md",
+          "options": [
+            {
+              "id": "A",
+              "text": "После обнаружения ошибки"
+            },
+            {
+              "id": "B",
+              "text": "Когда результат не укладывается в допуск"
+            },
+            {
+              "id": "C",
+              "text": "До повторного выполнения"
+            },
+            {
+              "id": "D",
+              "text": "Только после публикации"
+            }
+          ],
+          "shuffle": true,
+          "retry": true,
+          "original_position": 102,
+          "assets": [],
+          "source_blob": "9845473905d15f65af836b373cb02fa5e4b7d4b3",
+          "global_id": "M02-L01:T08-Q06",
+          "assessment_key": "T08-Q06"
+        },
+        {
+          "position": 5,
+          "id": "T08-Q07",
+          "type": "choice_single",
+          "title": "Независимая проверка",
+          "file": "publication/stepik/M02-L01/steps/103-T08-Q07.md",
+          "options": [
+            {
+              "id": "A",
+              "text": "Сохранить его и создать отдельную запись проверки"
+            },
+            {
+              "id": "B",
+              "text": "Перезаписать новым результатом"
+            },
+            {
+              "id": "C",
+              "text": "Удалить при наличии расхождения"
+            },
+            {
+              "id": "D",
+              "text": "Заменить средним значением"
+            }
+          ],
+          "shuffle": true,
+          "retry": true,
+          "original_position": 103,
+          "assets": [],
+          "source_blob": "1a4b3a08daea99a1b616f61b74aeda5ce37712e5",
+          "global_id": "M02-L01:T08-Q07",
+          "assessment_key": "T08-Q07"
+        },
+        {
+          "position": 6,
+          "id": "T08-Q08",
+          "type": "choice_single",
+          "title": "Научная достоверность",
+          "file": "publication/stepik/M02-L01/steps/104-T08-Q08.md",
+          "options": [
+            {
+              "id": "A",
+              "text": "Научная достоверность доказана"
+            },
+            {
+              "id": "B",
+              "text": "Исходные данные исправлены"
+            },
+            {
+              "id": "C",
+              "text": "Ошибка автоматически устранена"
+            },
+            {
+              "id": "D",
+              "text": "Ошибка может быть воспроизводимой"
+            }
+          ],
+          "shuffle": true,
+          "retry": true,
+          "original_position": 104,
+          "assets": [],
+          "source_blob": "3754beeb6c936398fb040827370c4b10bdae54ee",
+          "global_id": "M02-L01:T08-Q08",
+          "assessment_key": "T08-Q08"
+        },
+        {
+          "position": 7,
+          "id": "T08-N01",
+          "type": "numeric",
+          "title": "Абсолютное расхождение MAE",
+          "file": "publication/stepik/M02-L01/steps/105-T08-N01.md",
+          "unit": "",
+          "retry": true,
+          "original_position": 105,
+          "assets": [],
+          "source_blob": "b72eee7f0f1f9fee75ad81f27caaf5023187087c",
+          "global_id": "M02-L01:T08-N01",
+          "assessment_key": "T08-N01"
+        },
+        {
+          "position": 8,
+          "id": "T08-S01",
+          "type": "sorting",
+          "title": "Последовательность независимого воспроизведения",
+          "file": "publication/stepik/M02-L01/steps/106-T08-S01.md",
+          "items": [
+            {
+              "id": "S1",
+              "text": "Сравнить полученные результаты с критериями"
+            },
+            {
+              "id": "S2",
+              "text": "Проверить целостность исходных файлов"
+            },
+            {
+              "id": "S3",
+              "text": "Зарегистрировать протокол проверки"
+            },
+            {
+              "id": "S4",
+              "text": "Изучить README и критерии приёмки"
+            },
+            {
+              "id": "S5",
+              "text": "Проверить программный код и подготовить среду"
+            },
+            {
+              "id": "S6",
+              "text": "Выполнить программу"
+            }
+          ],
+          "shuffle": true,
+          "retry": true,
+          "original_position": 106,
+          "assets": [],
+          "source_blob": "38b479d07153467d38c39151fb78994df025838f",
+          "global_id": "M02-L01:T08-S01",
+          "assessment_key": "T08-S01"
+        },
+        {
+          "position": 9,
+          "id": "T08-C01",
+          "type": "open",
+          "title": "Можно ли принять исследование?",
+          "file": "publication/stepik/M02-L01/steps/107-T08-C01.md",
+          "original_position": 107,
+          "assets": [],
+          "source_blob": "4751403d04410dbb066b8cbfa83a43eb8711128f",
+          "global_id": "M02-L01:T08-C01",
+          "assessment_key": "T08-C01"
+        },
+        {
+          "position": 10,
+          "id": "T08-P01",
+          "type": "practice_text",
+          "title": "Подготовка и передача собственного вычислительного исследования",
+          "file": "publication/stepik/M02-L01/steps/108-T08-P01.md",
+          "original_position": 108,
+          "assets": [],
+          "source_blob": "5f92aac809e39416ecd38d6925c94e1fe9105776",
+          "global_id": "M02-L01:T08-P01",
+          "assessment_key": null
+        },
+        {
+          "position": 11,
+          "id": "T08-R01",
+          "type": "reflection",
+          "title": "Итоговая рефлексия",
+          "file": "publication/stepik/M02-L01/steps/109-T08-R01.md",
+          "original_position": 109,
+          "assets": [],
+          "source_blob": "01aa69fa8a7c3c48f63c6e2de26f860e6455d884",
+          "global_id": "M02-L01:T08-R01",
+          "assessment_key": "T08-R01"
+        }
+      ]
+    }
+  ]
+}

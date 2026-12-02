@@ -32,6 +32,17 @@ jobs:
             tmp/ci-m01-manual/learner.zip
             tmp/ci-m01-manual/build-report.json
           if-no-files-found: error
+      - name: M02-L01 offline publication and handoff regression
+        run: uv run --project scripts/environment --frozen --group chem python -m unittest discover -s parser/tests -p test_m02_l01_manual.py -v
+      - name: Build M02-L01 offline publication archives
+        run: uv run --project scripts/environment --frozen --group chem python parser/build_m02_l01_manual.py --out tmp/ci-m02-l01-manual
+      - uses: actions/upload-artifact@v4
+        with:
+          name: m02-l01-learner-publication-${{ matrix.os }}
+          path: |
+            tmp/ci-m02-l01-manual/learner.zip
+            tmp/ci-m02-l01-manual/build-report.json
+          if-no-files-found: error
       - run: python scripts/check_les_audit.py
       - run: node web-training/tests/les-regression.cjs
       - run: uv run --project scripts/environment --frozen --group chem python scripts/check_sources.py
