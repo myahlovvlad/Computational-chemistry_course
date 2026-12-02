@@ -561,6 +561,111 @@
       ],
       "grading": "manual_or_self_assessment",
       "show_after_attempt": true
+    },
+    "T07-Q01": {
+      "correct_option_ids": [
+        "B"
+      ],
+      "feedback": "Метаданные обеспечивают интерпретацию и прослеживаемость.",
+      "grading": "exact_set",
+      "show_after_attempt": true
+    },
+    "T07-Q02": {
+      "correct_option_ids": [
+        "C"
+      ],
+      "feedback": "Паспорт содержит отпечаток и описание входного файла.",
+      "grading": "exact_set",
+      "show_after_attempt": true
+    },
+    "T07-Q03": {
+      "correct_option_ids": [
+        "A"
+      ],
+      "feedback": "version читает метаданные установленного пакета.",
+      "grading": "exact_set",
+      "show_after_attempt": true
+    },
+    "T07-Q04": {
+      "correct_option_ids": [
+        "D"
+      ],
+      "feedback": "Относительный путь переносим между каталогами проекта.",
+      "grading": "exact_set",
+      "show_after_attempt": true
+    },
+    "T07-Q05": {
+      "correct_option_ids": [
+        "B"
+      ],
+      "feedback": "Тип отражает вычисление, а не измерение.",
+      "grading": "exact_set",
+      "show_after_attempt": true
+    },
+    "T07-Q06": {
+      "correct_option_ids": [
+        "C"
+      ],
+      "feedback": "Без выполнения нет наблюдения.",
+      "grading": "exact_set",
+      "show_after_attempt": true
+    },
+    "T07-Q07": {
+      "correct_option_ids": [
+        "A"
+      ],
+      "feedback": "Проверяйте условия и фактические результаты.",
+      "grading": "exact_set",
+      "show_after_attempt": true
+    },
+    "T07-Q08": {
+      "correct_option_ids": [
+        "D"
+      ],
+      "feedback": "Отпечаток lock-файла не удостоверяет установленную среду.",
+      "grading": "exact_set",
+      "show_after_attempt": true
+    },
+    "T07-M01": {
+      "pairs": [
+        {
+          "left_id": "L1",
+          "right_id": "R1"
+        },
+        {
+          "left_id": "L2",
+          "right_id": "R2"
+        },
+        {
+          "left_id": "L3",
+          "right_id": "R3"
+        },
+        {
+          "left_id": "L4",
+          "right_id": "R4"
+        },
+        {
+          "left_id": "L5",
+          "right_id": "R5"
+        },
+        {
+          "left_id": "L6",
+          "right_id": "R6"
+        }
+      ],
+      "grading": "exact_pairs",
+      "show_after_attempt": true
+    },
+    "T07-C01": {
+      "criteria": [
+        "Не сделан причинный вывод только по ОС",
+        "Запрошены фактические версии и отбор",
+        "Проверены определение метрики и состав выборки",
+        "Предложен контролируемый повтор с изменением одного фактора",
+        "Отделены гипотеза и наблюдение"
+      ],
+      "grading": "manual_or_self_assessment",
+      "show_after_attempt": true
     }
   }
 }

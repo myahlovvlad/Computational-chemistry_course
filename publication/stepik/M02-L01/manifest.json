@@ -4,14 +4,14 @@
   "title": "Воспроизводимая среда",
   "publication_status": "PARTIAL_AUTHOR_APPROVED",
   "adapter_status": "NOT_RUN",
-  "step_count": 78,
+  "step_count": 92,
   "counts": {
-    "text": 10,
-    "choice_single": 46,
+    "text": 13,
+    "choice_single": 54,
     "numeric": 8,
-    "open": 7,
-    "matching": 2,
-    "practice_text": 5
+    "open": 8,
+    "matching": 3,
+    "practice_text": 6
   },
   "steps": [
     {
@@ -1627,6 +1627,330 @@
       "type": "practice_text",
       "title": "Контроль целостности исходных научных данных",
       "file": "steps/78-T06-P01.md"
+    },
+    {
+      "position": 79,
+      "id": "T07",
+      "type": "text",
+      "title": "Как документировать условия вычислительного исследования?",
+      "file": "steps/79-T07.md",
+      "source": "theory/modules/M02/lessons/L01/01k_research_documentation.md",
+      "assets": [
+        "assets/T07-documentation.html"
+      ]
+    },
+    {
+      "position": 80,
+      "id": "T07-D01",
+      "type": "text",
+      "title": "Паспорт исходных данных",
+      "file": "steps/80-T07-D01.md",
+      "source": "theory/modules/M02/lessons/L01/01l_input_manifest.md",
+      "assets": [
+        "assets/T07-documentation.html"
+      ]
+    },
+    {
+      "position": 81,
+      "id": "T07-D02",
+      "type": "text",
+      "title": "Паспорт среды и вычислительное свидетельство",
+      "file": "steps/81-T07-D02.md",
+      "source": "theory/modules/M02/lessons/L01/01m_environment_evidence.md",
+      "assets": [
+        "assets/T07-documentation.html"
+      ]
+    },
+    {
+      "position": 82,
+      "id": "T07-Q01",
+      "type": "choice_single",
+      "title": "Метаданные",
+      "file": "steps/82-T07-Q01.md",
+      "options": [
+        {
+          "id": "A",
+          "text": "Только вычисленная MAE"
+        },
+        {
+          "id": "B",
+          "text": "Сведения об источнике, единицах и условиях получения данных"
+        },
+        {
+          "id": "C",
+          "text": "Только химические формулы"
+        },
+        {
+          "id": "D",
+          "text": "Только прогнозируемая растворимость"
+        }
+      ],
+      "shuffle": true,
+      "retry": true
+    },
+    {
+      "position": 83,
+      "id": "T07-Q02",
+      "type": "choice_single",
+      "title": "Паспорт исходных данных",
+      "file": "steps/83-T07-Q02.md",
+      "options": [
+        {
+          "id": "A",
+          "text": "environment.json"
+        },
+        {
+          "id": "B",
+          "text": "README.md"
+        },
+        {
+          "id": "C",
+          "text": "input_manifest.json"
+        },
+        {
+          "id": "D",
+          "text": "Файл изображения графика"
+        }
+      ],
+      "shuffle": true,
+      "retry": true
+    },
+    {
+      "position": 84,
+      "id": "T07-Q03",
+      "type": "choice_single",
+      "title": "Паспорт среды",
+      "file": "steps/84-T07-Q03.md",
+      "options": [
+        {
+          "id": "A",
+          "text": "version(\"matplotlib\")"
+        },
+        {
+          "id": "B",
+          "text": "len(matplotlib)"
+        },
+        {
+          "id": "C",
+          "text": "print(384.4)"
+        },
+        {
+          "id": "D",
+          "text": "hashlib.sha256(matplotlib)"
+        }
+      ],
+      "shuffle": true,
+      "retry": true
+    },
+    {
+      "position": 85,
+      "id": "T07-Q04",
+      "type": "choice_single",
+      "title": "Относительные пути",
+      "file": "steps/85-T07-Q04.md",
+      "options": [
+        {
+          "id": "A",
+          "text": "Чтобы уменьшить MAE"
+        },
+        {
+          "id": "B",
+          "text": "Чтобы зашифровать данные"
+        },
+        {
+          "id": "C",
+          "text": "Чтобы изменить структуру молекулы"
+        },
+        {
+          "id": "D",
+          "text": "Чтобы не привязывать описание входа к расположению проекта на одном компьютере"
+        }
+      ],
+      "shuffle": true,
+      "retry": true
+    },
+    {
+      "position": 86,
+      "id": "T07-Q05",
+      "type": "choice_single",
+      "title": "Характер свидетельства",
+      "file": "steps/86-T07-Q05.md",
+      "options": [
+        {
+          "id": "A",
+          "text": "measured"
+        },
+        {
+          "id": "B",
+          "text": "calculated"
+        },
+        {
+          "id": "C",
+          "text": "hypothesis"
+        },
+        {
+          "id": "D",
+          "text": "literature"
+        }
+      ],
+      "shuffle": true,
+      "retry": true
+    },
+    {
+      "position": 87,
+      "id": "T07-Q06",
+      "type": "choice_single",
+      "title": "Фактическое выполнение",
+      "file": "steps/87-T07-Q06.md",
+      "options": [
+        {
+          "id": "A",
+          "text": "PASS"
+        },
+        {
+          "id": "B",
+          "text": "FAIL"
+        },
+        {
+          "id": "C",
+          "text": "NOT_RUN"
+        },
+        {
+          "id": "D",
+          "text": "Воспроизводимость доказана"
+        }
+      ],
+      "shuffle": true,
+      "retry": true
+    },
+    {
+      "position": 88,
+      "id": "T07-Q07",
+      "type": "choice_single",
+      "title": "Сравнение окружений",
+      "file": "steps/88-T07-Q07.md",
+      "options": [
+        {
+          "id": "A",
+          "text": "Нет, пути могут различаться при соблюдении остальных требований"
+        },
+        {
+          "id": "B",
+          "text": "Да, всегда"
+        },
+        {
+          "id": "C",
+          "text": "Да, если используется Linux"
+        },
+        {
+          "id": "D",
+          "text": "Да, если используется Jupyter"
+        }
+      ],
+      "shuffle": true,
+      "retry": true
+    },
+    {
+      "position": 89,
+      "id": "T07-Q08",
+      "type": "choice_single",
+      "title": "Границы контроля",
+      "file": "steps/89-T07-Q08.md",
+      "options": [
+        {
+          "id": "A",
+          "text": "Цвет интерфейса"
+        },
+        {
+          "id": "B",
+          "text": "Имя пользователя"
+        },
+        {
+          "id": "C",
+          "text": "Размер изображения"
+        },
+        {
+          "id": "D",
+          "text": "Фактические версии пакетов, интерпретатор и результаты выполнения"
+        }
+      ],
+      "shuffle": true,
+      "retry": true
+    },
+    {
+      "position": 90,
+      "id": "T07-M01",
+      "type": "matching",
+      "title": "Назначение инструментов",
+      "file": "steps/90-T07-M01.md",
+      "left": [
+        {
+          "id": "L1",
+          "text": "sys.executable"
+        },
+        {
+          "id": "L2",
+          "text": "platform.platform()"
+        },
+        {
+          "id": "L3",
+          "text": "version(\"matplotlib\")"
+        },
+        {
+          "id": "L4",
+          "text": "SHA-256"
+        },
+        {
+          "id": "L5",
+          "text": "created_utc"
+        },
+        {
+          "id": "L6",
+          "text": "append_record()"
+        }
+      ],
+      "right": [
+        {
+          "id": "R1",
+          "text": "Путь интерпретатора"
+        },
+        {
+          "id": "R2",
+          "text": "Описание платформы"
+        },
+        {
+          "id": "R3",
+          "text": "Версия пакета"
+        },
+        {
+          "id": "R4",
+          "text": "Отпечаток байтов"
+        },
+        {
+          "id": "R5",
+          "text": "Время UTC"
+        },
+        {
+          "id": "R6",
+          "text": "Новая версия свидетельства"
+        }
+      ],
+      "shuffle": true,
+      "retry": true
+    },
+    {
+      "position": 91,
+      "id": "T07-C01",
+      "type": "open",
+      "title": "Достаточно ли сведений для объяснения расхождения?",
+      "file": "steps/91-T07-C01.md"
+    },
+    {
+      "position": 92,
+      "id": "T07-P01",
+      "type": "practice_text",
+      "title": "Документирование условий собственного исследования",
+      "file": "steps/92-T07-P01.md"
     }
   ]
 }
