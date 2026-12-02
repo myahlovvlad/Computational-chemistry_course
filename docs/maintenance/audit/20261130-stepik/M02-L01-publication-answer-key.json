@@ -666,6 +666,110 @@
       ],
       "grading": "manual_or_self_assessment",
       "show_after_attempt": true
+    },
+    "T08-Q01": {
+      "correct_option_ids": [
+        "B"
+      ],
+      "feedback": "Пакет передаёт условия получения результата и способ проверки.",
+      "grading": "exact_set",
+      "show_after_attempt": true
+    },
+    "T08-Q02": {
+      "correct_option_ids": [
+        "C"
+      ],
+      "feedback": "Относительный путь переносим при правильном определении корня.",
+      "grading": "exact_set",
+      "show_after_attempt": true
+    },
+    "T08-Q03": {
+      "correct_option_ids": [
+        "A"
+      ],
+      "feedback": "Перезапуск очищает состояние ядра.",
+      "grading": "exact_set",
+      "show_after_attempt": true
+    },
+    "T08-Q04": {
+      "correct_option_ids": [
+        "D"
+      ],
+      "feedback": "Получатель должен иметь возможность самостоятельно выполнить работу.",
+      "grading": "exact_set",
+      "show_after_attempt": true
+    },
+    "T08-Q05": {
+      "correct_option_ids": [
+        "B"
+      ],
+      "feedback": "Целостность не заменяет исполнение и экспертизу.",
+      "grading": "exact_set",
+      "show_after_attempt": true
+    },
+    "T08-Q06": {
+      "correct_option_ids": [
+        "C"
+      ],
+      "feedback": "Критерии заранее, чтобы избежать подгонки.",
+      "grading": "exact_set",
+      "show_after_attempt": true
+    },
+    "T08-Q07": {
+      "correct_option_ids": [
+        "A"
+      ],
+      "feedback": "Отдельные записи сохраняют прослеживаемость.",
+      "grading": "exact_set",
+      "show_after_attempt": true
+    },
+    "T08-Q08": {
+      "correct_option_ids": [
+        "D"
+      ],
+      "feedback": "Воспроизводимость и научная корректность — разные свойства.",
+      "grading": "exact_set",
+      "show_after_attempt": true
+    },
+    "T08-N01": {
+      "value": 0.007,
+      "unit": "",
+      "absolute_tolerance": 1e-9,
+      "feedback": "|0,705−0,698|=0,007; при допуске 0,003 критерий не выполнен.",
+      "grading": "numeric_absolute_tolerance",
+      "show_after_attempt": true
+    },
+    "T08-S01": {
+      "correct_order": [
+        "S4",
+        "S2",
+        "S5",
+        "S6",
+        "S1",
+        "S3"
+      ],
+      "grading": "exact_order",
+      "show_after_attempt": true,
+      "feedback": "Сначала инструкция и доверенный реестр, затем проверка кода/среды, запуск, сравнение и протокол."
+    },
+    "T08-C01": {
+      "criteria": [
+        "ΔMAE=0,007 > 0,003",
+        "Совпадение RMSE не компенсирует нарушение MAE",
+        "Причина не установлена",
+        "Проверены выборка, параметры, остатки и фактическая среда",
+        "Научная экспертиза отдельно"
+      ],
+      "grading": "manual_or_self_assessment",
+      "show_after_attempt": true
+    },
+    "T08-R01": {
+      "criteria": [
+        "Названы конкретные изменения рабочего процесса",
+        "Границы проверенного отделены от неподтверждённого"
+      ],
+      "grading": "ungraded_reflection",
+      "show_after_attempt": true
     }
   }
 }

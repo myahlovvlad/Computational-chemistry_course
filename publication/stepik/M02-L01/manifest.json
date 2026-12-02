@@ -2,16 +2,18 @@
   "schema": "stepik-manual-publication-v1",
   "lesson_id": "M02-L01",
   "title": "Воспроизводимая среда",
-  "publication_status": "PARTIAL_AUTHOR_APPROVED",
+  "publication_status": "AUTHOR_APPROVED_MANUAL_SOURCE",
   "adapter_status": "NOT_RUN",
-  "step_count": 92,
+  "step_count": 109,
   "counts": {
-    "text": 13,
-    "choice_single": 54,
-    "numeric": 8,
-    "open": 8,
+    "text": 17,
+    "choice_single": 62,
+    "numeric": 9,
+    "open": 9,
     "matching": 3,
-    "practice_text": 6
+    "practice_text": 7,
+    "sorting": 1,
+    "reflection": 1
   },
   "steps": [
     {
@@ -1951,6 +1953,331 @@
       "type": "practice_text",
       "title": "Документирование условий собственного исследования",
       "file": "steps/92-T07-P01.md"
+    },
+    {
+      "position": 93,
+      "id": "T08",
+      "type": "text",
+      "title": "Как передать исследование другому специалисту?",
+      "file": "steps/93-T08.md",
+      "source": "theory/modules/M02/lessons/L01/01n_research_handoff.md",
+      "assets": [
+        "assets/T08-handoff.html"
+      ]
+    },
+    {
+      "position": 94,
+      "id": "T08-D01",
+      "type": "text",
+      "title": "Формирование исследовательского пакета",
+      "file": "steps/94-T08-D01.md",
+      "source": "theory/modules/M02/lessons/L01/01o_research_package.md",
+      "assets": [
+        "assets/T08-handoff.html"
+      ]
+    },
+    {
+      "position": 95,
+      "id": "T08-D02",
+      "type": "text",
+      "title": "Протокол приёмки исследования",
+      "file": "steps/95-T08-D02.md",
+      "source": "theory/modules/M02/lessons/L01/01p_acceptance_protocol.md",
+      "assets": [
+        "assets/T08-handoff.html"
+      ]
+    },
+    {
+      "position": 96,
+      "id": "T08-D03",
+      "type": "text",
+      "title": "Документирование независимой проверки",
+      "file": "steps/96-T08-D03.md",
+      "source": "theory/modules/M02/lessons/L01/01q_independent_review.md",
+      "assets": [
+        "assets/T08-handoff.html"
+      ]
+    },
+    {
+      "position": 97,
+      "id": "T08-Q01",
+      "type": "choice_single",
+      "title": "Назначение исследовательского пакета",
+      "file": "steps/97-T08-Q01.md",
+      "options": [
+        {
+          "id": "A",
+          "text": "Уменьшить размер научных данных"
+        },
+        {
+          "id": "B",
+          "text": "Позволить другому специалисту выполнить и проверить исследование"
+        },
+        {
+          "id": "C",
+          "text": "Заменить научную экспертизу"
+        },
+        {
+          "id": "D",
+          "text": "Скрыть программный код"
+        }
+      ],
+      "shuffle": true,
+      "retry": true
+    },
+    {
+      "position": 98,
+      "id": "T08-Q02",
+      "type": "choice_single",
+      "title": "Переносимость",
+      "file": "steps/98-T08-Q02.md",
+      "options": [
+        {
+          "id": "A",
+          "text": "C:/Users/Author/Desktop/data.json"
+        },
+        {
+          "id": "B",
+          "text": "Путь к личному каталогу автора"
+        },
+        {
+          "id": "C",
+          "text": "data/compounds.json относительно корня пакета"
+        },
+        {
+          "id": "D",
+          "text": "Путь к временному каталогу автора"
+        }
+      ],
+      "shuffle": true,
+      "retry": true
+    },
+    {
+      "position": 99,
+      "id": "T08-Q03",
+      "type": "choice_single",
+      "title": "Скрытые зависимости",
+      "file": "steps/99-T08-Q03.md",
+      "options": [
+        {
+          "id": "A",
+          "text": "Для обнаружения зависимостей от ранее созданного состояния"
+        },
+        {
+          "id": "B",
+          "text": "Для изменения SHA-256 научных данных"
+        },
+        {
+          "id": "C",
+          "text": "Для увеличения точности модели"
+        },
+        {
+          "id": "D",
+          "text": "Для автоматической проверки химической идентичности"
+        }
+      ],
+      "shuffle": true,
+      "retry": true
+    },
+    {
+      "position": 100,
+      "id": "T08-Q04",
+      "type": "choice_single",
+      "title": "Инструкция README",
+      "file": "steps/100-T08-Q04.md",
+      "options": [
+        {
+          "id": "A",
+          "text": "Только имя автора"
+        },
+        {
+          "id": "B",
+          "text": "Только итоговые значения"
+        },
+        {
+          "id": "C",
+          "text": "Только скриншоты"
+        },
+        {
+          "id": "D",
+          "text": "Цель, требования, порядок запуска, критерии и ограничения"
+        }
+      ],
+      "shuffle": true,
+      "retry": true
+    },
+    {
+      "position": 101,
+      "id": "T08-Q05",
+      "type": "choice_single",
+      "title": "Целостность пакета",
+      "file": "steps/101-T08-Q05.md",
+      "options": [
+        {
+          "id": "A",
+          "text": "Научная гипотеза доказана"
+        },
+        {
+          "id": "B",
+          "text": "Полученные файлы соответствуют контрольным отпечаткам"
+        },
+        {
+          "id": "C",
+          "text": "Все библиотеки работают"
+        },
+        {
+          "id": "D",
+          "text": "Результат обязательно воспроизведён"
+        }
+      ],
+      "shuffle": true,
+      "retry": true
+    },
+    {
+      "position": 102,
+      "id": "T08-Q06",
+      "type": "choice_single",
+      "title": "Критерии приёмки",
+      "file": "steps/102-T08-Q06.md",
+      "options": [
+        {
+          "id": "A",
+          "text": "После обнаружения ошибки"
+        },
+        {
+          "id": "B",
+          "text": "Когда результат не укладывается в допуск"
+        },
+        {
+          "id": "C",
+          "text": "До повторного выполнения"
+        },
+        {
+          "id": "D",
+          "text": "Только после публикации"
+        }
+      ],
+      "shuffle": true,
+      "retry": true
+    },
+    {
+      "position": 103,
+      "id": "T08-Q07",
+      "type": "choice_single",
+      "title": "Независимая проверка",
+      "file": "steps/103-T08-Q07.md",
+      "options": [
+        {
+          "id": "A",
+          "text": "Сохранить его и создать отдельную запись проверки"
+        },
+        {
+          "id": "B",
+          "text": "Перезаписать новым результатом"
+        },
+        {
+          "id": "C",
+          "text": "Удалить при наличии расхождения"
+        },
+        {
+          "id": "D",
+          "text": "Заменить средним значением"
+        }
+      ],
+      "shuffle": true,
+      "retry": true
+    },
+    {
+      "position": 104,
+      "id": "T08-Q08",
+      "type": "choice_single",
+      "title": "Научная достоверность",
+      "file": "steps/104-T08-Q08.md",
+      "options": [
+        {
+          "id": "A",
+          "text": "Научная достоверность доказана"
+        },
+        {
+          "id": "B",
+          "text": "Исходные данные исправлены"
+        },
+        {
+          "id": "C",
+          "text": "Ошибка автоматически устранена"
+        },
+        {
+          "id": "D",
+          "text": "Ошибка может быть воспроизводимой"
+        }
+      ],
+      "shuffle": true,
+      "retry": true
+    },
+    {
+      "position": 105,
+      "id": "T08-N01",
+      "type": "numeric",
+      "title": "Абсолютное расхождение MAE",
+      "file": "steps/105-T08-N01.md",
+      "unit": "",
+      "retry": true
+    },
+    {
+      "position": 106,
+      "id": "T08-S01",
+      "type": "sorting",
+      "title": "Последовательность независимого воспроизведения",
+      "file": "steps/106-T08-S01.md",
+      "items": [
+        {
+          "id": "S1",
+          "text": "Сравнить полученные результаты с критериями"
+        },
+        {
+          "id": "S2",
+          "text": "Проверить целостность исходных файлов"
+        },
+        {
+          "id": "S3",
+          "text": "Зарегистрировать протокол проверки"
+        },
+        {
+          "id": "S4",
+          "text": "Изучить README и критерии приёмки"
+        },
+        {
+          "id": "S5",
+          "text": "Проверить программный код и подготовить среду"
+        },
+        {
+          "id": "S6",
+          "text": "Выполнить программу"
+        }
+      ],
+      "shuffle": true,
+      "retry": true
+    },
+    {
+      "position": 107,
+      "id": "T08-C01",
+      "type": "open",
+      "title": "Можно ли принять исследование?",
+      "file": "steps/107-T08-C01.md"
+    },
+    {
+      "position": 108,
+      "id": "T08-P01",
+      "type": "practice_text",
+      "title": "Подготовка и передача собственного вычислительного исследования",
+      "file": "steps/108-T08-P01.md"
+    },
+    {
+      "position": 109,
+      "id": "T08-R01",
+      "type": "reflection",
+      "title": "Итоговая рефлексия",
+      "file": "steps/109-T08-R01.md"
     }
   ]
 }
