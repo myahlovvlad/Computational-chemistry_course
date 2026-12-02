@@ -4,14 +4,14 @@
   "title": "Воспроизводимая среда",
   "publication_status": "PARTIAL_AUTHOR_APPROVED",
   "adapter_status": "NOT_RUN",
-  "step_count": 64,
+  "step_count": 78,
   "counts": {
-    "text": 8,
-    "choice_single": 38,
-    "numeric": 6,
-    "open": 6,
+    "text": 10,
+    "choice_single": 46,
+    "numeric": 8,
+    "open": 7,
     "matching": 2,
-    "practice_text": 4
+    "practice_text": 5
   },
   "steps": [
     {
@@ -1357,6 +1357,276 @@
       "type": "practice_text",
       "title": "Чтение и первичная проверка научных данных",
       "file": "steps/64-T05-P01.md"
+    },
+    {
+      "position": 65,
+      "id": "T06",
+      "type": "text",
+      "title": "Как обнаружить изменение исходного файла?",
+      "file": "steps/65-T06.md",
+      "source": "theory/modules/M02/lessons/L01/01i_file_integrity.md",
+      "assets": [
+        "assets/T06-file-integrity.html"
+      ]
+    },
+    {
+      "position": 66,
+      "id": "T06-D01",
+      "type": "text",
+      "title": "Контроль целостности научных данных",
+      "file": "steps/66-T06-D01.md",
+      "source": "theory/modules/M02/lessons/L01/01j_hash_experiment.md",
+      "assets": [
+        "assets/T06-file-integrity.html"
+      ]
+    },
+    {
+      "position": 67,
+      "id": "T06-Q01",
+      "type": "choice_single",
+      "title": "Назначение SHA-256",
+      "file": "steps/67-T06-Q01.md",
+      "options": [
+        {
+          "id": "A",
+          "text": "Для определения растворимости"
+        },
+        {
+          "id": "B",
+          "text": "Для получения контрольного цифрового отпечатка содержимого"
+        },
+        {
+          "id": "C",
+          "text": "Для восстановления удалённого файла"
+        },
+        {
+          "id": "D",
+          "text": "Для автоматической проверки гипотезы"
+        }
+      ],
+      "shuffle": true,
+      "retry": true
+    },
+    {
+      "position": 68,
+      "id": "T06-Q02",
+      "type": "choice_single",
+      "title": "Детерминированность",
+      "file": "steps/68-T06-Q02.md",
+      "options": [
+        {
+          "id": "A",
+          "text": "Обязательно различными"
+        },
+        {
+          "id": "B",
+          "text": "Зависящими от имён"
+        },
+        {
+          "id": "C",
+          "text": "Одинаковыми"
+        },
+        {
+          "id": "D",
+          "text": "Зависящими от монитора"
+        }
+      ],
+      "shuffle": true,
+      "retry": true
+    },
+    {
+      "position": 69,
+      "id": "T06-Q03",
+      "type": "choice_single",
+      "title": "Размер хеша",
+      "file": "steps/69-T06-Q03.md",
+      "options": [
+        {
+          "id": "A",
+          "text": "64 символа"
+        },
+        {
+          "id": "B",
+          "text": "32 символа"
+        },
+        {
+          "id": "C",
+          "text": "256 символов"
+        },
+        {
+          "id": "D",
+          "text": "Зависит от размера файла"
+        }
+      ],
+      "shuffle": true,
+      "retry": true
+    },
+    {
+      "position": 70,
+      "id": "T06-Q04",
+      "type": "choice_single",
+      "title": "Хеширование и шифрование",
+      "file": "steps/70-T06-Q04.md",
+      "options": [
+        {
+          "id": "A",
+          "text": "Да, всегда"
+        },
+        {
+          "id": "B",
+          "text": "Да, если JSON"
+        },
+        {
+          "id": "C",
+          "text": "Да, если известен размер"
+        },
+        {
+          "id": "D",
+          "text": "Нет, хеш не является обратимым представлением файла"
+        }
+      ],
+      "shuffle": true,
+      "retry": true
+    },
+    {
+      "position": 71,
+      "id": "T06-Q05",
+      "type": "choice_single",
+      "title": "Изменение форматирования",
+      "file": "steps/71-T06-Q05.md",
+      "options": [
+        {
+          "id": "A",
+          "text": "Байты и хеш обязательно прежние"
+        },
+        {
+          "id": "B",
+          "text": "Байты изменятся, хеш практически наверняка изменится, разобранный объект равен"
+        },
+        {
+          "id": "C",
+          "text": "JSON обязательно некорректен"
+        },
+        {
+          "id": "D",
+          "text": "Все свойства вещества изменятся"
+        }
+      ],
+      "shuffle": true,
+      "retry": true
+    },
+    {
+      "position": 72,
+      "id": "T06-Q06",
+      "type": "choice_single",
+      "title": "Изменение научного значения",
+      "file": "steps/72-T06-Q06.md",
+      "options": [
+        {
+          "id": "A",
+          "text": "Только имя"
+        },
+        {
+          "id": "B",
+          "text": "Только ОС"
+        },
+        {
+          "id": "C",
+          "text": "Значение поля и байтовое представление"
+        },
+        {
+          "id": "D",
+          "text": "Ничего, если файл открывается"
+        }
+      ],
+      "shuffle": true,
+      "retry": true
+    },
+    {
+      "position": 73,
+      "id": "T06-Q07",
+      "type": "choice_single",
+      "title": "Границы проверки",
+      "file": "steps/73-T06-Q07.md",
+      "options": [
+        {
+          "id": "A",
+          "text": "Нет, целостность не заменяет научную проверку"
+        },
+        {
+          "id": "B",
+          "text": "Да, всегда"
+        },
+        {
+          "id": "C",
+          "text": "Да, если 64 символа"
+        },
+        {
+          "id": "D",
+          "text": "Да, если Python 3.12"
+        }
+      ],
+      "shuffle": true,
+      "retry": true
+    },
+    {
+      "position": 74,
+      "id": "T06-Q08",
+      "type": "choice_single",
+      "title": "Диагностика расхождения",
+      "file": "steps/74-T06-Q08.md",
+      "options": [
+        {
+          "id": "A",
+          "text": "Немедленно заменить эталон"
+        },
+        {
+          "id": "B",
+          "text": "Удалить большие ошибки"
+        },
+        {
+          "id": "C",
+          "text": "Игнорировать"
+        },
+        {
+          "id": "D",
+          "text": "Остановить расчёт и проверить происхождение и характер изменения"
+        }
+      ],
+      "shuffle": true,
+      "retry": true
+    },
+    {
+      "position": 75,
+      "id": "T06-N01",
+      "type": "numeric",
+      "title": "Длина хеша",
+      "file": "steps/75-T06-N01.md",
+      "unit": "",
+      "retry": true
+    },
+    {
+      "position": 76,
+      "id": "T06-N02",
+      "type": "numeric",
+      "title": "Изменение размера файла",
+      "file": "steps/76-T06-N02.md",
+      "unit": "",
+      "retry": true
+    },
+    {
+      "position": 77,
+      "id": "T06-C01",
+      "type": "open",
+      "title": "Можно ли продолжать исследование с изменённым файлом?",
+      "file": "steps/77-T06-C01.md"
+    },
+    {
+      "position": 78,
+      "id": "T06-P01",
+      "type": "practice_text",
+      "title": "Контроль целостности исходных научных данных",
+      "file": "steps/78-T06-P01.md"
     }
   ]
 }

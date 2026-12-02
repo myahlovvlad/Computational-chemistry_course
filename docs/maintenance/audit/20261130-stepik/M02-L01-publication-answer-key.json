@@ -469,6 +469,98 @@
       ],
       "grading": "manual_or_self_assessment",
       "show_after_attempt": true
+    },
+    "T06-Q01": {
+      "correct_option_ids": [
+        "B"
+      ],
+      "feedback": "SHA-256 контролирует байтовое содержимое относительно эталона.",
+      "grading": "exact_set",
+      "show_after_attempt": true
+    },
+    "T06-Q02": {
+      "correct_option_ids": [
+        "C"
+      ],
+      "feedback": "Одинаковые байты всегда дают одинаковый хеш.",
+      "grading": "exact_set",
+      "show_after_attempt": true
+    },
+    "T06-Q03": {
+      "correct_option_ids": [
+        "A"
+      ],
+      "feedback": "256 / 4 = 64.",
+      "grading": "exact_set",
+      "show_after_attempt": true
+    },
+    "T06-Q04": {
+      "correct_option_ids": [
+        "D"
+      ],
+      "feedback": "Хеш не предназначен для восстановления данных.",
+      "grading": "exact_set",
+      "show_after_attempt": true
+    },
+    "T06-Q05": {
+      "correct_option_ids": [
+        "B"
+      ],
+      "feedback": "Конечный пробел меняет байты, но не разобранные значения.",
+      "grading": "exact_set",
+      "show_after_attempt": true
+    },
+    "T06-Q06": {
+      "correct_option_ids": [
+        "C"
+      ],
+      "feedback": "Изменение значения может влиять на последующие вычисления.",
+      "grading": "exact_set",
+      "show_after_attempt": true
+    },
+    "T06-Q07": {
+      "correct_option_ids": [
+        "A"
+      ],
+      "feedback": "Хеш проверяет цифровое соответствие, не научную достоверность.",
+      "grading": "exact_set",
+      "show_after_attempt": true
+    },
+    "T06-Q08": {
+      "correct_option_ids": [
+        "D"
+      ],
+      "feedback": "Установите причину до продолжения.",
+      "grading": "exact_set",
+      "show_after_attempt": true
+    },
+    "T06-N01": {
+      "value": 32,
+      "unit": "",
+      "absolute_tolerance": 0,
+      "feedback": "256/8 = 32 байта; hexdigest возвращает 64 символа.",
+      "grading": "numeric_absolute_tolerance",
+      "show_after_attempt": true
+    },
+    "T06-N02": {
+      "value": 14,
+      "unit": "",
+      "absolute_tolerance": 0,
+      "feedback": "12 + 2 = 14 байтов.",
+      "grading": "numeric_absolute_tolerance",
+      "show_after_attempt": true
+    },
+    "T06-C01": {
+      "criteria": [
+        "Разграничены байтовая идентичность и равенство объектов",
+        "Различены изменения B и C",
+        "Проверена допустимость преобразования B",
+        "Предложена проверка источника свойства C",
+        "Сохранён эталон и документируется версия",
+        "Нет необоснованного вывода о достоверности"
+      ],
+      "grading": "manual_or_self_assessment",
+      "show_after_attempt": true
     }
   }
 }
