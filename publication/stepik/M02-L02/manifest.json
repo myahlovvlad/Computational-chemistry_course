@@ -4,14 +4,14 @@
   "title": "Python как инструмент исследования",
   "publication_status": "PARTIAL_AUTHOR_APPROVED",
   "adapter_status": "NOT_RUN",
-  "step_count": 125,
+  "step_count": 135,
   "counts": {
-    "text": 40,
-    "choice_single": 55,
+    "text": 42,
+    "choice_single": 58,
     "numeric": 10,
     "sorting": 4,
-    "open": 7,
-    "practice_text": 7,
+    "open": 8,
+    "practice_text": 11,
     "matching": 2
   },
   "steps": [
@@ -2373,6 +2373,164 @@
       "type": "practice_text",
       "title": "Воспроизводимый пакет научных результатов",
       "file": "steps/125-T07-P01.md"
+    },
+    {
+      "position": 126,
+      "id": "T08",
+      "type": "text",
+      "title": "Как самостоятельно разработать исследовательскую процедуру?",
+      "file": "steps/126-T08.md",
+      "source": "theory/modules/M02/lessons/L02/02o_independent_research.md",
+      "assets": [
+        "assets/T08-investigation.html"
+      ]
+    },
+    {
+      "position": 127,
+      "id": "T08-D01",
+      "type": "text",
+      "title": "Подготовка к самостоятельному исследованию",
+      "file": "steps/127-T08-D01.md",
+      "source": "theory/modules/M02/lessons/L02/02p_independent_setup.md",
+      "assets": [
+        "assets/T08-investigation.html"
+      ]
+    },
+    {
+      "position": 128,
+      "id": "T08-Q01",
+      "type": "choice_single",
+      "title": "Идентичность вещества",
+      "file": "steps/128-T08-Q01.md",
+      "options": [
+        {
+          "id": "A",
+          "text": "Выбрать первую"
+        },
+        {
+          "id": "B",
+          "text": "Сверить идентификатор и химическую структуру"
+        },
+        {
+          "id": "C",
+          "text": "Выбрать больший CID"
+        },
+        {
+          "id": "D",
+          "text": "Взять среднюю молярную массу"
+        }
+      ],
+      "shuffle": true,
+      "retry": true
+    },
+    {
+      "position": 129,
+      "id": "T08-Q02",
+      "type": "choice_single",
+      "title": "Численный контракт",
+      "file": "steps/129-T08-Q02.md",
+      "options": [
+        {
+          "id": "A",
+          "text": "Да, если результат положительный"
+        },
+        {
+          "id": "B",
+          "text": "Да, если нет исключения"
+        },
+        {
+          "id": "C",
+          "text": "Да, если выполнен round-trip"
+        },
+        {
+          "id": "D",
+          "text": "Нет, вычисление и наблюдение различаются"
+        }
+      ],
+      "shuffle": true,
+      "retry": true
+    },
+    {
+      "position": 130,
+      "id": "T08-Q03",
+      "type": "choice_single",
+      "title": "Целостность",
+      "file": "steps/130-T08-Q03.md",
+      "options": [
+        {
+          "id": "A",
+          "text": "Соответствие позиций, кратности и содержания"
+        },
+        {
+          "id": "B",
+          "text": "Только среднее"
+        },
+        {
+          "id": "C",
+          "text": "Сортировка чисел"
+        },
+        {
+          "id": "D",
+          "text": "Удаление неполных записей"
+        }
+      ],
+      "shuffle": true,
+      "retry": true
+    },
+    {
+      "position": 131,
+      "id": "T08-P01",
+      "type": "practice_text",
+      "title": "Обоснуйте расчёт до получения числа",
+      "file": "steps/131-T08-P01.md",
+      "source": "practicuum/modules/M02/lessons/L02/steps/02_lab.md",
+      "assets": [
+        "assets/T08-investigation.html"
+      ]
+    },
+    {
+      "position": 132,
+      "id": "T08-P02",
+      "type": "practice_text",
+      "title": "Найдите ошибку по её механизму",
+      "file": "steps/132-T08-P02.md",
+      "source": "practicuum/modules/M02/lessons/L02/steps/02_lab.md",
+      "assets": [
+        "assets/T08-investigation.html"
+      ]
+    },
+    {
+      "position": 133,
+      "id": "T08-P03",
+      "type": "practice_text",
+      "title": "Спроектируйте передачу следующего файла",
+      "file": "steps/133-T08-P03.md",
+      "source": "practicuum/modules/M02/lessons/L02/steps/02_lab.md",
+      "assets": [
+        "assets/T08-investigation.html"
+      ]
+    },
+    {
+      "position": 134,
+      "id": "T08-P04",
+      "type": "practice_text",
+      "title": "Самостоятельная контрольная таблица",
+      "file": "steps/134-T08-P04.md",
+      "source": "practicuum/modules/M02/lessons/L02/steps/02_lab.md",
+      "assets": [
+        "assets/T08-investigation.html"
+      ]
+    },
+    {
+      "position": 135,
+      "id": "T08-C01",
+      "type": "open",
+      "title": "Передача, оценивание и рефлексия",
+      "file": "steps/135-T08-C01.md",
+      "source": "practicuum/modules/M02/lessons/L02/instructor/rubric.md",
+      "assets": [
+        "assets/T08-investigation.html"
+      ]
     }
   ]
 }
