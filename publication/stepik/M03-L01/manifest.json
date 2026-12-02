@@ -1,0 +1,293 @@
+{
+  "schema": "stepik-manual-publication-v1",
+  "lesson_id": "M03-L01",
+  "title": "Молекулярная идентичность",
+  "scope": "T01",
+  "publication_status": "AUTHOR_APPROVED_SOURCE",
+  "adapter_status": "NOT_RUN",
+  "step_count": 14,
+  "counts": {
+    "choice_single": 8,
+    "text": 4,
+    "numeric": 1,
+    "open": 1
+  },
+  "steps": [
+    {
+      "position": 1,
+      "id": "T01-D01-Q01",
+      "title": "Входная диагностика: состав",
+      "type": "choice_single",
+      "file": "steps/01-T01-D01-Q01.md",
+      "route": "core",
+      "options": [
+        {
+          "id": "A",
+          "text": "Да"
+        },
+        {
+          "id": "B",
+          "text": "Нет"
+        },
+        {
+          "id": "C",
+          "text": "Только если содержат кислород"
+        }
+      ],
+      "shuffle": true,
+      "retry": true,
+      "diagnostic": true
+    },
+    {
+      "position": 2,
+      "id": "T01-D01-Q02",
+      "title": "Входная диагностика: масса",
+      "type": "choice_single",
+      "file": "steps/02-T01-D01-Q02.md",
+      "route": "core",
+      "options": [
+        {
+          "id": "A",
+          "text": "Да"
+        },
+        {
+          "id": "B",
+          "text": "Нет"
+        },
+        {
+          "id": "C",
+          "text": "Да, если масса вычислена с высокой точностью"
+        }
+      ],
+      "shuffle": true,
+      "retry": true,
+      "diagnostic": true
+    },
+    {
+      "position": 3,
+      "id": "T01-D01-Q03",
+      "title": "Входная диагностика: источник",
+      "type": "choice_single",
+      "file": "steps/03-T01-D01-Q03.md",
+      "route": "core",
+      "options": [
+        {
+          "id": "A",
+          "text": "Сразу начать расчёт"
+        },
+        {
+          "id": "B",
+          "text": "Выбрать запись с большей массой"
+        },
+        {
+          "id": "C",
+          "text": "Проверить структуру и источник записи"
+        }
+      ],
+      "shuffle": true,
+      "retry": true,
+      "diagnostic": true
+    },
+    {
+      "position": 4,
+      "id": "T01",
+      "title": "Что значит одно и то же вещество?",
+      "type": "text",
+      "file": "steps/04-T01.md",
+      "route": "core",
+      "assets": [
+        "assets/T01-identity.html"
+      ]
+    },
+    {
+      "position": 5,
+      "id": "T01-D02",
+      "title": "Одинаковый состав — различное строение",
+      "type": "text",
+      "file": "steps/05-T01-D02.md",
+      "route": "core",
+      "assets": [
+        "assets/T01-identity.html"
+      ]
+    },
+    {
+      "position": 6,
+      "id": "T01-D03",
+      "title": "От молекулы к цифровой записи",
+      "type": "text",
+      "file": "steps/06-T01-D03.md",
+      "route": "core"
+    },
+    {
+      "position": 7,
+      "id": "T01-Q01",
+      "title": "Структурные изомеры",
+      "type": "choice_single",
+      "file": "steps/07-T01-Q01.md",
+      "route": "core",
+      "options": [
+        {
+          "id": "A",
+          "text": "Одинаковые состав и связность"
+        },
+        {
+          "id": "B",
+          "text": "Одинаковый состав, различная связность"
+        },
+        {
+          "id": "C",
+          "text": "Различный состав, одинаковая связность"
+        },
+        {
+          "id": "D",
+          "text": "Различные молекулярные формулы"
+        }
+      ],
+      "shuffle": true,
+      "retry": true,
+      "diagnostic": false
+    },
+    {
+      "position": 8,
+      "id": "T01-Q02",
+      "title": "Способ записи",
+      "type": "choice_single",
+      "file": "steps/08-T01-Q02.md",
+      "route": "core",
+      "options": [
+        {
+          "id": "A",
+          "text": "Состав"
+        },
+        {
+          "id": "B",
+          "text": "Молярная масса"
+        },
+        {
+          "id": "C",
+          "text": "Связность атомов"
+        },
+        {
+          "id": "D",
+          "text": "Способ представления"
+        }
+      ],
+      "shuffle": true,
+      "retry": true,
+      "diagnostic": false
+    },
+    {
+      "position": 9,
+      "id": "T01-Q03",
+      "title": "Ограничение массы",
+      "type": "choice_single",
+      "file": "steps/09-T01-Q03.md",
+      "route": "core",
+      "options": [
+        {
+          "id": "A",
+          "text": "Массу невозможно вычислить"
+        },
+        {
+          "id": "B",
+          "text": "Различные изомеры могут иметь одинаковую массу"
+        },
+        {
+          "id": "C",
+          "text": "Все молекулы имеют одинаковую массу"
+        },
+        {
+          "id": "D",
+          "text": "Масса зависит от направления записи"
+        }
+      ],
+      "shuffle": true,
+      "retry": true,
+      "diagnostic": false
+    },
+    {
+      "position": 10,
+      "id": "T01-Q04",
+      "title": "Идентификатор",
+      "type": "choice_single",
+      "file": "steps/10-T01-Q04.md",
+      "route": "core",
+      "options": [
+        {
+          "id": "A",
+          "text": "Подтверждение чистоты образца"
+        },
+        {
+          "id": "B",
+          "text": "Идентификатор записи соединения в PubChem"
+        },
+        {
+          "id": "C",
+          "text": "Молярную массу"
+        },
+        {
+          "id": "D",
+          "text": "Номер атома"
+        }
+      ],
+      "shuffle": true,
+      "retry": true,
+      "diagnostic": false
+    },
+    {
+      "position": 11,
+      "id": "T01-Q05",
+      "title": "Сравнение записей",
+      "type": "choice_single",
+      "file": "steps/11-T01-Q05.md",
+      "route": "core",
+      "options": [
+        {
+          "id": "A",
+          "text": "Сразу признать разными"
+        },
+        {
+          "id": "B",
+          "text": "Сразу удалить вторую запись"
+        },
+        {
+          "id": "C",
+          "text": "Сравнить химические структуры по выбранным критериям"
+        },
+        {
+          "id": "D",
+          "text": "Сравнить только длину строк"
+        }
+      ],
+      "shuffle": true,
+      "retry": true,
+      "diagnostic": false
+    },
+    {
+      "position": 12,
+      "id": "T01-N01",
+      "title": "Расчёт и перенос: пропанолы",
+      "type": "numeric",
+      "file": "steps/12-T01-N01.md",
+      "route": "extended",
+      "unit": "г/моль",
+      "retry": true
+    },
+    {
+      "position": 13,
+      "id": "T01-C01",
+      "title": "Обоснуйте решение о дубликате",
+      "type": "open",
+      "file": "steps/13-T01-C01.md",
+      "route": "core"
+    },
+    {
+      "position": 14,
+      "id": "T01-R01",
+      "title": "Рефлексия и переход",
+      "type": "text",
+      "file": "steps/14-T01-R01.md",
+      "route": "core"
+    }
+  ]
+}
