@@ -4,14 +4,15 @@
   "title": "Python как инструмент исследования",
   "publication_status": "PARTIAL_AUTHOR_APPROVED",
   "adapter_status": "NOT_RUN",
-  "step_count": 30,
+  "step_count": 48,
   "counts": {
-    "text": 7,
-    "choice_single": 14,
+    "text": 13,
+    "choice_single": 23,
     "numeric": 4,
     "sorting": 1,
-    "open": 2,
-    "practice_text": 2
+    "open": 3,
+    "practice_text": 3,
+    "matching": 1
   },
   "steps": [
     {
@@ -559,6 +560,390 @@
       "type": "practice_text",
       "title": "Исследование числового представления и единиц",
       "file": "steps/30-T02-P01.md"
+    },
+    {
+      "position": 31,
+      "id": "T03",
+      "type": "text",
+      "title": "Как представить научные данные в Python?",
+      "file": "steps/31-T03.md",
+      "source": "theory/modules/M02/lessons/L02/01h_scientific_data.md",
+      "assets": [
+        "assets/T03-data-structures.html"
+      ]
+    },
+    {
+      "position": 32,
+      "id": "T03-D01",
+      "type": "text",
+      "title": "Строки и операции с ними",
+      "file": "steps/32-T03-D01.md",
+      "source": "theory/modules/M02/lessons/L02/01i_strings.md",
+      "assets": [
+        "assets/T03-data-structures.html"
+      ]
+    },
+    {
+      "position": 33,
+      "id": "T03-D02",
+      "type": "text",
+      "title": "Списки",
+      "file": "steps/33-T03-D02.md",
+      "source": "theory/modules/M02/lessons/L02/01j_lists.md",
+      "assets": [
+        "assets/T03-data-structures.html"
+      ]
+    },
+    {
+      "position": 34,
+      "id": "T03-D03",
+      "type": "text",
+      "title": "Кортежи",
+      "file": "steps/34-T03-D03.md",
+      "source": "theory/modules/M02/lessons/L02/01k_tuples.md",
+      "assets": [
+        "assets/T03-data-structures.html"
+      ]
+    },
+    {
+      "position": 35,
+      "id": "T03-D04",
+      "type": "text",
+      "title": "Словари и копирование",
+      "file": "steps/35-T03-D04.md",
+      "source": "theory/modules/M02/lessons/L02/01l_dictionaries.md",
+      "assets": [
+        "assets/T03-data-structures.html"
+      ]
+    },
+    {
+      "position": 36,
+      "id": "T03-D05",
+      "type": "text",
+      "title": "Коллекции молекул и конструктор записей",
+      "file": "steps/36-T03-D05.md",
+      "source": "theory/modules/M02/lessons/L02/01m_molecular_collections.md",
+      "assets": [
+        "assets/T03-data-structures.html"
+      ]
+    },
+    {
+      "position": 37,
+      "id": "T03-Q01",
+      "type": "choice_single",
+      "title": "Строковое представление",
+      "file": "steps/37-T03-Q01.md",
+      "options": [
+        {
+          "id": "A",
+          "text": "24 атома"
+        },
+        {
+          "id": "B",
+          "text": "9 символов"
+        },
+        {
+          "id": "C",
+          "text": "8 атомов углерода"
+        },
+        {
+          "id": "D",
+          "text": "Молярную массу"
+        }
+      ],
+      "shuffle": true,
+      "retry": true
+    },
+    {
+      "position": 38,
+      "id": "T03-Q02",
+      "type": "choice_single",
+      "title": "Индексирование",
+      "file": "steps/38-T03-Q02.md",
+      "options": [
+        {
+          "id": "A",
+          "text": "20"
+        },
+        {
+          "id": "B",
+          "text": "C20"
+        },
+        {
+          "id": "C",
+          "text": "C"
+        },
+        {
+          "id": "D",
+          "text": "Ошибка"
+        }
+      ],
+      "shuffle": true,
+      "retry": true
+    },
+    {
+      "position": 39,
+      "id": "T03-Q03",
+      "type": "choice_single",
+      "title": "Химический смысл текста",
+      "file": "steps/39-T03-Q03.md",
+      "options": [
+        {
+          "id": "A",
+          "text": "Нет, регистр имеет химический смысл"
+        },
+        {
+          "id": "B",
+          "text": "Да, регистр несущественен"
+        },
+        {
+          "id": "C",
+          "text": "Да, если известен CID"
+        },
+        {
+          "id": "D",
+          "text": "Да, если нет пробелов"
+        }
+      ],
+      "shuffle": true,
+      "retry": true
+    },
+    {
+      "position": 40,
+      "id": "T03-Q04",
+      "type": "choice_single",
+      "title": "Коллекция данных",
+      "file": "steps/40-T03-Q04.md",
+      "options": [
+        {
+          "id": "A",
+          "text": "str"
+        },
+        {
+          "id": "B",
+          "text": "int"
+        },
+        {
+          "id": "C",
+          "text": "float"
+        },
+        {
+          "id": "D",
+          "text": "list"
+        }
+      ],
+      "shuffle": true,
+      "retry": true
+    },
+    {
+      "position": 41,
+      "id": "T03-Q05",
+      "type": "choice_single",
+      "title": "Кортежи",
+      "file": "steps/41-T03-Q05.md",
+      "options": [
+        {
+          "id": "A",
+          "text": "Элементы всегда числа"
+        },
+        {
+          "id": "B",
+          "text": "Нельзя заменить элемент существующего кортежа"
+        },
+        {
+          "id": "C",
+          "text": "Не поддерживает индексы"
+        },
+        {
+          "id": "D",
+          "text": "Можно расширить append()"
+        }
+      ],
+      "shuffle": true,
+      "retry": true
+    },
+    {
+      "position": 42,
+      "id": "T03-Q06",
+      "type": "choice_single",
+      "title": "Словари",
+      "file": "steps/42-T03-Q06.md",
+      "options": [
+        {
+          "id": "A",
+          "text": "compound(2)"
+        },
+        {
+          "id": "B",
+          "text": "compound.mass"
+        },
+        {
+          "id": "C",
+          "text": "compound[\"molecular_weight_g_mol\"]"
+        },
+        {
+          "id": "D",
+          "text": "len(compound)"
+        }
+      ],
+      "shuffle": true,
+      "retry": true
+    },
+    {
+      "position": 43,
+      "id": "T03-Q07",
+      "type": "choice_single",
+      "title": "Отсутствующие данные",
+      "file": "steps/43-T03-Q07.md",
+      "options": [
+        {
+          "id": "A",
+          "text": "В записи нет числового значения"
+        },
+        {
+          "id": "B",
+          "text": "XLogP равен нулю"
+        },
+        {
+          "id": "C",
+          "text": "Молекула не существует"
+        },
+        {
+          "id": "D",
+          "text": "Чистота 100%"
+        }
+      ],
+      "shuffle": true,
+      "retry": true
+    },
+    {
+      "position": 44,
+      "id": "T03-Q08",
+      "type": "choice_single",
+      "title": "Идентичность объекта",
+      "file": "steps/44-T03-Q08.md",
+      "options": [
+        {
+          "id": "A",
+          "text": "Первый элемент"
+        },
+        {
+          "id": "B",
+          "text": "Размер списка"
+        },
+        {
+          "id": "C",
+          "text": "Только молярную массу"
+        },
+        {
+          "id": "D",
+          "text": "Соответствующий CID"
+        }
+      ],
+      "shuffle": true,
+      "retry": true
+    },
+    {
+      "position": 45,
+      "id": "T03-Q09",
+      "type": "choice_single",
+      "title": "Копирование",
+      "file": "steps/45-T03-Q09.md",
+      "options": [
+        {
+          "id": "A",
+          "text": "Да, всегда"
+        },
+        {
+          "id": "B",
+          "text": "Нет, оба имени ссылаются на тот же объект"
+        },
+        {
+          "id": "C",
+          "text": "Да, если содержит числа"
+        },
+        {
+          "id": "D",
+          "text": "Да, в Jupyter"
+        }
+      ],
+      "shuffle": true,
+      "retry": true
+    },
+    {
+      "position": 46,
+      "id": "T03-M01",
+      "type": "matching",
+      "title": "Выбор структуры данных",
+      "file": "steps/46-T03-M01.md",
+      "left": [
+        {
+          "id": "L1",
+          "text": "Химическая формула"
+        },
+        {
+          "id": "L2",
+          "text": "Изменяемая коллекция молекулярных масс"
+        },
+        {
+          "id": "L3",
+          "text": "Фиксированный набор координат атома"
+        },
+        {
+          "id": "L4",
+          "text": "Именованные свойства вещества"
+        },
+        {
+          "id": "L5",
+          "text": "Количество экспериментальных записей"
+        },
+        {
+          "id": "L6",
+          "text": "Молярная концентрация"
+        }
+      ],
+      "right": [
+        {
+          "id": "R1",
+          "text": "dict"
+        },
+        {
+          "id": "R2",
+          "text": "float"
+        },
+        {
+          "id": "R3",
+          "text": "int"
+        },
+        {
+          "id": "R4",
+          "text": "list"
+        },
+        {
+          "id": "R5",
+          "text": "str"
+        },
+        {
+          "id": "R6",
+          "text": "tuple"
+        }
+      ],
+      "shuffle": true,
+      "retry": true
+    },
+    {
+      "position": 47,
+      "id": "T03-C01",
+      "type": "open",
+      "title": "Одинаковая масса — разные молекулы",
+      "file": "steps/47-T03-C01.md"
+    },
+    {
+      "position": 48,
+      "id": "T03-P01",
+      "type": "practice_text",
+      "title": "Проектирование структуры научных данных",
+      "file": "steps/48-T03-P01.md"
     }
   ]
 }

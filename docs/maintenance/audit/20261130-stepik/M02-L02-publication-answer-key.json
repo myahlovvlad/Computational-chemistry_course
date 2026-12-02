@@ -178,6 +178,121 @@
       "formative_max": 5,
       "grading": "manual_or_self_assessment",
       "show_after_attempt": true
+    },
+    "T03-Q01": {
+      "correct_option_ids": [
+        "B"
+      ],
+      "feedback": "len считает символы, не атомы.",
+      "grading": "exact_set",
+      "show_after_attempt": true
+    },
+    "T03-Q02": {
+      "correct_option_ids": [
+        "C"
+      ],
+      "feedback": "Индекс 0 выбирает первый символ.",
+      "grading": "exact_set",
+      "show_after_attempt": true
+    },
+    "T03-Q03": {
+      "correct_option_ids": [
+        "A"
+      ],
+      "feedback": "Регистр может изменить интерпретацию атомов.",
+      "grading": "exact_set",
+      "show_after_attempt": true
+    },
+    "T03-Q04": {
+      "correct_option_ids": [
+        "D"
+      ],
+      "feedback": "Список допускает замену и добавление элементов.",
+      "grading": "exact_set",
+      "show_after_attempt": true
+    },
+    "T03-Q05": {
+      "correct_option_ids": [
+        "B"
+      ],
+      "feedback": "Кортеж неизменяем, но может содержать изменяемые объекты.",
+      "grading": "exact_set",
+      "show_after_attempt": true
+    },
+    "T03-Q06": {
+      "correct_option_ids": [
+        "C"
+      ],
+      "feedback": "Значение извлекают по ключу.",
+      "grading": "exact_set",
+      "show_after_attempt": true
+    },
+    "T03-Q07": {
+      "correct_option_ids": [
+        "A"
+      ],
+      "feedback": "None не числовой ноль.",
+      "grading": "exact_set",
+      "show_after_attempt": true
+    },
+    "T03-Q08": {
+      "correct_option_ids": [
+        "D"
+      ],
+      "feedback": "Индекс зависит от порядка, CID идентифицирует карточку.",
+      "grading": "exact_set",
+      "show_after_attempt": true
+    },
+    "T03-Q09": {
+      "correct_option_ids": [
+        "B"
+      ],
+      "feedback": "Для нового плоского словаря используйте copy().",
+      "grading": "exact_set",
+      "show_after_attempt": true
+    },
+    "T03-M01": {
+      "pairs": [
+        {
+          "left_id": "L1",
+          "right_id": "R5"
+        },
+        {
+          "left_id": "L2",
+          "right_id": "R4"
+        },
+        {
+          "left_id": "L3",
+          "right_id": "R6"
+        },
+        {
+          "left_id": "L4",
+          "right_id": "R1"
+        },
+        {
+          "left_id": "L5",
+          "right_id": "R3"
+        },
+        {
+          "left_id": "L6",
+          "right_id": "R2"
+        }
+      ],
+      "grading": "exact_matching",
+      "feedback": "Выберите тип согласно смыслу и требуемым операциям.",
+      "show_after_attempt": true
+    },
+    "T03-C01": {
+      "criteria": [
+        "len=1, последнее значение theobromine",
+        "Повторный ключ заменяет значение",
+        "Формула и масса не идентифицируют структуру",
+        "Схема с двумя CID или отдельными карточками",
+        "Проверены две записи и соответствие CID/массы"
+      ],
+      "formative_max": 5,
+      "grading": "manual_or_self_assessment",
+      "show_after_attempt": true
     }
   }
 }
