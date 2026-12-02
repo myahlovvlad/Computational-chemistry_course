@@ -1,0 +1,59 @@
+name: M02-L02 publication acceptance
+on:
+  push:
+    paths:
+      - 'publication/stepik/M02-L02/**'
+      - 'theory/modules/M02/lessons/L02/**'
+      - 'practicuum/modules/M02/lessons/L02/**'
+      - 'practicuum/shared/**'
+      - 'programm/ARTICLE_REVIEW_*.md'
+      - 'docs/maintenance/audit/20261130-stepik/M02-L02*'
+      - 'parser/*m02_l02*'
+      - 'parser/tests/test_m02_l02_manual.py'
+      - '.github/workflows/m02-l02-publication.yml'
+  workflow_dispatch:
+jobs:
+  acceptance:
+    runs-on: ubuntu-latest
+    env:
+      PYTHONUTF8: '1'
+      PYTHONNOUSERSITE: '1'
+      UV_PROJECT_ENVIRONMENT: ${{ github.workspace }}/scripts/environment/.venv-chem
+      MPLBACKEND: Agg
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: python -m pip install uv==0.13.8
+      - run: python scripts/setup_environment.py --profile base --uv uv
+      - run: python scripts/setup_environment.py --profile chem --uv uv
+      - name: Exact saved regression scripts and offline bundle
+        run: uv run --project scripts/environment --frozen --group chem python parser/check_m02_l02_publication.py --out tmp/ci-m02-l02-checks
+      - name: Package regression
+        if: always()
+        run: uv run --project scripts/environment --frozen --group chem python -m unittest discover -s parser/tests -p test_m02_l02_manual.py -v
+      - name: Original guided A and empty B scaffold
+        if: always()
+        run: uv run --project scripts/environment --frozen --group chem python scripts/run_course.py --only M02-L02 --out tmp/ci-m02-l02-notebooks
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: m02-l02-learner-release-candidate
+          path: |
+            tmp/ci-m02-l02-checks/publication/learner.zip
+            tmp/ci-m02-l02-checks/publication/build-report.json
+            tmp/ci-m02-l02-checks/checks.json
+          if-no-files-found: warn
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: m02-l02-technical-evidence
+          path: |
+            tmp/ci-m02-l02-checks/*.log
+            tmp/ci-m02-l02-checks/checks.json
+            tmp/ci-m02-l02-notebooks/
+          if-no-files-found: warn
