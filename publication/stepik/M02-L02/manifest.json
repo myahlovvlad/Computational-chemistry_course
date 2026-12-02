@@ -4,14 +4,14 @@
   "title": "Python как инструмент исследования",
   "publication_status": "PARTIAL_AUTHOR_APPROVED",
   "adapter_status": "NOT_RUN",
-  "step_count": 64,
+  "step_count": 84,
   "counts": {
-    "text": 18,
-    "choice_single": 31,
-    "numeric": 4,
-    "sorting": 1,
-    "open": 4,
-    "practice_text": 4,
+    "text": 25,
+    "choice_single": 39,
+    "numeric": 6,
+    "sorting": 2,
+    "open": 5,
+    "practice_text": 5,
     "matching": 2
   },
   "steps": [
@@ -1290,6 +1290,362 @@
       "type": "practice_text",
       "title": "Проектирование процедуры предварительной валидации",
       "file": "steps/64-T04-P01.md"
+    },
+    {
+      "position": 65,
+      "id": "T05",
+      "type": "text",
+      "title": "Как превратить вычисление в функцию?",
+      "file": "steps/65-T05.md",
+      "source": "theory/modules/M02/lessons/L02/01s_functions.md",
+      "assets": [
+        "assets/T05-functions.html"
+      ]
+    },
+    {
+      "position": 66,
+      "id": "T05-D01",
+      "type": "text",
+      "title": "Определение и вызов функции",
+      "file": "steps/66-T05-D01.md",
+      "source": "theory/modules/M02/lessons/L02/01t_function_calls.md",
+      "assets": [
+        "assets/T05-functions.html"
+      ]
+    },
+    {
+      "position": 67,
+      "id": "T05-D02",
+      "type": "text",
+      "title": "Аргументы и область видимости",
+      "file": "steps/67-T05-D02.md",
+      "source": "theory/modules/M02/lessons/L02/01u_arguments_scope.md",
+      "assets": [
+        "assets/T05-functions.html"
+      ]
+    },
+    {
+      "position": 68,
+      "id": "T05-D03",
+      "type": "text",
+      "title": "Возврат результата и вывод на экран",
+      "file": "steps/68-T05-D03.md",
+      "source": "theory/modules/M02/lessons/L02/01v_return_print.md",
+      "assets": [
+        "assets/T05-functions.html"
+      ]
+    },
+    {
+      "position": 69,
+      "id": "T05-D04",
+      "type": "text",
+      "title": "Контракт, проверки и исключения",
+      "file": "steps/69-T05-D04.md",
+      "source": "theory/modules/M02/lessons/L02/01w_function_contract.md",
+      "assets": [
+        "assets/T05-functions.html"
+      ]
+    },
+    {
+      "position": 70,
+      "id": "T05-D05",
+      "type": "text",
+      "title": "Эталонные, метаморфные и граничные тесты",
+      "file": "steps/70-T05-D05.md",
+      "source": "theory/modules/M02/lessons/L02/01x_function_tests.md",
+      "assets": [
+        "assets/T05-functions.html"
+      ]
+    },
+    {
+      "position": 71,
+      "id": "T05-D06",
+      "type": "text",
+      "title": "Рефакторинг алгоритма T04",
+      "file": "steps/71-T05-D06.md",
+      "source": "theory/modules/M02/lessons/L02/01y_record_function.md",
+      "assets": [
+        "assets/T05-functions.html"
+      ]
+    },
+    {
+      "position": 72,
+      "id": "T05-Q01",
+      "type": "choice_single",
+      "title": "Определение функции",
+      "file": "steps/72-T05-Q01.md",
+      "options": [
+        {
+          "id": "A",
+          "text": "import"
+        },
+        {
+          "id": "B",
+          "text": "def"
+        },
+        {
+          "id": "C",
+          "text": "return"
+        },
+        {
+          "id": "D",
+          "text": "print"
+        }
+      ],
+      "shuffle": true,
+      "retry": true
+    },
+    {
+      "position": 73,
+      "id": "T05-Q02",
+      "type": "choice_single",
+      "title": "Параметры и аргументы",
+      "file": "steps/73-T05-Q02.md",
+      "options": [
+        {
+          "id": "A",
+          "text": "Имя функции"
+        },
+        {
+          "id": "B",
+          "text": "Локальная переменная"
+        },
+        {
+          "id": "C",
+          "text": "Тип данных"
+        },
+        {
+          "id": "D",
+          "text": "Аргумент"
+        }
+      ],
+      "shuffle": true,
+      "retry": true
+    },
+    {
+      "position": 74,
+      "id": "T05-Q03",
+      "type": "choice_single",
+      "title": "Возвращаемое значение",
+      "file": "steps/74-T05-Q03.md",
+      "options": [
+        {
+          "id": "A",
+          "text": "Завершает вызов и возвращает значение"
+        },
+        {
+          "id": "B",
+          "text": "Всегда печатает результат"
+        },
+        {
+          "id": "C",
+          "text": "Создаёт глобальную переменную"
+        },
+        {
+          "id": "D",
+          "text": "Повторяет вызов"
+        }
+      ],
+      "shuffle": true,
+      "retry": true
+    },
+    {
+      "position": 75,
+      "id": "T05-Q04",
+      "type": "choice_single",
+      "title": "Область видимости",
+      "file": "steps/75-T05-Q04.md",
+      "options": [
+        {
+          "id": "A",
+          "text": "Глобальная"
+        },
+        {
+          "id": "B",
+          "text": "Системная"
+        },
+        {
+          "id": "C",
+          "text": "Локальная"
+        },
+        {
+          "id": "D",
+          "text": "Константа"
+        }
+      ],
+      "shuffle": true,
+      "retry": true
+    },
+    {
+      "position": 76,
+      "id": "T05-Q05",
+      "type": "choice_single",
+      "title": "Именованные аргументы",
+      "file": "steps/76-T05-Q05.md",
+      "options": [
+        {
+          "id": "A",
+          "text": "Повысить точность float"
+        },
+        {
+          "id": "B",
+          "text": "Явно сопоставить значения параметрам"
+        },
+        {
+          "id": "C",
+          "text": "Отменить проверки"
+        },
+        {
+          "id": "D",
+          "text": "Автоматически установить химическую форму"
+        }
+      ],
+      "shuffle": true,
+      "retry": true
+    },
+    {
+      "position": 77,
+      "id": "T05-Q06",
+      "type": "choice_single",
+      "title": "Исключения",
+      "file": "steps/77-T05-Q06.md",
+      "options": [
+        {
+          "id": "A",
+          "text": "print"
+        },
+        {
+          "id": "B",
+          "text": "type"
+        },
+        {
+          "id": "C",
+          "text": "return 0"
+        },
+        {
+          "id": "D",
+          "text": "raise ValueError(...)"
+        }
+      ],
+      "shuffle": true,
+      "retry": true
+    },
+    {
+      "position": 78,
+      "id": "T05-Q07",
+      "type": "choice_single",
+      "title": "Тестирование",
+      "file": "steps/78-T05-Q07.md",
+      "options": [
+        {
+          "id": "A",
+          "text": "Проверить программное предположение"
+        },
+        {
+          "id": "B",
+          "text": "Вычислить молярную массу"
+        },
+        {
+          "id": "C",
+          "text": "Преобразовать единицы"
+        },
+        {
+          "id": "D",
+          "text": "Установить форму"
+        }
+      ],
+      "shuffle": true,
+      "retry": true
+    },
+    {
+      "position": 79,
+      "id": "T05-Q08",
+      "type": "choice_single",
+      "title": "Научная применимость",
+      "file": "steps/79-T05-Q08.md",
+      "options": [
+        {
+          "id": "A",
+          "text": "Да, всегда"
+        },
+        {
+          "id": "B",
+          "text": "Да, если c положительна"
+        },
+        {
+          "id": "C",
+          "text": "Нет, нужна проверка идентичности"
+        },
+        {
+          "id": "D",
+          "text": "Да, если пройден тест удвоения массы"
+        }
+      ],
+      "shuffle": true,
+      "retry": true
+    },
+    {
+      "position": 80,
+      "id": "T05-N01",
+      "type": "numeric",
+      "title": "Расчёт концентрации",
+      "file": "steps/80-T05-N01.md",
+      "unit": "ммоль/л",
+      "retry": true
+    },
+    {
+      "position": 81,
+      "id": "T05-N02",
+      "type": "numeric",
+      "title": "Отношение концентраций",
+      "file": "steps/81-T05-N02.md",
+      "unit": "раз",
+      "retry": true
+    },
+    {
+      "position": 82,
+      "id": "T05-S01",
+      "type": "sorting",
+      "title": "Последовательность разработки функции",
+      "file": "steps/82-T05-S01.md",
+      "items": [
+        {
+          "id": "S1",
+          "text": "Проверить функцию на нормальных и граничных входах"
+        },
+        {
+          "id": "S2",
+          "text": "Определить научную задачу и математическую модель"
+        },
+        {
+          "id": "S3",
+          "text": "Реализовать проверки и вычисления"
+        },
+        {
+          "id": "S4",
+          "text": "Определить входы, единицы, ограничения и возвращаемое значение"
+        },
+        {
+          "id": "S5",
+          "text": "Зафиксировать результаты тестирования и область применимости"
+        }
+      ],
+      "shuffle": true,
+      "retry": true
+    },
+    {
+      "position": 83,
+      "id": "T05-C01",
+      "type": "open",
+      "title": "Функция работает, но чему равен результат?",
+      "file": "steps/83-T05-C01.md"
+    },
+    {
+      "position": 84,
+      "id": "T05-P01",
+      "type": "practice_text",
+      "title": "Разработка и тестирование вычислительного ядра",
+      "file": "steps/84-T05-P01.md"
     }
   ]
 }

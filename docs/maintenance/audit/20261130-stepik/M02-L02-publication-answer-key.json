@@ -400,6 +400,110 @@
       "formative_max": 5,
       "grading": "manual_or_self_assessment",
       "show_after_attempt": true
+    },
+    "T05-Q01": {
+      "correct_option_ids": [
+        "B"
+      ],
+      "feedback": "def начинает определение.",
+      "grading": "exact_set",
+      "show_after_attempt": true
+    },
+    "T05-Q02": {
+      "correct_option_ids": [
+        "D"
+      ],
+      "feedback": "Аргумент передаётся при вызове.",
+      "grading": "exact_set",
+      "show_after_attempt": true
+    },
+    "T05-Q03": {
+      "correct_option_ids": [
+        "A"
+      ],
+      "feedback": "return передаёт результат вызывающему коду.",
+      "grading": "exact_set",
+      "show_after_attempt": true
+    },
+    "T05-Q04": {
+      "correct_option_ids": [
+        "C"
+      ],
+      "feedback": "Имя локально для вызова.",
+      "grading": "exact_set",
+      "show_after_attempt": true
+    },
+    "T05-Q05": {
+      "correct_option_ids": [
+        "B"
+      ],
+      "feedback": "Назначение входов явно; научная корректность проверяется отдельно.",
+      "grading": "exact_set",
+      "show_after_attempt": true
+    },
+    "T05-Q06": {
+      "correct_option_ids": [
+        "D"
+      ],
+      "feedback": "raise инициирует исключение.",
+      "grading": "exact_set",
+      "show_after_attempt": true
+    },
+    "T05-Q07": {
+      "correct_option_ids": [
+        "A"
+      ],
+      "feedback": "assert проверяет условие, не заменяет обязательную валидацию.",
+      "grading": "exact_set",
+      "show_after_attempt": true
+    },
+    "T05-Q08": {
+      "correct_option_ids": [
+        "C"
+      ],
+      "feedback": "Числовая и предметная корректность различны.",
+      "grading": "exact_set",
+      "show_after_attempt": true
+    },
+    "T05-N01": {
+      "value": 0.358038,
+      "unit": "ммоль/л",
+      "absolute_tolerance": 5e-7,
+      "feedback": "Удвойте массу относительно B; переведите единицы.",
+      "grading": "numeric_absolute_tolerance",
+      "show_after_attempt": true
+    },
+    "T05-N02": {
+      "value": 1.5,
+      "unit": "раз",
+      "absolute_tolerance": 1e-9,
+      "feedback": "Отношение 3/2.",
+      "grading": "numeric_absolute_tolerance",
+      "show_after_attempt": true
+    },
+    "T05-S01": {
+      "correct_order": [
+        "S2",
+        "S4",
+        "S3",
+        "S1",
+        "S5"
+      ],
+      "grading": "exact_order",
+      "feedback": "Задача → контракт → реализация → проверка → документирование.",
+      "show_after_attempt": true
+    },
+    "T05-C01": {
+      "criteria": [
+        "Использована глобальная M кофеина",
+        "result=None; print не возвращает число",
+        "Сокращение допустимо при фиксированных мг/мл и M г/моль",
+        "M явно передаётся; результат возвращается",
+        "Тесты двух CID/M, эталон и проверка возврата"
+      ],
+      "formative_max": 5,
+      "grading": "manual_or_self_assessment",
+      "show_after_attempt": true
     }
   }
 }
