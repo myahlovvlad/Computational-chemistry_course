@@ -10,13 +10,13 @@ def concentration(mass_mg, molar_mass_g_mol, volume_ml):
 
 caffeine = concentration(1, 194.19, 10)
 istradefylline = concentration(1, 384.4, 10)
-atorvastatin = concentration(2, 558.6, 20)
+atorvastatin = concentration(3, 558.6, 25)
 print(caffeine)
 print(istradefylline)
 print(atorvastatin)
 ```
 
-Ожидаются 0,000514960; 0,000260146; 0,000179019 моль/л (округлённые ориентиры). Пока функция предполагает корректные входы.
+Ожидаются 0,000514960; 0,000260146; 0,000214823 моль/л (округлённые ориентиры). Пока функция предполагает корректные входы.
 
 ## Позиционные и именованные аргументы
 

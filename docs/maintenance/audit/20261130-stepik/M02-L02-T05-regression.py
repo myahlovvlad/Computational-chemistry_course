@@ -167,8 +167,8 @@ def evaluate_record(record, by_cid):
 # 7 normal/metamorphic checks
 c1 = concentration(1,194.19,10)
 c2 = concentration(1,384.4,10)
-c3 = concentration(2,558.6,20)
-normal = [(c1,1/194.19/10),(c2,1/384.4/10),(c3,2/558.6/20),
+c3 = concentration(3,558.6,25)
+normal = [(c1,1/194.19/10),(c2,1/384.4/10),(c3,3/558.6/25),
           (concentration(2,194.19,10),2*c1),
           (concentration(1,194.19,20),c1/2),
           (concentration(2,194.19,20),c1),
