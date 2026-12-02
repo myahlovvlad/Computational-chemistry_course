@@ -1,0 +1,83 @@
+{
+  "lesson_id": "M02-L02",
+  "answers": {
+    "T01-Q01": {
+      "correct_option_ids": [
+        "B"
+      ],
+      "feedback": "Алгоритм описывает преобразование исходных данных в результат.",
+      "grading": "exact_set",
+      "show_after_attempt": true
+    },
+    "T01-Q02": {
+      "correct_option_ids": [
+        "C"
+      ],
+      "feedback": "Нужны все три величины с согласованными единицами.",
+      "grading": "exact_set",
+      "show_after_attempt": true
+    },
+    "T01-Q03": {
+      "correct_option_ids": [
+        "A"
+      ],
+      "feedback": "Концентрация прямо пропорциональна массе при неизменных M и V.",
+      "grading": "exact_set",
+      "show_after_attempt": true
+    },
+    "T01-Q04": {
+      "correct_option_ids": [
+        "D"
+      ],
+      "feedback": "Обычная числовая переменная не несёт физических единиц автоматически.",
+      "grading": "exact_set",
+      "show_after_attempt": true
+    },
+    "T01-Q05": {
+      "correct_option_ids": [
+        "B"
+      ],
+      "feedback": "Расчёт не является измерением или доказательством растворения.",
+      "grading": "exact_set",
+      "show_after_attempt": true
+    },
+    "T01-Q06": {
+      "correct_option_ids": [
+        "C"
+      ],
+      "feedback": "Перестановка значений сохраняет агрегаты, но нарушает связь с объектом.",
+      "grading": "exact_set",
+      "show_after_attempt": true
+    },
+    "T01-N01": {
+      "value": 0.001,
+      "unit": "моль/л",
+      "absolute_tolerance": 1e-9,
+      "grading": "numeric_absolute_tolerance",
+      "show_after_attempt": true,
+      "feedback": "0,001 моль/л. Если получено 1, проверьте перевод массы и различие моль/л и ммоль/л; если 0,000001 — перевод объёма. Повторная проба: 0,0005 моль/л."
+    },
+    "T01-S01": {
+      "correct_order": [
+        "S3",
+        "S2",
+        "S5",
+        "S1",
+        "S4"
+      ],
+      "grading": "exact_order",
+      "show_after_attempt": true,
+      "feedback": "Входы → согласование единиц → количество вещества → концентрация → интерпретация."
+    },
+    "T01-C01": {
+      "criteria": [
+        "Объяснено сокращение множителей 1000",
+        "B корректна численно только для указанного сочетания единиц",
+        "При подаче 0,001 г вместо 1 мг без изменения выражения результат занижен в 1000 раз",
+        "Указаны форма, единицы, модель, конечный объём и ограничения"
+      ],
+      "grading": "manual_or_self_assessment",
+      "show_after_attempt": true
+    }
+  }
+}

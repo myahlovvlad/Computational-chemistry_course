@@ -1,0 +1,265 @@
+{
+  "schema": "stepik-manual-publication-v1",
+  "lesson_id": "M02-L02",
+  "title": "Python как инструмент исследования",
+  "publication_status": "PARTIAL_AUTHOR_APPROVED",
+  "adapter_status": "NOT_RUN",
+  "step_count": 13,
+  "counts": {
+    "text": 3,
+    "choice_single": 6,
+    "numeric": 1,
+    "sorting": 1,
+    "open": 1,
+    "practice_text": 1
+  },
+  "steps": [
+    {
+      "position": 1,
+      "id": "T01",
+      "type": "text",
+      "title": "Как превратить научную задачу в алгоритм?",
+      "file": "steps/01-T01.md",
+      "source": "theory/modules/M02/lessons/L02/01a_scientific_algorithm.md",
+      "assets": [
+        "assets/T01-algorithm.html"
+      ]
+    },
+    {
+      "position": 2,
+      "id": "T01-D01",
+      "type": "text",
+      "title": "От математической формулы к программе Python",
+      "file": "steps/02-T01-D01.md",
+      "source": "theory/modules/M02/lessons/L02/01b_first_concentration.md",
+      "assets": []
+    },
+    {
+      "position": 3,
+      "id": "T01-D02",
+      "type": "text",
+      "title": "Исследование модели и целостности таблицы",
+      "file": "steps/03-T01-D02.md",
+      "source": "theory/modules/M02/lessons/L02/01c_model_experiment.md",
+      "assets": [
+        "assets/T01-algorithm.html"
+      ]
+    },
+    {
+      "position": 4,
+      "id": "T01-Q01",
+      "type": "choice_single",
+      "title": "Научная задача и алгоритм",
+      "file": "steps/04-T01-Q01.md",
+      "options": [
+        {
+          "id": "A",
+          "text": "Итоговое число"
+        },
+        {
+          "id": "B",
+          "text": "Последовательность определённых действий для решения задачи"
+        },
+        {
+          "id": "C",
+          "text": "Набор установленных библиотек"
+        },
+        {
+          "id": "D",
+          "text": "Название файла с результатами"
+        }
+      ],
+      "shuffle": true,
+      "retry": true
+    },
+    {
+      "position": 5,
+      "id": "T01-Q02",
+      "type": "choice_single",
+      "title": "Исходные данные",
+      "file": "steps/05-T01-Q02.md",
+      "options": [
+        {
+          "id": "A",
+          "text": "Только масса"
+        },
+        {
+          "id": "B",
+          "text": "Только молярная масса"
+        },
+        {
+          "id": "C",
+          "text": "Масса вещества, молярная масса и конечный объём раствора"
+        },
+        {
+          "id": "D",
+          "text": "Масса и температура"
+        }
+      ],
+      "shuffle": true,
+      "retry": true
+    },
+    {
+      "position": 6,
+      "id": "T01-Q03",
+      "type": "choice_single",
+      "title": "Проверка направления результата",
+      "file": "steps/06-T01-Q03.md",
+      "options": [
+        {
+          "id": "A",
+          "text": "Увеличится вдвое"
+        },
+        {
+          "id": "B",
+          "text": "Уменьшится вдвое"
+        },
+        {
+          "id": "C",
+          "text": "Не изменится"
+        },
+        {
+          "id": "D",
+          "text": "Увеличится в четыре раза"
+        }
+      ],
+      "shuffle": true,
+      "retry": true
+    },
+    {
+      "position": 7,
+      "id": "T01-Q04",
+      "type": "choice_single",
+      "title": "Научный смысл переменных",
+      "file": "steps/07-T01-Q04.md",
+      "options": [
+        {
+          "id": "A",
+          "text": "Да, по названию"
+        },
+        {
+          "id": "B",
+          "text": "Да, в Jupyter"
+        },
+        {
+          "id": "C",
+          "text": "Да, если число положительно"
+        },
+        {
+          "id": "D",
+          "text": "Нет, единица является соглашением разработчика"
+        }
+      ],
+      "shuffle": true,
+      "retry": true
+    },
+    {
+      "position": 8,
+      "id": "T01-Q05",
+      "type": "choice_single",
+      "title": "Границы интерпретации",
+      "file": "steps/08-T01-Q05.md",
+      "options": [
+        {
+          "id": "A",
+          "text": "Раствор экспериментально приготовлен"
+        },
+        {
+          "id": "B",
+          "text": "Получено расчётное значение при принятых условиях"
+        },
+        {
+          "id": "C",
+          "text": "Вещество точно полностью растворяется"
+        },
+        {
+          "id": "D",
+          "text": "Измерена растворимость"
+        }
+      ],
+      "shuffle": true,
+      "retry": true
+    },
+    {
+      "position": 9,
+      "id": "T01-Q06",
+      "type": "choice_single",
+      "title": "Целостность научной таблицы",
+      "file": "steps/09-T01-Q06.md",
+      "options": [
+        {
+          "id": "A",
+          "text": "Да, всегда"
+        },
+        {
+          "id": "B",
+          "text": "Да, если одинаково среднее"
+        },
+        {
+          "id": "C",
+          "text": "Нет, необходимо проверить соответствие значений идентификаторам объектов"
+        },
+        {
+          "id": "D",
+          "text": "Да, если таблицы открываются"
+        }
+      ],
+      "shuffle": true,
+      "retry": true
+    },
+    {
+      "position": 10,
+      "id": "T01-N01",
+      "type": "numeric",
+      "title": "Входная диагностическая задача",
+      "file": "steps/10-T01-N01.md",
+      "unit": "моль/л",
+      "retry": true
+    },
+    {
+      "position": 11,
+      "id": "T01-S01",
+      "type": "sorting",
+      "title": "От формулы к алгоритму",
+      "file": "steps/11-T01-S01.md",
+      "items": [
+        {
+          "id": "S1",
+          "text": "Вычислить концентрацию"
+        },
+        {
+          "id": "S2",
+          "text": "Привести массу и объём к согласованным единицам"
+        },
+        {
+          "id": "S3",
+          "text": "Определить исходные данные"
+        },
+        {
+          "id": "S4",
+          "text": "Вывести и интерпретировать результат"
+        },
+        {
+          "id": "S5",
+          "text": "Вычислить количество вещества"
+        }
+      ],
+      "shuffle": true,
+      "retry": true
+    },
+    {
+      "position": 12,
+      "id": "T01-C01",
+      "type": "open",
+      "title": "Два одинаковых результата",
+      "file": "steps/12-T01-C01.md"
+    },
+    {
+      "position": 13,
+      "id": "T01-P01",
+      "type": "practice_text",
+      "title": "Первый самостоятельный вычислительный эксперимент",
+      "file": "steps/13-T01-P01.md"
+    }
+  ]
+}
