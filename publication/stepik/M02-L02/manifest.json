@@ -4,14 +4,14 @@
   "title": "Python как инструмент исследования",
   "publication_status": "PARTIAL_AUTHOR_APPROVED",
   "adapter_status": "NOT_RUN",
-  "step_count": 13,
+  "step_count": 30,
   "counts": {
-    "text": 3,
-    "choice_single": 6,
-    "numeric": 1,
+    "text": 7,
+    "choice_single": 14,
+    "numeric": 4,
     "sorting": 1,
-    "open": 1,
-    "practice_text": 1
+    "open": 2,
+    "practice_text": 2
   },
   "steps": [
     {
@@ -260,6 +260,305 @@
       "type": "practice_text",
       "title": "Первый самостоятельный вычислительный эксперимент",
       "file": "steps/13-T01-P01.md"
+    },
+    {
+      "position": 14,
+      "id": "T02",
+      "type": "text",
+      "title": "Как компьютер работает с числами и единицами измерения?",
+      "file": "steps/14-T02.md",
+      "source": "theory/modules/M02/lessons/L02/01d_numeric_types.md",
+      "assets": []
+    },
+    {
+      "position": 15,
+      "id": "T02-D01",
+      "type": "text",
+      "title": "Арифметические операции и преобразование типов",
+      "file": "steps/15-T02-D01.md",
+      "source": "theory/modules/M02/lessons/L02/01e_numeric_operations.md",
+      "assets": [
+        "assets/T02-numerics.html"
+      ]
+    },
+    {
+      "position": 16,
+      "id": "T02-D02",
+      "type": "text",
+      "title": "Размерность и единицы",
+      "file": "steps/16-T02-D02.md",
+      "source": "theory/modules/M02/lessons/L02/01f_dimensional_analysis.md",
+      "assets": [
+        "assets/T02-numerics.html"
+      ]
+    },
+    {
+      "position": 17,
+      "id": "T02-D03",
+      "type": "text",
+      "title": "Округление, численный контроль и особые значения",
+      "file": "steps/17-T02-D03.md",
+      "source": "theory/modules/M02/lessons/L02/01g_numeric_acceptance.md",
+      "assets": [
+        "assets/T02-numerics.html"
+      ]
+    },
+    {
+      "position": 18,
+      "id": "T02-Q01",
+      "type": "choice_single",
+      "title": "Тип данных",
+      "file": "steps/18-T02-Q01.md",
+      "options": [
+        {
+          "id": "A",
+          "text": "float"
+        },
+        {
+          "id": "B",
+          "text": "int"
+        },
+        {
+          "id": "C",
+          "text": "str"
+        },
+        {
+          "id": "D",
+          "text": "Необходимо использовать только библиотеку RDKit"
+        }
+      ],
+      "shuffle": true,
+      "retry": true
+    },
+    {
+      "position": 19,
+      "id": "T02-Q02",
+      "type": "choice_single",
+      "title": "Двоичное представление",
+      "file": "steps/19-T02-Q02.md",
+      "options": [
+        {
+          "id": "A",
+          "text": "Нарушен порядок операций"
+        },
+        {
+          "id": "B",
+          "text": "Неправильно установлена среда"
+        },
+        {
+          "id": "C",
+          "text": "Некоторые десятичные дроби не представляются точно в двоичном формате float"
+        },
+        {
+          "id": "D",
+          "text": "Нужно использовать только целые числа"
+        }
+      ],
+      "shuffle": true,
+      "retry": true
+    },
+    {
+      "position": 20,
+      "id": "T02-Q03",
+      "type": "choice_single",
+      "title": "Арифметические операции",
+      "file": "steps/20-T02-Q03.md",
+      "options": [
+        {
+          "id": "A",
+          "text": "2.5"
+        },
+        {
+          "id": "B",
+          "text": "2"
+        },
+        {
+          "id": "C",
+          "text": "3"
+        },
+        {
+          "id": "D",
+          "text": "Ошибка"
+        }
+      ],
+      "shuffle": true,
+      "retry": true
+    },
+    {
+      "position": 21,
+      "id": "T02-Q04",
+      "type": "choice_single",
+      "title": "Преобразование типов",
+      "file": "steps/21-T02-Q04.md",
+      "options": [
+        {
+          "id": "A",
+          "text": "type(\"194.19\")"
+        },
+        {
+          "id": "B",
+          "text": "print(\"194.19\")"
+        },
+        {
+          "id": "C",
+          "text": "int(\"194.19\")"
+        },
+        {
+          "id": "D",
+          "text": "float(\"194.19\")"
+        }
+      ],
+      "shuffle": true,
+      "retry": true
+    },
+    {
+      "position": 22,
+      "id": "T02-Q05",
+      "type": "choice_single",
+      "title": "Единицы измерения",
+      "file": "steps/22-T02-Q05.md",
+      "options": [
+        {
+          "id": "A",
+          "text": "Число уменьшится в 1000 раз"
+        },
+        {
+          "id": "B",
+          "text": "Число увеличится в 1000 раз"
+        },
+        {
+          "id": "C",
+          "text": "Число не изменится"
+        },
+        {
+          "id": "D",
+          "text": "Python обязательно сообщит об ошибке"
+        }
+      ],
+      "shuffle": true,
+      "retry": true
+    },
+    {
+      "position": 23,
+      "id": "T02-Q06",
+      "type": "choice_single",
+      "title": "Точность и округление",
+      "file": "steps/23-T02-Q06.md",
+      "options": [
+        {
+          "id": "A",
+          "text": "Да"
+        },
+        {
+          "id": "B",
+          "text": "Да, в Python 3.12"
+        },
+        {
+          "id": "C",
+          "text": "Нет, необходимо учитывать исходные данные и неопределённость"
+        },
+        {
+          "id": "D",
+          "text": "Да, если использован float"
+        }
+      ],
+      "shuffle": true,
+      "retry": true
+    },
+    {
+      "position": 24,
+      "id": "T02-Q07",
+      "type": "choice_single",
+      "title": "Сравнение результатов",
+      "file": "steps/24-T02-Q07.md",
+      "options": [
+        {
+          "id": "A",
+          "text": "С заранее обоснованным допуском"
+        },
+        {
+          "id": "B",
+          "text": "Всегда точным равенством"
+        },
+        {
+          "id": "C",
+          "text": "Произвольным округлением до целого"
+        },
+        {
+          "id": "D",
+          "text": "По количеству символов"
+        }
+      ],
+      "shuffle": true,
+      "retry": true
+    },
+    {
+      "position": 25,
+      "id": "T02-Q08",
+      "type": "choice_single",
+      "title": "Конечность значения",
+      "file": "steps/25-T02-Q08.md",
+      "options": [
+        {
+          "id": "A",
+          "text": "Масса физически допустима"
+        },
+        {
+          "id": "B",
+          "text": "Число положительно"
+        },
+        {
+          "id": "C",
+          "text": "Единицы верны"
+        },
+        {
+          "id": "D",
+          "text": "Число конечное"
+        }
+      ],
+      "shuffle": true,
+      "retry": true
+    },
+    {
+      "position": 26,
+      "id": "T02-N01",
+      "type": "numeric",
+      "title": "Преобразование массы",
+      "file": "steps/26-T02-N01.md",
+      "unit": "г",
+      "retry": true
+    },
+    {
+      "position": 27,
+      "id": "T02-N02",
+      "type": "numeric",
+      "title": "Преобразование объёма",
+      "file": "steps/27-T02-N02.md",
+      "unit": "л",
+      "retry": true
+    },
+    {
+      "position": 28,
+      "id": "T02-N03",
+      "type": "numeric",
+      "title": "Расчёт молярной концентрации",
+      "file": "steps/28-T02-N03.md",
+      "unit": "ммоль/л",
+      "retry": true
+    },
+    {
+      "position": 29,
+      "id": "T02-C01",
+      "type": "open",
+      "title": "Какому результату доверять?",
+      "file": "steps/29-T02-C01.md"
+    },
+    {
+      "position": 30,
+      "id": "T02-P01",
+      "type": "practice_text",
+      "title": "Исследование числового представления и единиц",
+      "file": "steps/30-T02-P01.md"
     }
   ]
 }

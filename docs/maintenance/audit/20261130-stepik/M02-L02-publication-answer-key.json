@@ -78,6 +78,106 @@
       ],
       "grading": "manual_or_self_assessment",
       "show_after_attempt": true
+    },
+    "T02-Q01": {
+      "correct_option_ids": [
+        "B"
+      ],
+      "feedback": "Количество атомов — дискретная целочисленная величина.",
+      "grading": "exact_set",
+      "show_after_attempt": true
+    },
+    "T02-Q02": {
+      "correct_option_ids": [
+        "C"
+      ],
+      "feedback": "Причина — конечная точность двоичного представления.",
+      "grading": "exact_set",
+      "show_after_attempt": true
+    },
+    "T02-Q03": {
+      "correct_option_ids": [
+        "A"
+      ],
+      "feedback": "Обычное деление возвращает float.",
+      "grading": "exact_set",
+      "show_after_attempt": true
+    },
+    "T02-Q04": {
+      "correct_option_ids": [
+        "D"
+      ],
+      "feedback": "float разбирает допустимое представление числа.",
+      "grading": "exact_set",
+      "show_after_attempt": true
+    },
+    "T02-Q05": {
+      "correct_option_ids": [
+        "B"
+      ],
+      "feedback": "Подставляемое число массы увеличивается в 1000 раз.",
+      "grading": "exact_set",
+      "show_after_attempt": true
+    },
+    "T02-Q06": {
+      "correct_option_ids": [
+        "C"
+      ],
+      "feedback": "Числовое представление не определяет неопределённость измерений.",
+      "grading": "exact_set",
+      "show_after_attempt": true
+    },
+    "T02-Q07": {
+      "correct_option_ids": [
+        "A"
+      ],
+      "feedback": "Критерий должен соответствовать задаче.",
+      "grading": "exact_set",
+      "show_after_attempt": true
+    },
+    "T02-Q08": {
+      "correct_option_ids": [
+        "D"
+      ],
+      "feedback": "Конечность не означает научную допустимость.",
+      "grading": "exact_set",
+      "show_after_attempt": true
+    },
+    "T02-N01": {
+      "value": 0.0025,
+      "unit": "г",
+      "absolute_tolerance": 1e-10,
+      "feedback": "Разделите массу в мг на 1000.",
+      "grading": "numeric_absolute_tolerance",
+      "show_after_attempt": true
+    },
+    "T02-N02": {
+      "value": 0.025,
+      "unit": "л",
+      "absolute_tolerance": 1e-10,
+      "feedback": "1 мл = 0,001 л.",
+      "grading": "numeric_absolute_tolerance",
+      "show_after_attempt": true
+    },
+    "T02-N03": {
+      "value": 0.51496,
+      "unit": "ммоль/л",
+      "absolute_tolerance": 5e-7,
+      "feedback": "Согласуйте единицы, вычислите n и c, умножьте моль/л на 1000.",
+      "grading": "numeric_absolute_tolerance",
+      "show_after_attempt": true
+    },
+    "T02-C01": {
+      "criteria": [
+        "Эталон около 2.6014568e-4 моль/л",
+        "Размерность г/((г/моль)×л) = моль/л",
+        "Отношения около 1, 1000, 0.001",
+        "Гипотезы об ошибках входных/выходных единиц, без однозначного вывода",
+        "Проверка исходных записей, формулы, промежуточных значений и единиц"
+      ],
+      "formative_max": 5,
+      "grading": "manual_or_self_assessment",
+      "show_after_attempt": true
     }
   }
 }
