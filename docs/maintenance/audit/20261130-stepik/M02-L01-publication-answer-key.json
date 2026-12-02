@@ -377,6 +377,98 @@
       ],
       "grading": "manual_or_self_assessment",
       "show_after_attempt": true
+    },
+    "T05-Q01": {
+      "correct_option_ids": [
+        "C"
+      ],
+      "feedback": "Один байт содержит восемь бит, 256 комбинаций.",
+      "grading": "exact_set",
+      "show_after_attempt": true
+    },
+    "T05-Q02": {
+      "correct_option_ids": [
+        "A"
+      ],
+      "feedback": "UTF-8 кодирует разные кодовые точки последовательностями разной длины.",
+      "grading": "exact_set",
+      "show_after_attempt": true
+    },
+    "T05-Q03": {
+      "correct_option_ids": [
+        "D"
+      ],
+      "feedback": "Декодирование интерпретирует байты по заданной кодировке.",
+      "grading": "exact_set",
+      "show_after_attempt": true
+    },
+    "T05-Q04": {
+      "correct_option_ids": [
+        "B"
+      ],
+      "feedback": "Массив становится списком, объекты — словарями.",
+      "grading": "exact_set",
+      "show_after_attempt": true
+    },
+    "T05-Q05": {
+      "correct_option_ids": [
+        "C"
+      ],
+      "feedback": "null преобразуется в None, не в 0.",
+      "grading": "exact_set",
+      "show_after_attempt": true
+    },
+    "T05-Q06": {
+      "correct_option_ids": [
+        "A"
+      ],
+      "feedback": "float преобразует допустимую строку в число с плавающей точкой.",
+      "grading": "exact_set",
+      "show_after_attempt": true
+    },
+    "T05-Q07": {
+      "correct_option_ids": [
+        "D"
+      ],
+      "feedback": "Одинаковый состав не гарантирует одинаковое строение.",
+      "grading": "exact_set",
+      "show_after_attempt": true
+    },
+    "T05-Q08": {
+      "correct_option_ids": [
+        "B"
+      ],
+      "feedback": "Разные текстовые представления могут соответствовать равным объектам.",
+      "grading": "exact_set",
+      "show_after_attempt": true
+    },
+    "T05-N01": {
+      "value": 8,
+      "unit": "",
+      "absolute_tolerance": 0,
+      "feedback": "Четыре кодовые точки по два байта = 8.",
+      "grading": "numeric_absolute_tolerance",
+      "show_after_attempt": true
+    },
+    "T05-N02": {
+      "value": 0.415,
+      "unit": "",
+      "absolute_tolerance": 0.0005,
+      "feedback": "−2.885 − (−3.3) = +0.415; завышение logS.",
+      "grading": "numeric_absolute_tolerance",
+      "show_after_attempt": true
+    },
+    "T05-C01": {
+      "criteria": [
+        "Различены три записи и химические формы",
+        "null не трактуется как 0",
+        "Обоснован отказ от произвольного объединения",
+        "Выбрана конкретная форма и CID",
+        "XLogP не принят за измеренную растворимость",
+        "Предложен способ получения недостающих релевантных сведений"
+      ],
+      "grading": "manual_or_self_assessment",
+      "show_after_attempt": true
     }
   }
 }

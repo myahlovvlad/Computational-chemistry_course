@@ -4,14 +4,14 @@
   "title": "Воспроизводимая среда",
   "publication_status": "PARTIAL_AUTHOR_APPROVED",
   "adapter_status": "NOT_RUN",
-  "step_count": 50,
+  "step_count": 64,
   "counts": {
-    "text": 6,
-    "choice_single": 30,
-    "numeric": 4,
-    "open": 5,
+    "text": 8,
+    "choice_single": 38,
+    "numeric": 6,
+    "open": 6,
     "matching": 2,
-    "practice_text": 3
+    "practice_text": 4
   },
   "steps": [
     {
@@ -1087,6 +1087,276 @@
       "type": "practice_text",
       "title": "Подготовка воспроизводимого вычислительного окружения",
       "file": "steps/50-T04-P01.md"
+    },
+    {
+      "position": 51,
+      "id": "T05",
+      "type": "text",
+      "title": "Как компьютер читает научные данные?",
+      "file": "steps/51-T05.md",
+      "source": "theory/modules/M02/lessons/L01/01g_scientific_data.md",
+      "assets": [
+        "assets/T05-scientific-data.html"
+      ]
+    },
+    {
+      "position": 52,
+      "id": "T05-D01",
+      "type": "text",
+      "title": "Чтение реальных научных данных",
+      "file": "steps/52-T05-D01.md",
+      "source": "theory/modules/M02/lessons/L01/01h_reading_json_csv.md",
+      "assets": [
+        "assets/T05-scientific-data.html"
+      ]
+    },
+    {
+      "position": 53,
+      "id": "T05-Q01",
+      "type": "choice_single",
+      "title": "Бит и байт",
+      "file": "steps/53-T05-Q01.md",
+      "options": [
+        {
+          "id": "A",
+          "text": "2"
+        },
+        {
+          "id": "B",
+          "text": "4"
+        },
+        {
+          "id": "C",
+          "text": "8"
+        },
+        {
+          "id": "D",
+          "text": "256"
+        }
+      ],
+      "shuffle": true,
+      "retry": true
+    },
+    {
+      "position": 54,
+      "id": "T05-Q02",
+      "type": "choice_single",
+      "title": "Кодировка UTF-8",
+      "file": "steps/54-T05-Q02.md",
+      "options": [
+        {
+          "id": "A",
+          "text": "Разные символы могут кодироваться разным количеством байтов"
+        },
+        {
+          "id": "B",
+          "text": "Все символы занимают ровно четыре байта"
+        },
+        {
+          "id": "C",
+          "text": "Байты используются только для чисел"
+        },
+        {
+          "id": "D",
+          "text": "Python удаляет часть символов"
+        }
+      ],
+      "shuffle": true,
+      "retry": true
+    },
+    {
+      "position": 55,
+      "id": "T05-Q03",
+      "type": "choice_single",
+      "title": "Кодирование и декодирование",
+      "file": "steps/55-T05-Q03.md",
+      "options": [
+        {
+          "id": "A",
+          "text": "Удаляет файл"
+        },
+        {
+          "id": "B",
+          "text": "Преобразует число в CID"
+        },
+        {
+          "id": "C",
+          "text": "Разбирает JSON в словарь"
+        },
+        {
+          "id": "D",
+          "text": "Преобразует байты в текст"
+        }
+      ],
+      "shuffle": true,
+      "retry": true
+    },
+    {
+      "position": 56,
+      "id": "T05-Q04",
+      "type": "choice_single",
+      "title": "Разбор JSON",
+      "file": "steps/56-T05-Q04.md",
+      "options": [
+        {
+          "id": "A",
+          "text": "Изображение"
+        },
+        {
+          "id": "B",
+          "text": "Список Python, содержащий словари"
+        },
+        {
+          "id": "C",
+          "text": "Вычислительное ядро"
+        },
+        {
+          "id": "D",
+          "text": "Всегда одну строку"
+        }
+      ],
+      "shuffle": true,
+      "retry": true
+    },
+    {
+      "position": 57,
+      "id": "T05-Q05",
+      "type": "choice_single",
+      "title": "Пропущенное значение",
+      "file": "steps/57-T05-Q05.md",
+      "options": [
+        {
+          "id": "A",
+          "text": "Экспериментально подтверждённый ноль"
+        },
+        {
+          "id": "B",
+          "text": "Отрицательную растворимость"
+        },
+        {
+          "id": "C",
+          "text": "Отсутствующее численное значение"
+        },
+        {
+          "id": "D",
+          "text": "Доказанную гидрофильность"
+        }
+      ],
+      "shuffle": true,
+      "retry": true
+    },
+    {
+      "position": 58,
+      "id": "T05-Q06",
+      "type": "choice_single",
+      "title": "Чтение CSV",
+      "file": "steps/58-T05-Q06.md",
+      "options": [
+        {
+          "id": "A",
+          "text": "float('-0.77')"
+        },
+        {
+          "id": "B",
+          "text": "print('-0.77')"
+        },
+        {
+          "id": "C",
+          "text": "len('-0.77')"
+        },
+        {
+          "id": "D",
+          "text": "str('-0.77')"
+        }
+      ],
+      "shuffle": true,
+      "retry": true
+    },
+    {
+      "position": 59,
+      "id": "T05-Q07",
+      "type": "choice_single",
+      "title": "Идентификация химического объекта",
+      "file": "steps/59-T05-Q07.md",
+      "options": [
+        {
+          "id": "A",
+          "text": "Это обязательно одно вещество"
+        },
+        {
+          "id": "B",
+          "text": "Любые их свойства одинаковы"
+        },
+        {
+          "id": "C",
+          "text": "Записи взаимозаменяемы"
+        },
+        {
+          "id": "D",
+          "text": "Для различения нужны идентификаторы и химические структуры"
+        }
+      ],
+      "shuffle": true,
+      "retry": true
+    },
+    {
+      "position": 60,
+      "id": "T05-Q08",
+      "type": "choice_single",
+      "title": "Представление и содержание",
+      "file": "steps/60-T05-Q08.md",
+      "options": [
+        {
+          "id": "A",
+          "text": "Обязательно изменится химическая структура"
+        },
+        {
+          "id": "B",
+          "text": "Байты изменятся, разобранный объект останется равным исходному"
+        },
+        {
+          "id": "C",
+          "text": "Python удалит запись"
+        },
+        {
+          "id": "D",
+          "text": "Численные поля станут строками"
+        }
+      ],
+      "shuffle": true,
+      "retry": true
+    },
+    {
+      "position": 61,
+      "id": "T05-N01",
+      "type": "numeric",
+      "title": "Размер закодированной строки",
+      "file": "steps/61-T05-N01.md",
+      "unit": "",
+      "retry": true
+    },
+    {
+      "position": 62,
+      "id": "T05-N02",
+      "type": "numeric",
+      "title": "Остаток Fenfuram",
+      "file": "steps/62-T05-N02.md",
+      "unit": "",
+      "retry": true
+    },
+    {
+      "position": 63,
+      "id": "T05-C01",
+      "type": "open",
+      "title": "Можно ли объединять данные разных химических форм?",
+      "file": "steps/63-T05-C01.md"
+    },
+    {
+      "position": 64,
+      "id": "T05-P01",
+      "type": "practice_text",
+      "title": "Чтение и первичная проверка научных данных",
+      "file": "steps/64-T05-P01.md"
     }
   ]
 }
