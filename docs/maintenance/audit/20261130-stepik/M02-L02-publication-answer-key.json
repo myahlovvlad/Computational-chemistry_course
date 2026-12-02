@@ -293,6 +293,113 @@
       "formative_max": 5,
       "grading": "manual_or_self_assessment",
       "show_after_attempt": true
+    },
+    "T04-Q01": {
+      "correct_option_ids": [
+        "B"
+      ],
+      "feedback": "Сравнение возвращает bool.",
+      "grading": "exact_set",
+      "show_after_attempt": true
+    },
+    "T04-Q02": {
+      "correct_option_ids": [
+        "D"
+      ],
+      "feedback": "== сравнивает, = присваивает.",
+      "grading": "exact_set",
+      "show_after_attempt": true
+    },
+    "T04-Q03": {
+      "correct_option_ids": [
+        "A"
+      ],
+      "feedback": "else — альтернативная ветвь.",
+      "grading": "exact_set",
+      "show_after_attempt": true
+    },
+    "T04-Q04": {
+      "correct_option_ids": [
+        "C"
+      ],
+      "feedback": "Нужна истинность обоих.",
+      "grading": "exact_set",
+      "show_after_attempt": true
+    },
+    "T04-Q05": {
+      "correct_option_ids": [
+        "B"
+      ],
+      "feedback": "Сокращённое вычисление.",
+      "grading": "exact_set",
+      "show_after_attempt": true
+    },
+    "T04-Q06": {
+      "correct_option_ids": [
+        "D"
+      ],
+      "feedback": "Конечность не равна научной допустимости.",
+      "grading": "exact_set",
+      "show_after_attempt": true
+    },
+    "T04-Q07": {
+      "correct_option_ids": [
+        "A"
+      ],
+      "feedback": "Соль требует отдельного обоснования.",
+      "grading": "exact_set",
+      "show_after_attempt": true
+    },
+    "T04-Q08": {
+      "correct_option_ids": [
+        "C"
+      ],
+      "feedback": "Конечные входы не исключают переполнение и underflow.",
+      "grading": "exact_set",
+      "show_after_attempt": true
+    },
+    "T04-M01": {
+      "pairs": [
+        {
+          "left_id": "L1",
+          "right_id": "R1"
+        },
+        {
+          "left_id": "L2",
+          "right_id": "R2"
+        },
+        {
+          "left_id": "L3",
+          "right_id": "R3"
+        },
+        {
+          "left_id": "L4",
+          "right_id": "R4"
+        },
+        {
+          "left_id": "L5",
+          "right_id": "R5"
+        },
+        {
+          "left_id": "L6",
+          "right_id": "R6"
+        }
+      ],
+      "grading": "exact_matching",
+      "feedback": "Различайте отсутствие сведений, нарушение контракта и успешный расчёт.",
+      "show_after_attempt": true
+    },
+    "T04-C01": {
+      "criteria": [
+        "R01/R02 CALCULATED; R03/R06 REJECTED; R04/R05 NEEDS_CLARIFICATION",
+        "Различены нарушения числового контракта и отсутствие сведений",
+        "Соль не объявлена неверным веществом",
+        "Предложена конкретная процедура уточнения CID/основы концентрации",
+        "Сохранены все ID, исходные значения и причины"
+      ],
+      "formative_max": 5,
+      "grading": "manual_or_self_assessment",
+      "show_after_attempt": true
     }
   }
 }

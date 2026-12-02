@@ -4,15 +4,15 @@
   "title": "Python как инструмент исследования",
   "publication_status": "PARTIAL_AUTHOR_APPROVED",
   "adapter_status": "NOT_RUN",
-  "step_count": 48,
+  "step_count": 64,
   "counts": {
-    "text": 13,
-    "choice_single": 23,
+    "text": 18,
+    "choice_single": 31,
     "numeric": 4,
     "sorting": 1,
-    "open": 3,
-    "practice_text": 3,
-    "matching": 1
+    "open": 4,
+    "practice_text": 4,
+    "matching": 2
   },
   "steps": [
     {
@@ -944,6 +944,352 @@
       "type": "practice_text",
       "title": "Проектирование структуры научных данных",
       "file": "steps/48-T03-P01.md"
+    },
+    {
+      "position": 49,
+      "id": "T04",
+      "type": "text",
+      "title": "Как научить программу принимать решения?",
+      "file": "steps/49-T04.md",
+      "source": "theory/modules/M02/lessons/L02/01n_boolean_conditions.md",
+      "assets": [
+        "assets/T04-decisions.html"
+      ]
+    },
+    {
+      "position": 50,
+      "id": "T04-D01",
+      "type": "text",
+      "title": "Условные конструкции if, elif, else",
+      "file": "steps/50-T04-D01.md",
+      "source": "theory/modules/M02/lessons/L02/01o_branching.md",
+      "assets": [
+        "assets/T04-decisions.html"
+      ]
+    },
+    {
+      "position": 51,
+      "id": "T04-D02",
+      "type": "text",
+      "title": "Логические операции и порядок проверки",
+      "file": "steps/51-T04-D02.md",
+      "source": "theory/modules/M02/lessons/L02/01p_boolean_logic.md",
+      "assets": [
+        "assets/T04-decisions.html"
+      ]
+    },
+    {
+      "position": 52,
+      "id": "T04-D03",
+      "type": "text",
+      "title": "Проверка научных входов",
+      "file": "steps/52-T04-D03.md",
+      "source": "theory/modules/M02/lessons/L02/01q_input_validation.md",
+      "assets": [
+        "assets/T04-decisions.html"
+      ]
+    },
+    {
+      "position": 53,
+      "id": "T04-D04",
+      "type": "text",
+      "title": "Алгоритм принятия решений",
+      "file": "steps/53-T04-D04.md",
+      "source": "theory/modules/M02/lessons/L02/01r_record_decisions.md",
+      "assets": [
+        "assets/T04-decisions.html"
+      ]
+    },
+    {
+      "position": 54,
+      "id": "T04-Q01",
+      "type": "choice_single",
+      "title": "Логический тип",
+      "file": "steps/54-T04-Q01.md",
+      "options": [
+        {
+          "id": "A",
+          "text": "int"
+        },
+        {
+          "id": "B",
+          "text": "bool"
+        },
+        {
+          "id": "C",
+          "text": "float"
+        },
+        {
+          "id": "D",
+          "text": "str"
+        }
+      ],
+      "shuffle": true,
+      "retry": true
+    },
+    {
+      "position": 55,
+      "id": "T04-Q02",
+      "type": "choice_single",
+      "title": "Присваивание и сравнение",
+      "file": "steps/55-T04-Q02.md",
+      "options": [
+        {
+          "id": "A",
+          "text": "="
+        },
+        {
+          "id": "B",
+          "text": "!="
+        },
+        {
+          "id": "C",
+          "text": ">="
+        },
+        {
+          "id": "D",
+          "text": "=="
+        }
+      ],
+      "shuffle": true,
+      "retry": true
+    },
+    {
+      "position": 56,
+      "id": "T04-Q03",
+      "type": "choice_single",
+      "title": "Условное ветвление",
+      "file": "steps/56-T04-Q03.md",
+      "options": [
+        {
+          "id": "A",
+          "text": "Если условие if ложно"
+        },
+        {
+          "id": "B",
+          "text": "Всегда"
+        },
+        {
+          "id": "C",
+          "text": "Только при ошибке Python"
+        },
+        {
+          "id": "D",
+          "text": "Если условие if истинно"
+        }
+      ],
+      "shuffle": true,
+      "retry": true
+    },
+    {
+      "position": 57,
+      "id": "T04-Q04",
+      "type": "choice_single",
+      "title": "Операция and",
+      "file": "steps/57-T04-Q04.md",
+      "options": [
+        {
+          "id": "A",
+          "text": "Всегда"
+        },
+        {
+          "id": "B",
+          "text": "Если истинно хотя бы одно"
+        },
+        {
+          "id": "C",
+          "text": "Если истинны оба"
+        },
+        {
+          "id": "D",
+          "text": "Если оба ложны"
+        }
+      ],
+      "shuffle": true,
+      "retry": true
+    },
+    {
+      "position": 58,
+      "id": "T04-Q05",
+      "type": "choice_single",
+      "title": "Порядок проверок",
+      "file": "steps/58-T04-Q05.md",
+      "options": [
+        {
+          "id": "A",
+          "text": "None становится нулём"
+        },
+        {
+          "id": "B",
+          "text": "Вторая часть не вычисляется при ложной первой"
+        },
+        {
+          "id": "C",
+          "text": "Python игнорирует ошибки"
+        },
+        {
+          "id": "D",
+          "text": "None становится строкой"
+        }
+      ],
+      "shuffle": true,
+      "retry": true
+    },
+    {
+      "position": 59,
+      "id": "T04-Q06",
+      "type": "choice_single",
+      "title": "Числовая допустимость",
+      "file": "steps/59-T04-Q06.md",
+      "options": [
+        {
+          "id": "A",
+          "text": "Масса допустима"
+        },
+        {
+          "id": "B",
+          "text": "Число положительно"
+        },
+        {
+          "id": "C",
+          "text": "Форма установлена"
+        },
+        {
+          "id": "D",
+          "text": "Число конечное"
+        }
+      ],
+      "shuffle": true,
+      "retry": true
+    },
+    {
+      "position": 60,
+      "id": "T04-Q07",
+      "type": "choice_single",
+      "title": "Химическая форма",
+      "file": "steps/60-T04-Q07.md",
+      "options": [
+        {
+          "id": "A",
+          "text": "Уточнить основу концентрации и применимость модели"
+        },
+        {
+          "id": "B",
+          "text": "Использовать массу кислоты"
+        },
+        {
+          "id": "C",
+          "text": "Принять первое число"
+        },
+        {
+          "id": "D",
+          "text": "Присвоить ноль"
+        }
+      ],
+      "shuffle": true,
+      "retry": true
+    },
+    {
+      "position": 61,
+      "id": "T04-Q08",
+      "type": "choice_single",
+      "title": "Проверка результата",
+      "file": "steps/61-T04-Q08.md",
+      "options": [
+        {
+          "id": "A",
+          "text": "Да, всегда"
+        },
+        {
+          "id": "B",
+          "text": "Да, если float"
+        },
+        {
+          "id": "C",
+          "text": "Нет, нужно проверить результат"
+        },
+        {
+          "id": "D",
+          "text": "Да, если известен CID"
+        }
+      ],
+      "shuffle": true,
+      "retry": true
+    },
+    {
+      "position": 62,
+      "id": "T04-M01",
+      "type": "matching",
+      "title": "Выбор исследовательского решения",
+      "file": "steps/62-T04-M01.md",
+      "left": [
+        {
+          "id": "L1",
+          "text": "Конечный объём равен нулю"
+        },
+        {
+          "id": "L2",
+          "text": "CID отсутствует"
+        },
+        {
+          "id": "L3",
+          "text": "Получена конечная положительная концентрация после всех проверок"
+        },
+        {
+          "id": "L4",
+          "text": "Масса представлена True"
+        },
+        {
+          "id": "L5",
+          "text": "Кальциевая соль вне области модели"
+        },
+        {
+          "id": "L6",
+          "text": "Результат равен Infinity"
+        }
+      ],
+      "right": [
+        {
+          "id": "R1",
+          "text": "REJECTED — недопустимый объём"
+        },
+        {
+          "id": "R2",
+          "text": "NEEDS_CLARIFICATION — неизвестный CID"
+        },
+        {
+          "id": "R3",
+          "text": "CALCULATED — проверенный расчёт"
+        },
+        {
+          "id": "R4",
+          "text": "REJECTED — недопустимый тип"
+        },
+        {
+          "id": "R5",
+          "text": "NEEDS_CLARIFICATION — другая форма"
+        },
+        {
+          "id": "R6",
+          "text": "REJECTED — неконечный результат"
+        }
+      ],
+      "shuffle": true,
+      "retry": true
+    },
+    {
+      "position": 63,
+      "id": "T04-C01",
+      "type": "open",
+      "title": "Ошибка или отсутствие информации?",
+      "file": "steps/63-T04-C01.md"
+    },
+    {
+      "position": 64,
+      "id": "T04-P01",
+      "type": "practice_text",
+      "title": "Проектирование процедуры предварительной валидации",
+      "file": "steps/64-T04-P01.md"
     }
   ]
 }
