@@ -4,14 +4,14 @@
   "title": "Python как инструмент исследования",
   "publication_status": "PARTIAL_AUTHOR_APPROVED",
   "adapter_status": "NOT_RUN",
-  "step_count": 104,
+  "step_count": 125,
   "counts": {
-    "text": 32,
-    "choice_single": 47,
-    "numeric": 8,
-    "sorting": 3,
-    "open": 6,
-    "practice_text": 6,
+    "text": 40,
+    "choice_single": 55,
+    "numeric": 10,
+    "sorting": 4,
+    "open": 7,
+    "practice_text": 7,
     "matching": 2
   },
   "steps": [
@@ -2002,6 +2002,377 @@
       "type": "practice_text",
       "title": "Научный вычислительный конвейер",
       "file": "steps/104-T06-P01.md"
+    },
+    {
+      "position": 105,
+      "id": "T07",
+      "type": "text",
+      "title": "Как сохранить, визуализировать и проверить результаты?",
+      "file": "steps/105-T07.md",
+      "source": "theory/modules/M02/lessons/L02/02g_export_intro.md",
+      "assets": [
+        "assets/T07-export.html"
+      ]
+    },
+    {
+      "position": 106,
+      "id": "T07-D01",
+      "type": "text",
+      "title": "Файловые пути и отдельный запуск",
+      "file": "steps/106-T07-D01.md",
+      "source": "theory/modules/M02/lessons/L02/02h_paths_runs.md",
+      "assets": [
+        "assets/T07-export.html"
+      ]
+    },
+    {
+      "position": 107,
+      "id": "T07-D02",
+      "type": "text",
+      "title": "JSON и сериализация",
+      "file": "steps/107-T07-D02.md",
+      "source": "theory/modules/M02/lessons/L02/02i_json_serialization.md",
+      "assets": [
+        "assets/T07-export.html"
+      ]
+    },
+    {
+      "position": 108,
+      "id": "T07-D03",
+      "type": "text",
+      "title": "Специальные значения и контроль типов",
+      "file": "steps/108-T07-D03.md",
+      "source": "theory/modules/M02/lessons/L02/02j_special_values.md",
+      "assets": [
+        "assets/T07-export.html"
+      ]
+    },
+    {
+      "position": 109,
+      "id": "T07-D04",
+      "type": "text",
+      "title": "Полный исследовательский отчёт",
+      "file": "steps/109-T07-D04.md",
+      "source": "theory/modules/M02/lessons/L02/02k_research_packet.md",
+      "assets": [
+        "assets/T07-export.html"
+      ]
+    },
+    {
+      "position": 110,
+      "id": "T07-D05",
+      "type": "text",
+      "title": "CSV и табличное представление",
+      "file": "steps/110-T07-D05.md",
+      "source": "theory/modules/M02/lessons/L02/02l_csv_export.md",
+      "assets": [
+        "assets/T07-export.html"
+      ]
+    },
+    {
+      "position": 111,
+      "id": "T07-D06",
+      "type": "text",
+      "title": "Matplotlib и научная визуализация",
+      "file": "steps/111-T07-D06.md",
+      "source": "theory/modules/M02/lessons/L02/02m_scientific_plots.md",
+      "assets": [
+        "assets/T07-export.html"
+      ]
+    },
+    {
+      "position": 112,
+      "id": "T07-D07",
+      "type": "text",
+      "title": "Повторное чтение и файловая приёмка",
+      "file": "steps/112-T07-D07.md",
+      "source": "theory/modules/M02/lessons/L02/02n_roundtrip_integrity.md",
+      "assets": [
+        "assets/T07-export.html"
+      ]
+    },
+    {
+      "position": 113,
+      "id": "T07-Q01",
+      "type": "choice_single",
+      "title": "Сериализация",
+      "file": "steps/113-T07-Q01.md",
+      "options": [
+        {
+          "id": "A",
+          "text": "json.loads()"
+        },
+        {
+          "id": "B",
+          "text": "json.dumps()"
+        },
+        {
+          "id": "C",
+          "text": "Path.read_text()"
+        },
+        {
+          "id": "D",
+          "text": "csv.DictReader()"
+        }
+      ],
+      "shuffle": true,
+      "retry": true
+    },
+    {
+      "position": 114,
+      "id": "T07-Q02",
+      "type": "choice_single",
+      "title": "Стандарт JSON",
+      "file": "steps/114-T07-Q02.md",
+      "options": [
+        {
+          "id": "A",
+          "text": "0"
+        },
+        {
+          "id": "B",
+          "text": "false"
+        },
+        {
+          "id": "C",
+          "text": "null"
+        },
+        {
+          "id": "D",
+          "text": "\"None\""
+        }
+      ],
+      "shuffle": true,
+      "retry": true
+    },
+    {
+      "position": 115,
+      "id": "T07-Q03",
+      "type": "choice_single",
+      "title": "Специальные значения",
+      "file": "steps/115-T07-Q03.md",
+      "options": [
+        {
+          "id": "A",
+          "text": "Стандарт JSON не допускает числовой NaN"
+        },
+        {
+          "id": "B",
+          "text": "NaN всегда ноль"
+        },
+        {
+          "id": "C",
+          "text": "JSON только для целых"
+        },
+        {
+          "id": "D",
+          "text": "NaN становится False"
+        }
+      ],
+      "shuffle": true,
+      "retry": true
+    },
+    {
+      "position": 116,
+      "id": "T07-Q04",
+      "type": "choice_single",
+      "title": "Табличные данные",
+      "file": "steps/116-T07-Q04.md",
+      "options": [
+        {
+          "id": "A",
+          "text": "float"
+        },
+        {
+          "id": "B",
+          "text": "int"
+        },
+        {
+          "id": "C",
+          "text": "bool"
+        },
+        {
+          "id": "D",
+          "text": "str"
+        }
+      ],
+      "shuffle": true,
+      "retry": true
+    },
+    {
+      "position": 117,
+      "id": "T07-Q05",
+      "type": "choice_single",
+      "title": "Выбор графика",
+      "file": "steps/117-T07-Q05.md",
+      "options": [
+        {
+          "id": "A",
+          "text": "Гистограмма"
+        },
+        {
+          "id": "B",
+          "text": "Столбчатая диаграмма"
+        },
+        {
+          "id": "C",
+          "text": "Хроматограмма"
+        },
+        {
+          "id": "D",
+          "text": "Рассеяние остатков"
+        }
+      ],
+      "shuffle": true,
+      "retry": true
+    },
+    {
+      "position": 118,
+      "id": "T07-Q06",
+      "type": "choice_single",
+      "title": "Отсутствующие результаты",
+      "file": "steps/118-T07-Q06.md",
+      "options": [
+        {
+          "id": "A",
+          "text": "Нулевая концентрация"
+        },
+        {
+          "id": "B",
+          "text": "Средняя концентрация"
+        },
+        {
+          "id": "C",
+          "text": "Не включать в числовой график, сохранить в журнале"
+        },
+        {
+          "id": "D",
+          "text": "Удалить из всех файлов"
+        }
+      ],
+      "shuffle": true,
+      "retry": true
+    },
+    {
+      "position": 119,
+      "id": "T07-Q07",
+      "type": "choice_single",
+      "title": "Повторное чтение",
+      "file": "steps/119-T07-Q07.md",
+      "options": [
+        {
+          "id": "A",
+          "text": "Сохранение представления данных после записи и чтения"
+        },
+        {
+          "id": "B",
+          "text": "Истинность модели"
+        },
+        {
+          "id": "C",
+          "text": "Точность весов"
+        },
+        {
+          "id": "D",
+          "text": "Скорость"
+        }
+      ],
+      "shuffle": true,
+      "retry": true
+    },
+    {
+      "position": 120,
+      "id": "T07-Q08",
+      "type": "choice_single",
+      "title": "Контрольные суммы",
+      "file": "steps/120-T07-Q08.md",
+      "options": [
+        {
+          "id": "A",
+          "text": "Научную достоверность"
+        },
+        {
+          "id": "B",
+          "text": "Отсутствие систематической погрешности"
+        },
+        {
+          "id": "C",
+          "text": "Химическую форму"
+        },
+        {
+          "id": "D",
+          "text": "С высокой надёжностью побайтовую неизменность"
+        }
+      ],
+      "shuffle": true,
+      "retry": true
+    },
+    {
+      "position": 121,
+      "id": "T07-N01",
+      "type": "numeric",
+      "title": "Перевод концентрации",
+      "file": "steps/121-T07-N01.md",
+      "unit": "ммоль/л",
+      "retry": true
+    },
+    {
+      "position": 122,
+      "id": "T07-N02",
+      "type": "numeric",
+      "title": "Доля рассчитанных записей",
+      "file": "steps/122-T07-N02.md",
+      "unit": "%",
+      "retry": true
+    },
+    {
+      "position": 123,
+      "id": "T07-S01",
+      "type": "sorting",
+      "title": "Подготовка исследовательского пакета",
+      "file": "steps/123-T07-S01.md",
+      "items": [
+        {
+          "id": "S1",
+          "text": "Повторно прочитать файлы, проверить структуру и значения"
+        },
+        {
+          "id": "S2",
+          "text": "Зафиксировать источник и исходные записи"
+        },
+        {
+          "id": "S3",
+          "text": "Сформировать структурированный отчёт"
+        },
+        {
+          "id": "S4",
+          "text": "Записать JSON, CSV и сохранить график"
+        },
+        {
+          "id": "S5",
+          "text": "Выполнить вычислительную обработку"
+        },
+        {
+          "id": "S6",
+          "text": "Сформировать реестр файлов с SHA-256 и проверить его"
+        }
+      ],
+      "shuffle": true,
+      "retry": true
+    },
+    {
+      "position": 124,
+      "id": "T07-C01",
+      "type": "open",
+      "title": "Красивый график, неправильный вывод",
+      "file": "steps/124-T07-C01.md"
+    },
+    {
+      "position": 125,
+      "id": "T07-P01",
+      "type": "practice_text",
+      "title": "Воспроизводимый пакет научных результатов",
+      "file": "steps/125-T07-P01.md"
     }
   ]
 }

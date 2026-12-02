@@ -608,6 +608,111 @@
       "formative_max": 5,
       "grading": "manual_or_self_assessment",
       "show_after_attempt": true
+    },
+    "T07-Q01": {
+      "correct_option_ids": [
+        "B"
+      ],
+      "feedback": "dumps сериализует объект.",
+      "grading": "exact_set",
+      "show_after_attempt": true
+    },
+    "T07-Q02": {
+      "correct_option_ids": [
+        "C"
+      ],
+      "feedback": "null — отсутствие значения, не ноль.",
+      "grading": "exact_set",
+      "show_after_attempt": true
+    },
+    "T07-Q03": {
+      "correct_option_ids": [
+        "A"
+      ],
+      "feedback": "Нужна документированная схема.",
+      "grading": "exact_set",
+      "show_after_attempt": true
+    },
+    "T07-Q04": {
+      "correct_option_ids": [
+        "D"
+      ],
+      "feedback": "Обычные поля читаются как строки.",
+      "grading": "exact_set",
+      "show_after_attempt": true
+    },
+    "T07-Q05": {
+      "correct_option_ids": [
+        "B"
+      ],
+      "feedback": "Сравнение категорий.",
+      "grading": "exact_set",
+      "show_after_attempt": true
+    },
+    "T07-Q06": {
+      "correct_option_ids": [
+        "C"
+      ],
+      "feedback": "Нет результата не значит ноль.",
+      "grading": "exact_set",
+      "show_after_attempt": true
+    },
+    "T07-Q07": {
+      "correct_option_ids": [
+        "A"
+      ],
+      "feedback": "Сравнение исходного и восстановленного представлений.",
+      "grading": "exact_set",
+      "show_after_attempt": true
+    },
+    "T07-Q08": {
+      "correct_option_ids": [
+        "D"
+      ],
+      "feedback": "Хеш относится к байтам.",
+      "grading": "exact_set",
+      "show_after_attempt": true
+    },
+    "T07-N01": {
+      "value": 0.260146,
+      "unit": "ммоль/л",
+      "absolute_tolerance": 5e-7,
+      "feedback": "Умножьте на 1000.",
+      "grading": "numeric_absolute_tolerance",
+      "show_after_attempt": true
+    },
+    "T07-N02": {
+      "value": 87.5,
+      "unit": "%",
+      "absolute_tolerance": 1e-9,
+      "feedback": "875/1000×100; остальные входы остаются в журнале.",
+      "grading": "numeric_absolute_tolerance",
+      "show_after_attempt": true
+    },
+    "T07-S01": {
+      "correct_order": [
+        "S2",
+        "S5",
+        "S3",
+        "S4",
+        "S1",
+        "S6"
+      ],
+      "grading": "exact_order",
+      "feedback": "Источник → расчёт → отчёт → экспорт → round-trip → реестр.",
+      "show_after_attempt": true
+    },
+    "T07-C01": {
+      "criteria": [
+        "Отсутствующий результат не ноль",
+        "Среднее искусственно уменьшается вдвое (≈0.387553 против 0.193776 ммоль/л)",
+        "График рассчитанных с прозрачным указанием охвата",
+        "Научный смысл среднего разных веществ не установлен постановкой",
+        "Журнал отказов с исходными данными и причинами"
+      ],
+      "formative_max": 5,
+      "grading": "manual_or_self_assessment",
+      "show_after_attempt": true
     }
   }
 }
