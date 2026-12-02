@@ -779,6 +779,133 @@
       "reference": "practicuum/modules/M02/lessons/L02/instructor/rubric.md",
       "feedback": "Использовать исходную рубрику; численный PASS не заменяет содержательное оценивание; допускается обоснованная альтернативная схема. Проходной балл не установлен.",
       "show_after_attempt": true
+    },
+    "T09-Q01": {
+      "correct_option_ids": [
+        "B"
+      ],
+      "feedback": "Повторы предусмотрены планом.",
+      "grading": "exact_set",
+      "show_after_attempt": true
+    },
+    "T09-Q02": {
+      "correct_option_ids": [
+        "D"
+      ],
+      "feedback": "tr — строка, td — ячейка.",
+      "grading": "exact_set",
+      "show_after_attempt": true
+    },
+    "T09-Q03": {
+      "correct_option_ids": [
+        "A"
+      ],
+      "feedback": "Сохраняется вложенный текст.",
+      "grading": "exact_set",
+      "show_after_attempt": true
+    },
+    "T09-Q04": {
+      "correct_option_ids": [
+        "C"
+      ],
+      "feedback": "Численное и текстовое сравнение различны.",
+      "grading": "exact_set",
+      "show_after_attempt": true
+    },
+    "T09-Q05": {
+      "correct_option_ids": [
+        "B"
+      ],
+      "feedback": "Количество не обнаруживает подмену.",
+      "grading": "exact_set",
+      "show_after_attempt": true
+    },
+    "T09-Q06": {
+      "correct_option_ids": [
+        "D"
+      ],
+      "feedback": "Нельзя выдумывать измеренные ширины.",
+      "grading": "exact_set",
+      "show_after_attempt": true
+    },
+    "T09-N01": {
+      "value": 0.3,
+      "unit": "с",
+      "absolute_tolerance": 1e-9,
+      "feedback": "Умножить на 60.",
+      "grading": "numeric_absolute_tolerance",
+      "show_after_attempt": true
+    },
+    "T09-N02": {
+      "value": 30,
+      "unit": "%",
+      "absolute_tolerance": 1e-9,
+      "feedback": "6/20×100.",
+      "grading": "numeric_absolute_tolerance",
+      "show_after_attempt": true
+    },
+    "T09-C01": {
+      "criteria": [
+        "Недостаточность количества",
+        "Три контролируемых дефекта",
+        "Подходящие проверки",
+        "Учтены повторы",
+        "Граница использования"
+      ],
+      "formative_max": 5,
+      "grading": "manual_or_self_assessment",
+      "show_after_attempt": true
+    },
+    "T09-C02": {
+      "grading": "manual_or_self_assessment",
+      "summative_max": 12,
+      "criteria": [
+        {
+          "name": "Вопрос и источник",
+          "max": 2,
+          "evidence": "Первичная работа, точное место утверждения и связь с решением досье"
+        },
+        {
+          "name": "Данные и условия",
+          "max": 2,
+          "evidence": "Правильные объект/форма, endpoint, единицы, методы и явные неизвестные"
+        },
+        {
+          "name": "Воспроизводимость",
+          "max": 2,
+          "evidence": "Прослеживаемая операция с исходными значениями и проверкой; при нехватке входов — доказанная граница и выполненная доступная проверка"
+        },
+        {
+          "name": "Критическая оценка",
+          "max": 2,
+          "evidence": "Сильная сторона, конкретное ограничение и альтернативное объяснение связаны с силой вывода"
+        },
+        {
+          "name": "Перенос B",
+          "max": 2,
+          "evidence": "Область применимости и граница переноса обоснованы; решение досье обновлено"
+        },
+        {
+          "name": "Следующая проверка",
+          "max": 2,
+          "evidence": "Независимое наблюдение, контроль и критерий пересмотра позволяют различить объяснения"
+        }
+      ],
+      "acceptance": {
+        "minimum": 9,
+        "nonzero": [
+          "Данные и условия",
+          "Воспроизводимость",
+          "Перенос B"
+        ]
+      },
+      "critical_errors": [
+        "Выдуманные наблюдения",
+        "Подмена формы/endpoint",
+        "Симуляция выдана за измерение"
+      ],
+      "reference": "programm/ARTICLE_REVIEW_RUBRIC.md",
+      "show_after_attempt": true
     }
   }
 }

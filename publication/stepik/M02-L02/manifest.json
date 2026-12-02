@@ -2,16 +2,16 @@
   "schema": "stepik-manual-publication-v1",
   "lesson_id": "M02-L02",
   "title": "Python как инструмент исследования",
-  "publication_status": "PARTIAL_AUTHOR_APPROVED",
+  "publication_status": "AUTHOR_APPROVED_SOURCE",
   "adapter_status": "NOT_RUN",
-  "step_count": 135,
+  "step_count": 154,
   "counts": {
-    "text": 42,
-    "choice_single": 58,
-    "numeric": 10,
+    "text": 50,
+    "choice_single": 64,
+    "numeric": 12,
     "sorting": 4,
-    "open": 8,
-    "practice_text": 11,
+    "open": 10,
+    "practice_text": 12,
     "matching": 2
   },
   "steps": [
@@ -2530,6 +2530,303 @@
       "source": "practicuum/modules/M02/lessons/L02/instructor/rubric.md",
       "assets": [
         "assets/T08-investigation.html"
+      ]
+    },
+    {
+      "position": 136,
+      "id": "T09",
+      "type": "text",
+      "title": "Как проверить перенос данных из научной статьи?",
+      "file": "steps/136-T09.md",
+      "source": "theory/modules/M02/lessons/L02/02q_article_transfer.md",
+      "assets": [
+        "assets/T09-article.html"
+      ]
+    },
+    {
+      "position": 137,
+      "id": "T09-D01",
+      "type": "text",
+      "title": "Экспериментальная таблица и повторы",
+      "file": "steps/137-T09-D01.md",
+      "source": "theory/modules/M02/lessons/L02/02r_experimental_table.md",
+      "assets": [
+        "assets/T09-article.html"
+      ]
+    },
+    {
+      "position": 138,
+      "id": "T09-D02",
+      "type": "text",
+      "title": "XML и поиск первичной таблицы",
+      "file": "steps/138-T09-D02.md",
+      "source": "theory/modules/M02/lessons/L02/02s_xml_tree.md",
+      "assets": [
+        "assets/T09-article.html"
+      ]
+    },
+    {
+      "position": 139,
+      "id": "T09-D03",
+      "type": "text",
+      "title": "Извлечение заголовков и строк",
+      "file": "steps/139-T09-D03.md",
+      "source": "theory/modules/M02/lessons/L02/02t_xml_extraction.md",
+      "assets": [
+        "assets/T09-article.html"
+      ]
+    },
+    {
+      "position": 140,
+      "id": "T09-D04",
+      "type": "text",
+      "title": "Сопоставление XML, CSV и Decimal",
+      "file": "steps/140-T09-D04.md",
+      "source": "theory/modules/M02/lessons/L02/02u_decimal_comparison.md",
+      "assets": [
+        "assets/T09-article.html"
+      ]
+    },
+    {
+      "position": 141,
+      "id": "T09-D05",
+      "type": "text",
+      "title": "Разобранный пример A",
+      "file": "steps/141-T09-D05.md",
+      "source": "theory/modules/M02/lessons/L02/02v_article_case_A.md",
+      "assets": [
+        "assets/T09-article.html"
+      ]
+    },
+    {
+      "position": 142,
+      "id": "T09-D06",
+      "type": "text",
+      "title": "Контроль дефектов переноса",
+      "file": "steps/142-T09-D06.md",
+      "source": "theory/modules/M02/lessons/L02/02w_transfer_defects.md",
+      "assets": [
+        "assets/T09-article.html"
+      ]
+    },
+    {
+      "position": 143,
+      "id": "T09-D07",
+      "type": "text",
+      "title": "Границы научных выводов",
+      "file": "steps/143-T09-D07.md",
+      "source": "theory/modules/M02/lessons/L02/02x_article_claim_limits.md",
+      "assets": [
+        "assets/T09-article.html"
+      ]
+    },
+    {
+      "position": 144,
+      "id": "T09-Q01",
+      "type": "choice_single",
+      "title": "Экспериментальный дизайн",
+      "file": "steps/144-T09-Q01.md",
+      "options": [
+        {
+          "id": "A",
+          "text": "Все строки ошибочны"
+        },
+        {
+          "id": "B",
+          "text": "Это могут быть отдельные повторные наблюдения"
+        },
+        {
+          "id": "C",
+          "text": "Отклики всегда одинаковы"
+        },
+        {
+          "id": "D",
+          "text": "Повторы не имеют значения"
+        }
+      ],
+      "shuffle": true,
+      "retry": true
+    },
+    {
+      "position": 145,
+      "id": "T09-Q02",
+      "type": "choice_single",
+      "title": "XML",
+      "file": "steps/145-T09-Q02.md",
+      "options": [
+        {
+          "id": "A",
+          "text": "article"
+        },
+        {
+          "id": "B",
+          "text": "tbody"
+        },
+        {
+          "id": "C",
+          "text": "tr"
+        },
+        {
+          "id": "D",
+          "text": "td"
+        }
+      ],
+      "shuffle": true,
+      "retry": true
+    },
+    {
+      "position": 146,
+      "id": "T09-Q03",
+      "type": "choice_single",
+      "title": "Извлечение данных",
+      "file": "steps/146-T09-Q03.md",
+      "options": [
+        {
+          "id": "A",
+          "text": "Собрать текст элемента и потомков"
+        },
+        {
+          "id": "B",
+          "text": "Изменить единицы"
+        },
+        {
+          "id": "C",
+          "text": "Удалить строки"
+        },
+        {
+          "id": "D",
+          "text": "Вычислить концентрацию"
+        }
+      ],
+      "shuffle": true,
+      "retry": true
+    },
+    {
+      "position": 147,
+      "id": "T09-Q04",
+      "type": "choice_single",
+      "title": "Сопоставление значений",
+      "file": "steps/147-T09-Q04.md",
+      "options": [
+        {
+          "id": "A",
+          "text": "Всегда разные числа"
+        },
+        {
+          "id": "B",
+          "text": "Пропуски"
+        },
+        {
+          "id": "C",
+          "text": "Численно равны, текст различается"
+        },
+        {
+          "id": "D",
+          "text": "Логические значения"
+        }
+      ],
+      "shuffle": true,
+      "retry": true
+    },
+    {
+      "position": 148,
+      "id": "T09-Q05",
+      "type": "choice_single",
+      "title": "Целостность",
+      "file": "steps/148-T09-Q05.md",
+      "options": [
+        {
+          "id": "A",
+          "text": "Да, если нет исключения"
+        },
+        {
+          "id": "B",
+          "text": "Нет, нужна проверка полей и значений"
+        },
+        {
+          "id": "C",
+          "text": "Да, если числа"
+        },
+        {
+          "id": "D",
+          "text": "Да, если график правдоподобен"
+        }
+      ],
+      "shuffle": true,
+      "retry": true
+    },
+    {
+      "position": 149,
+      "id": "T09-Q06",
+      "type": "choice_single",
+      "title": "Границы воспроизводимости",
+      "file": "steps/149-T09-Q06.md",
+      "options": [
+        {
+          "id": "A",
+          "text": "Да"
+        },
+        {
+          "id": "B",
+          "text": "Да, если известна температура"
+        },
+        {
+          "id": "C",
+          "text": "Да, если известен CID"
+        },
+        {
+          "id": "D",
+          "text": "Нет, нужны ширины пиков"
+        }
+      ],
+      "shuffle": true,
+      "retry": true
+    },
+    {
+      "position": 150,
+      "id": "T09-N01",
+      "type": "numeric",
+      "title": "Перевод времени",
+      "file": "steps/150-T09-N01.md",
+      "unit": "с",
+      "retry": true
+    },
+    {
+      "position": 151,
+      "id": "T09-N02",
+      "type": "numeric",
+      "title": "Доля центральных опытов",
+      "file": "steps/151-T09-N02.md",
+      "unit": "%",
+      "retry": true
+    },
+    {
+      "position": 152,
+      "id": "T09-C01",
+      "type": "open",
+      "title": "Достаточно ли одинакового числа строк?",
+      "file": "steps/152-T09-C01.md"
+    },
+    {
+      "position": 153,
+      "id": "T09-P01",
+      "type": "practice_text",
+      "title": "Самостоятельная мини-рецензия",
+      "file": "steps/153-T09-P01.md",
+      "source": "practicuum/modules/M02/lessons/L02/steps/03_article_review.md",
+      "assets": [
+        "assets/T09-article.html"
+      ]
+    },
+    {
+      "position": 154,
+      "id": "T09-C02",
+      "type": "open",
+      "title": "Оценивание и завершение урока",
+      "file": "steps/154-T09-C02.md",
+      "source": "programm/ARTICLE_REVIEW_RUBRIC.md",
+      "assets": [
+        "assets/T09-article.html"
       ]
     }
   ]
