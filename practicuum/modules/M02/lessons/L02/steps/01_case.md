@@ -11,6 +11,8 @@ from pathlib import Path
 import sys
 import json
 import math
+from collections import Counter
+import matplotlib.pyplot as plt
 from IPython.display import display
 ROOT = next(p for p in [Path.cwd(), *Path.cwd().parents]
             if (p / 'programm/course.json').is_file())
@@ -54,11 +56,19 @@ display({'mass_g': mass_g, 'volume_L': volume_L,
 ```python
 def concentration(mass_mg, molar_mass, volume_ml):
     values = [mass_mg, molar_mass, volume_ml]
+    if not all(type(v) in (int, float) for v in values):
+        raise ValueError('NUMERIC_TYPE')
     if not all(math.isfinite(v) and v > 0 for v in values):
         raise ValueError('Масса, молярная масса и объём должны быть конечными и положительными')
     mass_g = mass_mg / 1000
     volume_L = volume_ml / 1000
-    return (mass_g / molar_mass) / volume_L
+    try:
+        result = (mass_g / molar_mass) / volume_L
+    except (OverflowError, ZeroDivisionError) as error:
+        raise ValueError('INVALID_RESULT') from error
+    if not math.isfinite(result) or result <= 0:
+        raise ValueError('INVALID_RESULT')
+    return result
 
 assert math.isclose(concentration(1.0, molar_mass, 10.0), c_mol_L)
 ```
@@ -69,7 +79,7 @@ assert math.isclose(concentration(1.0, molar_mass, 10.0), c_mol_L)
 
 Первые две строки ниже — учебные условия для сравнения веществ. Две последние я намеренно делаю ошибочными: нулевой объём и отрицательная масса. Они нужны для проверки процедуры и не описывают реальные измерения.
 
-Для каждой строки сначала извлекаем молярную массу выбранной карточки, затем вызываем одну и ту же функцию. Успех и отказ сохраняем раздельно, оставляя исходные значения в обеих таблицах. Так можно восстановить судьбу каждой записи.
+Для каждой строки сначала извлекаем молярную массу выбранной карточки, внутри защищённой операции, затем вызываем одну и ту же функцию. Успех и отказ сохраняем раздельно, оставляя исходные значения в обеих таблицах. Так можно восстановить судьбу каждой записи.
 
 ```python
 conditions = [
@@ -81,20 +91,32 @@ conditions = [
 valid, rejected = [], []
 for row_id, (name, mass, volume) in enumerate(conditions, start=1):
     record = {'row_id': row_id, 'name': name, 'mass_mg': mass, 'volume_ml': volume,
-              'MW_g_mol': compound(name)['molecular_weight_g_mol']}
+              'MW_g_mol': None}
+    try:
+        record['MW_g_mol'] = compound(name)['molecular_weight_g_mol']
+    except (KeyError, ValueError) as error:
+        rejected.append({**record, 'status': 'NEEDS_CLARIFICATION', 'reason': str(error)})
+        continue
     try:
         value = concentration(mass, record['MW_g_mol'], volume)
     except ValueError as error:
-        rejected.append({**record, 'reason': str(error)})
+        rejected.append({**record, 'status': 'REJECTED', 'reason': str(error)})
     else:
-        valid.append({**record, 'c_mol_L': value})
+        valid.append({**record, 'status': 'CALCULATED', 'c_mol_L': value})
 display(valid)
 display(rejected)
 assert len(valid) == 2 and len(rejected) == 2
-assert {r['row_id'] for r in valid + rejected} == set(range(1, len(conditions) + 1))
+assert Counter(r['row_id'] for r in valid + rejected) == Counter(range(1, len(conditions) + 1))
+fig, ax = plt.subplots()
+ax.bar([r['name'] for r in valid], [r['c_mol_L'] for r in valid])
+ax.set_ylabel('c (mol/L)')
+ax.set_title('Учебные расчёты, не измерения')
+fig.tight_layout()
+fig.savefig(OUT / 'concentrations.png')
+plt.close(fig)
 ```
 
-Здесь `try/except` не прячет ошибку: он превращает ожидаемый отказ в проверяемую запись. Последние два `assert` показывают, что получено ровно два успеха и два отказа и ни один row_id не исчез. При чтении внешней таблицы понадобилась бы ещё проверка типов и преобразования строк в числа; в нашем явно заданном списке входы уже числовые.
+Здесь `try/except` не прячет ошибку: он превращает ожидаемый отказ в проверяемую запись. Последние два `assert` показывают, что получено ровно два успеха и два отказа и каждый row_id представлен ровно один раз. При чтении внешней таблицы понадобилась бы ещё проверка типов и преобразования строк в числа; в нашем явно заданном списке входы уже числовые.
 
 Теперь сравните концентрации двух принятых строк со своим прогнозом. При одинаковых массе и объёме большая молярная масса даёт меньшее количество вещества и меньшую молярную концентрацию. Если бы порядок оказался обратным, я сначала проверил бы выбор карточки и перевод единиц, а затем арифметику функции.
 
