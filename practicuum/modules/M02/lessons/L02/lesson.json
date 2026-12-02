@@ -1,6 +1,9 @@
 {
   "inputs": [
-    "practicuum/shared/data/compounds.json"
+    "practicuum/shared/data/compounds.json",
+    "practicuum/shared/data/source-responses/hplc_article.xml",
+    "practicuum/shared/data/atorvastatin_hplc_table1.csv",
+    "practicuum/shared/data/hplc_provenance.json"
   ],
   "case_steps": [
     "practicuum/modules/M02/lessons/L02/steps/01_case.md",

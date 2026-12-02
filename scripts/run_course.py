@@ -34,7 +34,7 @@ def main():
     unknown=set(args.only or [])-known
     if unknown:parser.error('Неизвестные уроки: '+', '.join(sorted(unknown)))
     inputs={str(p.relative_to(ROOT)):sha(p) for p in sorted((ROOT/'practicuum/shared').rglob('*'))
-            if p.is_file() and p.suffix in {'.json','.csv','.py','.pdbqt','.sdf'}
+            if p.is_file() and p.suffix in {'.json','.csv','.py','.pdbqt','.sdf','.xml'}
             and not any(part in {'__pycache__','cache'} for part in p.parts)}
     (out/'input_manifest.json').write_text(json.dumps(inputs,indent=2),encoding='utf-8')
     previous=os.environ.get('COURSE_WORK_DIR');os.environ['COURSE_WORK_DIR']=str(out/'workspace')
