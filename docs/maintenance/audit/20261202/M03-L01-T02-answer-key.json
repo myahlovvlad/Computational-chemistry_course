@@ -1,0 +1,123 @@
+{
+  "lesson_id": "M03-L01",
+  "scope": "T02",
+  "answers": {
+    "T02-D01-Q01": {
+      "correct_option_ids": [
+        "B"
+      ],
+      "feedback": "Вернитесь к сравнению C–C–O и C–O–C в T01, если ошиблись.",
+      "diagnostic": true
+    },
+    "T02-D01-Q02": {
+      "correct_option_ids": [
+        "B"
+      ],
+      "feedback": "Поворот рисунка не меняет связей. При ошибке повторите эксперимент T01.",
+      "diagnostic": true
+    },
+    "T02-D01-Q03": {
+      "correct_option_ids": [
+        "B"
+      ],
+      "feedback": "Для химической связности нужны атомы и их связи. Повторите T01-D02 при ошибке.",
+      "diagnostic": true
+    },
+    "T02-Q01": {
+      "correct_option_ids": [
+        "B"
+      ],
+      "feedback": "Вершина представляет атом и его атрибуты.",
+      "diagnostic": false
+    },
+    "T02-Q02": {
+      "correct_option_ids": [
+        "C"
+      ],
+      "feedback": "Порядок связи — атрибут ребра.",
+      "diagnostic": false
+    },
+    "T02-Q03": {
+      "correct_option_ids": [
+        "B"
+      ],
+      "feedback": "2 C, 6 H и 1 O: девять вершин, восемь рёбер.",
+      "diagnostic": false
+    },
+    "T02-Q04": {
+      "correct_option_ids": [
+        "B"
+      ],
+      "feedback": "Нужно сравнивать связи и атрибуты.",
+      "diagnostic": false
+    },
+    "T02-Q05": {
+      "correct_option_ids": [
+        "B"
+      ],
+      "feedback": "Индексы относятся к представлению.",
+      "diagnostic": false
+    },
+    "T02-Q06": {
+      "correct_option_ids": [
+        "B"
+      ],
+      "feedback": "Геометрия требует дополнительных сведений.",
+      "diagnostic": false
+    },
+    "T02-P01": {
+      "formative_max": 3,
+      "expected_counts": {
+        "vertices": 4,
+        "edges": 3,
+        "bond_order_sum": 4
+      },
+      "rubric": [
+        "0 — нет корректной модели",
+        "1 — верны вершины",
+        "2 — верны вершины, связи и порядки",
+        "3 — также обоснованы водороды и ограничения"
+      ]
+    },
+    "T02-P02": {
+      "formative_max": 3,
+      "criteria": [
+        "Корректные атомы и связи с порядками",
+        "Корректное представление H",
+        "Отличает граф от геометрии"
+      ],
+      "reference": {
+        "atoms": [
+          "C",
+          "C",
+          "O",
+          "O"
+        ],
+        "edges": [
+          [
+            0,
+            1,
+            1
+          ],
+          [
+            1,
+            2,
+            2
+          ],
+          [
+            1,
+            3,
+            1
+          ]
+        ],
+        "hydrogens": [
+          3,
+          0,
+          0,
+          1
+        ]
+      },
+      "note": "Допускается любая согласованная нумерация; проверка преподавателем."
+    }
+  }
+}

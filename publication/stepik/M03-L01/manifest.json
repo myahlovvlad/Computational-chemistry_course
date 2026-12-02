@@ -2,15 +2,15 @@
   "schema": "stepik-manual-publication-v1",
   "lesson_id": "M03-L01",
   "title": "Молекулярная идентичность",
-  "scope": "T01",
+  "scope": "T01–T02",
   "publication_status": "AUTHOR_APPROVED_SOURCE",
   "adapter_status": "NOT_RUN",
-  "step_count": 14,
+  "step_count": 31,
   "counts": {
-    "choice_single": 8,
-    "text": 4,
+    "choice_single": 17,
+    "text": 10,
     "numeric": 1,
-    "open": 1
+    "open": 3
   },
   "steps": [
     {
@@ -287,6 +287,319 @@
       "title": "Рефлексия и переход",
       "type": "text",
       "file": "steps/14-T01-R01.md",
+      "route": "core"
+    },
+    {
+      "position": 15,
+      "id": "T02-D01-Q01",
+      "title": "Диагностика: изомеры",
+      "type": "choice_single",
+      "file": "steps/15-T02-D01-Q01.md",
+      "route": "core",
+      "options": [
+        {
+          "id": "A",
+          "text": "Число атомов кислорода"
+        },
+        {
+          "id": "B",
+          "text": "Порядок соединения атомов"
+        },
+        {
+          "id": "C",
+          "text": "Молярная масса"
+        }
+      ],
+      "shuffle": true,
+      "retry": true,
+      "diagnostic": true
+    },
+    {
+      "position": 16,
+      "id": "T02-D01-Q02",
+      "title": "Диагностика: изображение",
+      "type": "choice_single",
+      "file": "steps/16-T02-D01-Q02.md",
+      "route": "core",
+      "options": [
+        {
+          "id": "A",
+          "text": "Да"
+        },
+        {
+          "id": "B",
+          "text": "Нет"
+        },
+        {
+          "id": "C",
+          "text": "Зависит от направления поворота"
+        }
+      ],
+      "shuffle": true,
+      "retry": true,
+      "diagnostic": true
+    },
+    {
+      "position": 17,
+      "id": "T02-D01-Q03",
+      "title": "Диагностика: модель",
+      "type": "choice_single",
+      "file": "steps/17-T02-D01-Q03.md",
+      "route": "core",
+      "options": [
+        {
+          "id": "A",
+          "text": "Только число атомов"
+        },
+        {
+          "id": "B",
+          "text": "Типы атомов и сведения о связях"
+        },
+        {
+          "id": "C",
+          "text": "Только координаты на рисунке"
+        }
+      ],
+      "shuffle": true,
+      "retry": true,
+      "diagnostic": true
+    },
+    {
+      "position": 18,
+      "id": "T02",
+      "title": "Как компьютер представляет молекулу?",
+      "type": "text",
+      "file": "steps/18-T02.md",
+      "route": "core",
+      "assets": [
+        "assets/T02-graph.html"
+      ]
+    },
+    {
+      "position": 19,
+      "id": "T02-D02",
+      "title": "Исследователь молекулярного графа",
+      "type": "text",
+      "file": "steps/19-T02-D02.md",
+      "route": "core",
+      "assets": [
+        "assets/T02-graph.html"
+      ]
+    },
+    {
+      "position": 20,
+      "id": "T02-D03",
+      "title": "Как хранить информацию о связях?",
+      "type": "text",
+      "file": "steps/20-T02-D03.md",
+      "route": "core"
+    },
+    {
+      "position": 21,
+      "id": "T02-D04",
+      "title": "Матрица смежности и Python",
+      "type": "text",
+      "file": "steps/21-T02-D04.md",
+      "route": "extended",
+      "assets": [
+        "assets/T02-graph.html"
+      ]
+    },
+    {
+      "position": 22,
+      "id": "T02-D05",
+      "title": "Граф и пространственная геометрия",
+      "type": "text",
+      "file": "steps/22-T02-D05.md",
+      "route": "core"
+    },
+    {
+      "position": 23,
+      "id": "T02-Q01",
+      "title": "Вершина графа",
+      "type": "choice_single",
+      "file": "steps/23-T02-Q01.md",
+      "route": "core",
+      "options": [
+        {
+          "id": "A",
+          "text": "Молекуле целиком"
+        },
+        {
+          "id": "B",
+          "text": "Атому"
+        },
+        {
+          "id": "C",
+          "text": "Химической связи"
+        },
+        {
+          "id": "D",
+          "text": "Молярной массе"
+        }
+      ],
+      "shuffle": true,
+      "retry": true,
+      "diagnostic": false
+    },
+    {
+      "position": 24,
+      "id": "T02-Q02",
+      "title": "Двойная связь",
+      "type": "choice_single",
+      "file": "steps/24-T02-Q02.md",
+      "route": "core",
+      "options": [
+        {
+          "id": "A",
+          "text": "Двумя вершинами"
+        },
+        {
+          "id": "B",
+          "text": "Двумя соседними атомами вместо одного"
+        },
+        {
+          "id": "C",
+          "text": "Одним ребром с порядком связи 2"
+        },
+        {
+          "id": "D",
+          "text": "Удалением ребра"
+        }
+      ],
+      "shuffle": true,
+      "retry": true,
+      "diagnostic": false
+    },
+    {
+      "position": 25,
+      "id": "T02-Q03",
+      "title": "Явные водороды",
+      "type": "choice_single",
+      "file": "steps/25-T02-Q03.md",
+      "route": "core",
+      "options": [
+        {
+          "id": "A",
+          "text": "3 и 2"
+        },
+        {
+          "id": "B",
+          "text": "9 и 8"
+        },
+        {
+          "id": "C",
+          "text": "9 и 9"
+        },
+        {
+          "id": "D",
+          "text": "8 и 9"
+        }
+      ],
+      "shuffle": true,
+      "retry": true,
+      "diagnostic": false
+    },
+    {
+      "position": 26,
+      "id": "T02-Q04",
+      "title": "Критерий сравнения",
+      "type": "choice_single",
+      "file": "steps/26-T02-Q04.md",
+      "route": "core",
+      "options": [
+        {
+          "id": "A",
+          "text": "Да"
+        },
+        {
+          "id": "B",
+          "text": "Нет"
+        },
+        {
+          "id": "C",
+          "text": "Да, если графы содержат кислород"
+        }
+      ],
+      "shuffle": true,
+      "retry": true,
+      "diagnostic": false
+    },
+    {
+      "position": 27,
+      "id": "T02-Q05",
+      "title": "Нумерация",
+      "type": "choice_single",
+      "file": "steps/27-T02-Q05.md",
+      "route": "core",
+      "options": [
+        {
+          "id": "A",
+          "text": "Образуется новый изомер"
+        },
+        {
+          "id": "B",
+          "text": "Изменяется представление графа"
+        },
+        {
+          "id": "C",
+          "text": "Изменяется формула"
+        },
+        {
+          "id": "D",
+          "text": "Изменяется масса"
+        }
+      ],
+      "shuffle": true,
+      "retry": true,
+      "diagnostic": false
+    },
+    {
+      "position": 28,
+      "id": "T02-Q06",
+      "title": "Геометрия",
+      "type": "choice_single",
+      "file": "steps/28-T02-Q06.md",
+      "route": "core",
+      "options": [
+        {
+          "id": "A",
+          "text": "Да"
+        },
+        {
+          "id": "B",
+          "text": "Нет"
+        }
+      ],
+      "shuffle": true,
+      "retry": true,
+      "diagnostic": false
+    },
+    {
+      "position": 29,
+      "id": "T02-P01",
+      "title": "Самостоятельное построение графа ацетона",
+      "type": "open",
+      "file": "steps/29-T02-P01.md",
+      "route": "core",
+      "assets": [
+        "assets/T02-graph.html"
+      ]
+    },
+    {
+      "position": 30,
+      "id": "T02-P02",
+      "title": "Независимый перенос: уксусная кислота",
+      "type": "open",
+      "file": "steps/30-T02-P02.md",
+      "route": "core"
+    },
+    {
+      "position": 31,
+      "id": "T02-R01",
+      "title": "Рефлексия и переход к SMILES",
+      "type": "text",
+      "file": "steps/31-T02-R01.md",
       "route": "core"
     }
   ]
