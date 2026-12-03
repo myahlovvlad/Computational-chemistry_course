@@ -2,15 +2,15 @@
   "schema": "stepik-manual-publication-v1",
   "lesson_id": "M03-L01",
   "title": "Молекулярная идентичность",
-  "scope": "T01–T03",
+  "scope": "T01–T05",
   "publication_status": "AUTHOR_APPROVED_SOURCE",
   "adapter_status": "NOT_RUN",
-  "step_count": 57,
+  "step_count": 112,
   "counts": {
-    "choice_single": 28,
-    "text": 19,
-    "numeric": 4,
-    "open": 6
+    "choice_single": 50,
+    "text": 42,
+    "numeric": 10,
+    "open": 10
   },
   "steps": [
     {
@@ -1052,6 +1052,884 @@
       "title": "Рефлексия и переход к RDKit",
       "type": "text",
       "file": "steps/57-T03-R01.md",
+      "route": "core"
+    },
+    {
+      "position": 58,
+      "id": "T04-D01-Q01",
+      "title": "Диагностика: SMILES",
+      "type": "choice_single",
+      "file": "steps/58-T04-D01-Q01.md",
+      "route": "core",
+      "options": [
+        {
+          "id": "A",
+          "text": "Только массу"
+        },
+        {
+          "id": "B",
+          "text": "Химическое представление структуры"
+        },
+        {
+          "id": "C",
+          "text": "Полные координаты"
+        }
+      ],
+      "shuffle": true,
+      "retry": true,
+      "diagnostic": true
+    },
+    {
+      "position": 59,
+      "id": "T04-D01-Q02",
+      "title": "Диагностика: функция",
+      "type": "choice_single",
+      "file": "steps/59-T04-D01-Q02.md",
+      "route": "core",
+      "options": [
+        {
+          "id": "A",
+          "text": "Вызываемый блок действий"
+        },
+        {
+          "id": "B",
+          "text": "Только число"
+        },
+        {
+          "id": "C",
+          "text": "Файл"
+        }
+      ],
+      "shuffle": true,
+      "retry": true,
+      "diagnostic": true
+    },
+    {
+      "position": 60,
+      "id": "T04-D01-Q03",
+      "title": "Диагностика: проверка",
+      "type": "choice_single",
+      "file": "steps/60-T04-D01-Q03.md",
+      "route": "core",
+      "options": [
+        {
+          "id": "A",
+          "text": "Удалить вход"
+        },
+        {
+          "id": "B",
+          "text": "Проверить объект"
+        },
+        {
+          "id": "C",
+          "text": "Округлить массу"
+        }
+      ],
+      "shuffle": true,
+      "retry": true,
+      "diagnostic": true
+    },
+    {
+      "position": 61,
+      "id": "T04",
+      "title": "Как RDKit превращает строку в химический объект?",
+      "type": "text",
+      "file": "steps/61-T04.md",
+      "route": "core",
+      "assets": [
+        "assets/T04-rdkit.html"
+      ]
+    },
+    {
+      "position": 62,
+      "id": "T04-D02",
+      "title": "Первый объект",
+      "type": "text",
+      "file": "steps/62-T04-D02.md",
+      "route": "core"
+    },
+    {
+      "position": 63,
+      "id": "T04-D03",
+      "title": "Методы Mol",
+      "type": "text",
+      "file": "steps/63-T04-D03.md",
+      "route": "core",
+      "assets": [
+        "assets/T04-rdkit.html"
+      ]
+    },
+    {
+      "position": 64,
+      "id": "T04-D04",
+      "title": "Инспектор атомов",
+      "type": "text",
+      "file": "steps/64-T04-D04.md",
+      "route": "extended",
+      "assets": [
+        "assets/T04-rdkit.html"
+      ]
+    },
+    {
+      "position": 65,
+      "id": "T04-D05",
+      "title": "Инспектор связей",
+      "type": "text",
+      "file": "steps/65-T04-D05.md",
+      "route": "extended",
+      "assets": [
+        "assets/T04-rdkit.html"
+      ]
+    },
+    {
+      "position": 66,
+      "id": "T04-D06",
+      "title": "Явные водороды",
+      "type": "text",
+      "file": "steps/66-T04-D06.md",
+      "route": "core",
+      "assets": [
+        "assets/T04-rdkit.html"
+      ]
+    },
+    {
+      "position": 67,
+      "id": "T04-D07",
+      "title": "Ошибка разбора",
+      "type": "text",
+      "file": "steps/67-T04-D07.md",
+      "route": "core",
+      "assets": [
+        "assets/T04-rdkit.html"
+      ]
+    },
+    {
+      "position": 68,
+      "id": "T04-D08",
+      "title": "Пустой граф",
+      "type": "text",
+      "file": "steps/68-T04-D08.md",
+      "route": "core",
+      "assets": [
+        "assets/T04-rdkit.html"
+      ]
+    },
+    {
+      "position": 69,
+      "id": "T04-D09",
+      "title": "Санитизация",
+      "type": "text",
+      "file": "steps/69-T04-D09.md",
+      "route": "core",
+      "assets": [
+        "assets/T04-rdkit.html"
+      ]
+    },
+    {
+      "position": 70,
+      "id": "T04-D10",
+      "title": "Лаборатория диагностики",
+      "type": "text",
+      "file": "steps/70-T04-D10.md",
+      "route": "core",
+      "assets": [
+        "assets/T04-rdkit.html"
+      ]
+    },
+    {
+      "position": 71,
+      "id": "T04-D11",
+      "title": "Контракт безопасного разбора",
+      "type": "text",
+      "file": "steps/71-T04-D11.md",
+      "route": "core"
+    },
+    {
+      "position": 72,
+      "id": "T04-D12",
+      "title": "Контролируемый эксперимент",
+      "type": "text",
+      "file": "steps/72-T04-D12.md",
+      "route": "core"
+    },
+    {
+      "position": 73,
+      "id": "T04-D13",
+      "title": "Изображение в Jupyter",
+      "type": "text",
+      "file": "steps/73-T04-D13.md",
+      "route": "extended"
+    },
+    {
+      "position": 74,
+      "id": "T04-Q01",
+      "title": "Назначение MolFromSmiles",
+      "type": "choice_single",
+      "file": "steps/74-T04-Q01.md",
+      "route": "core",
+      "options": [
+        {
+          "id": "A",
+          "text": "Вычисляет кипение"
+        },
+        {
+          "id": "B",
+          "text": "Создаёт химический объект из SMILES"
+        },
+        {
+          "id": "C",
+          "text": "Определяет чистоту"
+        },
+        {
+          "id": "D",
+          "text": "Выполняет квантовый расчёт"
+        }
+      ],
+      "shuffle": true,
+      "retry": true,
+      "diagnostic": false
+    },
+    {
+      "position": 75,
+      "id": "T04-Q02",
+      "title": "Число атомов",
+      "type": "choice_single",
+      "file": "steps/75-T04-Q02.md",
+      "route": "core",
+      "options": [
+        {
+          "id": "A",
+          "text": "Все физические атомы независимо от графа"
+        },
+        {
+          "id": "B",
+          "text": "Число вершин-атомов"
+        },
+        {
+          "id": "C",
+          "text": "Молярную массу"
+        },
+        {
+          "id": "D",
+          "text": "Число связей"
+        }
+      ],
+      "shuffle": true,
+      "retry": true,
+      "diagnostic": false
+    },
+    {
+      "position": 76,
+      "id": "T04-Q03",
+      "title": "Отказ",
+      "type": "choice_single",
+      "file": "steps/76-T04-Q03.md",
+      "route": "core",
+      "options": [
+        {
+          "id": "A",
+          "text": "Нет кислорода"
+        },
+        {
+          "id": "B",
+          "text": "Не получен объект"
+        },
+        {
+          "id": "C",
+          "text": "Пустой Mol"
+        },
+        {
+          "id": "D",
+          "text": "Нулевая масса"
+        }
+      ],
+      "shuffle": true,
+      "retry": true,
+      "diagnostic": false
+    },
+    {
+      "position": 77,
+      "id": "T04-Q04",
+      "title": "Пустой вход",
+      "type": "choice_single",
+      "file": "steps/77-T04-Q04.md",
+      "route": "core",
+      "options": [
+        {
+          "id": "A",
+          "text": "Непустой Mol"
+        },
+        {
+          "id": "B",
+          "text": "Mol с нулём атомов"
+        },
+        {
+          "id": "C",
+          "text": "1"
+        },
+        {
+          "id": "D",
+          "text": "Только исключение"
+        }
+      ],
+      "shuffle": true,
+      "retry": true,
+      "diagnostic": false
+    },
+    {
+      "position": 78,
+      "id": "T04-Q05",
+      "title": "Водороды",
+      "type": "choice_single",
+      "file": "steps/78-T04-Q05.md",
+      "route": "core",
+      "options": [
+        {
+          "id": "A",
+          "text": "Состав"
+        },
+        {
+          "id": "B",
+          "text": "Представление H"
+        },
+        {
+          "id": "C",
+          "text": "Тип O"
+        },
+        {
+          "id": "D",
+          "text": "Стереохимию"
+        }
+      ],
+      "shuffle": true,
+      "retry": true,
+      "diagnostic": false
+    },
+    {
+      "position": 79,
+      "id": "T04-Q06",
+      "title": "Двойная связь",
+      "type": "choice_single",
+      "file": "steps/79-T04-Q06.md",
+      "route": "core",
+      "options": [
+        {
+          "id": "A",
+          "text": "SINGLE"
+        },
+        {
+          "id": "B",
+          "text": "DOUBLE"
+        },
+        {
+          "id": "C",
+          "text": "HYDROGEN"
+        },
+        {
+          "id": "D",
+          "text": "NONE"
+        }
+      ],
+      "shuffle": true,
+      "retry": true,
+      "diagnostic": false
+    },
+    {
+      "position": 80,
+      "id": "T04-Q07",
+      "title": "Санитизация",
+      "type": "choice_single",
+      "file": "steps/80-T04-Q07.md",
+      "route": "core",
+      "options": [
+        {
+          "id": "A",
+          "text": "Чистоту"
+        },
+        {
+          "id": "B",
+          "text": "Соответствие правилам RDKit"
+        },
+        {
+          "id": "C",
+          "text": "Активность"
+        },
+        {
+          "id": "D",
+          "text": "Все будущие расчёты"
+        }
+      ],
+      "shuffle": true,
+      "retry": true,
+      "diagnostic": false
+    },
+    {
+      "position": 81,
+      "id": "T04-Q08",
+      "title": "Прослеживаемость",
+      "type": "choice_single",
+      "file": "steps/81-T04-Q08.md",
+      "route": "core",
+      "options": [
+        {
+          "id": "A",
+          "text": "Для происхождения данных"
+        },
+        {
+          "id": "B",
+          "text": "Для ускорения CPU"
+        },
+        {
+          "id": "C",
+          "text": "RDKit не хранит связи"
+        },
+        {
+          "id": "D",
+          "text": "Чтобы не проверять ошибки"
+        }
+      ],
+      "shuffle": true,
+      "retry": true,
+      "diagnostic": false
+    },
+    {
+      "position": 82,
+      "id": "T04-N01",
+      "title": "Вершины метанола",
+      "type": "numeric",
+      "file": "steps/82-T04-N01.md",
+      "route": "extended",
+      "unit": "",
+      "retry": true
+    },
+    {
+      "position": 83,
+      "id": "T04-N02",
+      "title": "Рёбра метанола",
+      "type": "numeric",
+      "file": "steps/83-T04-N02.md",
+      "route": "extended",
+      "unit": "",
+      "retry": true
+    },
+    {
+      "position": 84,
+      "id": "T04-N03",
+      "title": "Метанол с H",
+      "type": "numeric",
+      "file": "steps/84-T04-N03.md",
+      "route": "extended",
+      "unit": "",
+      "retry": true
+    },
+    {
+      "position": 85,
+      "id": "T04-P01",
+      "title": "Паспорт разбора",
+      "type": "open",
+      "file": "steps/85-T04-P01.md",
+      "route": "core"
+    },
+    {
+      "position": 86,
+      "id": "T04-P02",
+      "title": "Независимый перенос",
+      "type": "open",
+      "file": "steps/86-T04-P02.md",
+      "route": "core"
+    },
+    {
+      "position": 87,
+      "id": "T04-R01",
+      "title": "Рефлексия",
+      "type": "text",
+      "file": "steps/87-T04-R01.md",
+      "route": "core"
+    },
+    {
+      "position": 88,
+      "id": "T05-D01-Q01",
+      "title": "Диагностика: граф",
+      "type": "choice_single",
+      "file": "steps/88-T05-D01-Q01.md",
+      "route": "core",
+      "options": [
+        {
+          "id": "A",
+          "text": "Граф с химическими атрибутами"
+        },
+        {
+          "id": "B",
+          "text": "Только массу"
+        },
+        {
+          "id": "C",
+          "text": "Обязательно 3D"
+        }
+      ],
+      "shuffle": true,
+      "retry": true,
+      "diagnostic": true
+    },
+    {
+      "position": 89,
+      "id": "T05-D01-Q02",
+      "title": "Диагностика: эквивалентность",
+      "type": "choice_single",
+      "file": "steps/89-T05-D01-Q02.md",
+      "route": "core",
+      "options": [
+        {
+          "id": "A",
+          "text": "Нет"
+        },
+        {
+          "id": "B",
+          "text": "Да"
+        },
+        {
+          "id": "C",
+          "text": "Только неорганические вещества"
+        }
+      ],
+      "shuffle": true,
+      "retry": true,
+      "diagnostic": true
+    },
+    {
+      "position": 90,
+      "id": "T05-D01-Q03",
+      "title": "Диагностика: объект",
+      "type": "choice_single",
+      "file": "steps/90-T05-D01-Q03.md",
+      "route": "core",
+      "options": [
+        {
+          "id": "A",
+          "text": "Длину строки"
+        },
+        {
+          "id": "B",
+          "text": "Массу"
+        },
+        {
+          "id": "C",
+          "text": "Успех разбора и непустоту"
+        }
+      ],
+      "shuffle": true,
+      "retry": true,
+      "diagnostic": true
+    },
+    {
+      "position": 91,
+      "id": "T05",
+      "title": "Почему разные SMILES могут описывать одну молекулу?",
+      "type": "text",
+      "file": "steps/91-T05.md",
+      "route": "core",
+      "assets": [
+        "assets/T05-canonical.html"
+      ]
+    },
+    {
+      "position": 92,
+      "id": "T05-D02",
+      "title": "Обход графа",
+      "type": "text",
+      "file": "steps/92-T05-D02.md",
+      "route": "core",
+      "assets": [
+        "assets/T05-canonical.html"
+      ]
+    },
+    {
+      "position": 93,
+      "id": "T05-D03",
+      "title": "Канонический SMILES",
+      "type": "text",
+      "file": "steps/93-T05-D03.md",
+      "route": "core"
+    },
+    {
+      "position": 94,
+      "id": "T05-D04",
+      "title": "Эксперимент",
+      "type": "text",
+      "file": "steps/94-T05-D04.md",
+      "route": "core"
+    },
+    {
+      "position": 95,
+      "id": "T05-D05",
+      "title": "Изомеры и лаборатория",
+      "type": "text",
+      "file": "steps/95-T05-D05.md",
+      "route": "core",
+      "assets": [
+        "assets/T05-canonical.html"
+      ]
+    },
+    {
+      "position": 96,
+      "id": "T05-D06",
+      "title": "Алгоритм очистки",
+      "type": "text",
+      "file": "steps/96-T05-D06.md",
+      "route": "core"
+    },
+    {
+      "position": 97,
+      "id": "T05-D07",
+      "title": "Группировка",
+      "type": "text",
+      "file": "steps/97-T05-D07.md",
+      "route": "core"
+    },
+    {
+      "position": 98,
+      "id": "T05-D08",
+      "title": "Границы канонизации",
+      "type": "text",
+      "file": "steps/98-T05-D08.md",
+      "route": "extended"
+    },
+    {
+      "position": 99,
+      "id": "T05-Q01",
+      "title": "Эквивалентность",
+      "type": "choice_single",
+      "file": "steps/99-T05-Q01.md",
+      "route": "core",
+      "options": [
+        {
+          "id": "A",
+          "text": "Одинаковая длина"
+        },
+        {
+          "id": "B",
+          "text": "Эквивалентные химические графы"
+        },
+        {
+          "id": "C",
+          "text": "Одинаковые символы"
+        }
+      ],
+      "shuffle": true,
+      "retry": true,
+      "diagnostic": false
+    },
+    {
+      "position": 100,
+      "id": "T05-Q02",
+      "title": "Сериализация",
+      "type": "choice_single",
+      "file": "steps/100-T05-Q02.md",
+      "route": "core",
+      "options": [
+        {
+          "id": "A",
+          "text": "MolFromSmiles"
+        },
+        {
+          "id": "B",
+          "text": "GetNumAtoms"
+        },
+        {
+          "id": "C",
+          "text": "MolToSmiles"
+        }
+      ],
+      "shuffle": true,
+      "retry": true,
+      "diagnostic": false
+    },
+    {
+      "position": 101,
+      "id": "T05-Q03",
+      "title": "Формула",
+      "type": "choice_single",
+      "file": "steps/101-T05-Q03.md",
+      "route": "core",
+      "options": [
+        {
+          "id": "A",
+          "text": "Да"
+        },
+        {
+          "id": "B",
+          "text": "Нет"
+        }
+      ],
+      "shuffle": true,
+      "retry": true,
+      "diagnostic": false
+    },
+    {
+      "position": 102,
+      "id": "T05-Q04",
+      "title": "Образец",
+      "type": "choice_single",
+      "file": "steps/102-T05-Q04.md",
+      "route": "core",
+      "options": [
+        {
+          "id": "A",
+          "text": "Да"
+        },
+        {
+          "id": "B",
+          "text": "Нет"
+        }
+      ],
+      "shuffle": true,
+      "retry": true,
+      "diagnostic": false
+    },
+    {
+      "position": 103,
+      "id": "T05-Q05",
+      "title": "Происхождение",
+      "type": "choice_single",
+      "file": "steps/103-T05-Q05.md",
+      "route": "core",
+      "options": [
+        {
+          "id": "A",
+          "text": "Прослеживаемость"
+        },
+        {
+          "id": "B",
+          "text": "Изменение массы"
+        },
+        {
+          "id": "C",
+          "text": "Ускорение"
+        }
+      ],
+      "shuffle": true,
+      "retry": true,
+      "diagnostic": false
+    },
+    {
+      "position": 104,
+      "id": "T05-Q06",
+      "title": "Библиотеки",
+      "type": "choice_single",
+      "file": "steps/104-T05-Q06.md",
+      "route": "core",
+      "options": [
+        {
+          "id": "A",
+          "text": "Да"
+        },
+        {
+          "id": "B",
+          "text": "Нет"
+        }
+      ],
+      "shuffle": true,
+      "retry": true,
+      "diagnostic": false
+    },
+    {
+      "position": 105,
+      "id": "T05-Q07",
+      "title": "Стандартизация",
+      "type": "choice_single",
+      "file": "steps/105-T05-Q07.md",
+      "route": "core",
+      "options": [
+        {
+          "id": "A",
+          "text": "Да"
+        },
+        {
+          "id": "B",
+          "text": "Нет"
+        }
+      ],
+      "shuffle": true,
+      "retry": true,
+      "diagnostic": false
+    },
+    {
+      "position": 106,
+      "id": "T05-Q08",
+      "title": "Досье",
+      "type": "choice_single",
+      "file": "steps/106-T05-Q08.md",
+      "route": "core",
+      "options": [
+        {
+          "id": "A",
+          "text": "Только число молекул"
+        },
+        {
+          "id": "B",
+          "text": "Версию, параметры и политику"
+        },
+        {
+          "id": "C",
+          "text": "Только конечные строки"
+        }
+      ],
+      "shuffle": true,
+      "retry": true,
+      "diagnostic": false
+    },
+    {
+      "position": 107,
+      "id": "T05-N01",
+      "title": "Число записей",
+      "type": "numeric",
+      "file": "steps/107-T05-N01.md",
+      "route": "extended",
+      "unit": "",
+      "retry": true
+    },
+    {
+      "position": 108,
+      "id": "T05-N02",
+      "title": "Число групп",
+      "type": "numeric",
+      "file": "steps/108-T05-N02.md",
+      "route": "extended",
+      "unit": "",
+      "retry": true
+    },
+    {
+      "position": 109,
+      "id": "T05-N03",
+      "title": "Число отказов",
+      "type": "numeric",
+      "file": "steps/109-T05-N03.md",
+      "route": "extended",
+      "unit": "",
+      "retry": true
+    },
+    {
+      "position": 110,
+      "id": "T05-P01",
+      "title": "Реестр дубликатов",
+      "type": "open",
+      "file": "steps/110-T05-P01.md",
+      "route": "core"
+    },
+    {
+      "position": 111,
+      "id": "T05-P02",
+      "title": "Независимый перенос",
+      "type": "open",
+      "file": "steps/111-T05-P02.md",
+      "route": "core"
+    },
+    {
+      "position": 112,
+      "id": "T05-R01",
+      "title": "Рефлексия",
+      "type": "text",
+      "file": "steps/112-T05-R01.md",
       "route": "core"
     }
   ]

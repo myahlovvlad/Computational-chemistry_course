@@ -1,0 +1,68 @@
+{
+  "lesson_id": "M03-L01",
+  "topic": "T05",
+  "answers": {
+    "T05-D01-Q01": {
+      "correct_option_id": "A",
+      "feedback": "SMILES описывает структуру."
+    },
+    "T05-D01-Q02": {
+      "correct_option_id": "B",
+      "feedback": "Порядок обхода может различаться."
+    },
+    "T05-D01-Q03": {
+      "correct_option_id": "C",
+      "feedback": "Проверяем объект."
+    },
+    "T05-Q01": {
+      "correct_option_id": "B",
+      "feedback": "Решающее значение имеет граф."
+    },
+    "T05-Q02": {
+      "correct_option_id": "C",
+      "feedback": "MolToSmiles сериализует объект."
+    },
+    "T05-Q03": {
+      "correct_option_id": "B",
+      "feedback": "Изомеры могут иметь одинаковую формулу."
+    },
+    "T05-Q04": {
+      "correct_option_id": "B",
+      "feedback": "Это сравнение цифровых моделей."
+    },
+    "T05-Q05": {
+      "correct_option_id": "A",
+      "feedback": "Можно восстановить обработку."
+    },
+    "T05-Q06": {
+      "correct_option_id": "B",
+      "feedback": "Алгоритмы различаются."
+    },
+    "T05-Q07": {
+      "correct_option_id": "B",
+      "feedback": "Стандартизация может изменять модель."
+    },
+    "T05-Q08": {
+      "correct_option_id": "B",
+      "feedback": "Это обеспечивает воспроизводимость."
+    },
+    "T05-N01": {
+      "answer": 7,
+      "tolerance": 0
+    },
+    "T05-N02": {
+      "answer": 3,
+      "tolerance": 0
+    },
+    "T05-N03": {
+      "answer": 1,
+      "tolerance": 0
+    },
+    "T05-P01": {
+      "expected": "5 групп: A01/A02; A03; A04/A05; A06/A07; A08. A09 PARSE_FAILED; A10 EMPTY_INPUT."
+    },
+    "T05-P02": {
+      "expected": "3 группы: B01/B02; B03; B04. B05 PARSE_FAILED; B06 INVALID_INPUT_TYPE."
+    }
+  }
+}

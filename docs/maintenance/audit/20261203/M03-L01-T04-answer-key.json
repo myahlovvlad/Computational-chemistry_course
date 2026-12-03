@@ -1,0 +1,68 @@
+{
+  "lesson_id": "M03-L01",
+  "topic": "T04",
+  "answers": {
+    "T04-D01-Q01": {
+      "correct_option_id": "B",
+      "feedback": "SMILES кодирует структуру."
+    },
+    "T04-D01-Q02": {
+      "correct_option_id": "A",
+      "feedback": "Функцию можно вызвать."
+    },
+    "T04-D01-Q03": {
+      "correct_option_id": "B",
+      "feedback": "Проверяем результат разбора."
+    },
+    "T04-Q01": {
+      "correct_option_id": "B",
+      "feedback": "Парсер создаёт объект."
+    },
+    "T04-Q02": {
+      "correct_option_id": "B",
+      "feedback": "Считаются вершины графа."
+    },
+    "T04-Q03": {
+      "correct_option_id": "B",
+      "feedback": "None не является Mol."
+    },
+    "T04-Q04": {
+      "correct_option_id": "B",
+      "feedback": "Библиотека допускает пустой граф."
+    },
+    "T04-Q05": {
+      "correct_option_id": "B",
+      "feedback": "Добавляются вершины H."
+    },
+    "T04-Q06": {
+      "correct_option_id": "B",
+      "feedback": "DOUBLE."
+    },
+    "T04-Q07": {
+      "correct_option_id": "B",
+      "feedback": "Это вычислительный критерий."
+    },
+    "T04-Q08": {
+      "correct_option_id": "A",
+      "feedback": "Сохраняем первичный вход."
+    },
+    "T04-N01": {
+      "answer": 2,
+      "tolerance": 0
+    },
+    "T04-N02": {
+      "answer": 1,
+      "tolerance": 0
+    },
+    "T04-N03": {
+      "answer": 6,
+      "tolerance": 0
+    },
+    "T04-P01": {
+      "expected": "R01 4/3; R02 4/3; R03 4/4; R04 PARSE_FAILED; R05 EMPTY_INPUT; R06 INVALID_INPUT_TYPE. Рубрика 0–3."
+    },
+    "T04-P02": {
+      "expected": "S01 3/2; S02 3/2; S03 PARSE_FAILED; S04 EMPTY_INPUT; S05 INVALID_INPUT_TYPE. Все ID сохранены."
+    }
+  }
+}
