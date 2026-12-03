@@ -2,15 +2,15 @@
   "schema": "stepik-manual-publication-v1",
   "lesson_id": "M03-L01",
   "title": "Молекулярная идентичность",
-  "scope": "T01–T02",
+  "scope": "T01–T03",
   "publication_status": "AUTHOR_APPROVED_SOURCE",
   "adapter_status": "NOT_RUN",
-  "step_count": 31,
+  "step_count": 57,
   "counts": {
-    "choice_single": 17,
-    "text": 10,
-    "numeric": 1,
-    "open": 3
+    "choice_single": 28,
+    "text": 19,
+    "numeric": 4,
+    "open": 6
   },
   "steps": [
     {
@@ -600,6 +600,458 @@
       "title": "Рефлексия и переход к SMILES",
       "type": "text",
       "file": "steps/31-T02-R01.md",
+      "route": "core"
+    },
+    {
+      "position": 32,
+      "id": "T03-D01-Q01",
+      "title": "Диагностика: связность",
+      "type": "choice_single",
+      "file": "steps/32-T03-D01-Q01.md",
+      "route": "core",
+      "options": [
+        {
+          "id": "A",
+          "text": "Только молярную массу"
+        },
+        {
+          "id": "B",
+          "text": "Типы атомов и связи между ними"
+        },
+        {
+          "id": "C",
+          "text": "Только количество атомов"
+        }
+      ],
+      "shuffle": true,
+      "retry": true,
+      "diagnostic": true
+    },
+    {
+      "position": 33,
+      "id": "T03-D01-Q02",
+      "title": "Диагностика: индексы",
+      "type": "choice_single",
+      "file": "steps/33-T03-D01-Q02.md",
+      "route": "core",
+      "options": [
+        {
+          "id": "A",
+          "text": "Обязательно изменяется"
+        },
+        {
+          "id": "B",
+          "text": "Сохраняется"
+        },
+        {
+          "id": "C",
+          "text": "Превращается в другой изомер"
+        }
+      ],
+      "shuffle": true,
+      "retry": true,
+      "diagnostic": true
+    },
+    {
+      "position": 34,
+      "id": "T03-D01-Q03",
+      "title": "Диагностика: двойная связь",
+      "type": "choice_single",
+      "file": "steps/34-T03-D01-Q03.md",
+      "route": "core",
+      "options": [
+        {
+          "id": "A",
+          "text": "Два отдельных атома"
+        },
+        {
+          "id": "B",
+          "text": "Одно ребро с порядком 2"
+        },
+        {
+          "id": "C",
+          "text": "Два независимых графа"
+        }
+      ],
+      "shuffle": true,
+      "retry": true,
+      "diagnostic": true
+    },
+    {
+      "position": 35,
+      "id": "T03",
+      "title": "Как прочитать молекулу по строке SMILES?",
+      "type": "text",
+      "file": "steps/35-T03.md",
+      "route": "core",
+      "assets": [
+        "assets/T03-smiles.html"
+      ]
+    },
+    {
+      "position": 36,
+      "id": "T03-D02",
+      "title": "Линейная запись",
+      "type": "text",
+      "file": "steps/36-T03-D02.md",
+      "route": "core",
+      "assets": [
+        "assets/T03-smiles.html"
+      ]
+    },
+    {
+      "position": 37,
+      "id": "T03-D03",
+      "title": "Порядки связей и водороды",
+      "type": "text",
+      "file": "steps/37-T03-D03.md",
+      "route": "core",
+      "assets": [
+        "assets/T03-smiles.html"
+      ]
+    },
+    {
+      "position": 38,
+      "id": "T03-D04",
+      "title": "Ветвление",
+      "type": "text",
+      "file": "steps/38-T03-D04.md",
+      "route": "core",
+      "assets": [
+        "assets/T03-smiles.html"
+      ]
+    },
+    {
+      "position": 39,
+      "id": "T03-D05",
+      "title": "Замыкание цикла",
+      "type": "text",
+      "file": "steps/39-T03-D05.md",
+      "route": "core",
+      "assets": [
+        "assets/T03-smiles.html"
+      ]
+    },
+    {
+      "position": 40,
+      "id": "T03-D06",
+      "title": "Ароматическая запись",
+      "type": "text",
+      "file": "steps/40-T03-D06.md",
+      "route": "core",
+      "assets": [
+        "assets/T03-smiles.html"
+      ]
+    },
+    {
+      "position": 41,
+      "id": "T03-D07",
+      "title": "Тренажёр чтения SMILES",
+      "type": "text",
+      "file": "steps/41-T03-D07.md",
+      "route": "core",
+      "assets": [
+        "assets/T03-smiles.html"
+      ]
+    },
+    {
+      "position": 42,
+      "id": "T03-D08",
+      "title": "Дополнительные элементы SMILES",
+      "type": "text",
+      "file": "steps/42-T03-D08.md",
+      "route": "extended"
+    },
+    {
+      "position": 43,
+      "id": "T03-Q01",
+      "title": "Представление",
+      "type": "choice_single",
+      "file": "steps/43-T03-Q01.md",
+      "route": "core",
+      "options": [
+        {
+          "id": "A",
+          "text": "Только формулу"
+        },
+        {
+          "id": "B",
+          "text": "Текстовое представление химической структуры"
+        },
+        {
+          "id": "C",
+          "text": "Масс-спектр"
+        },
+        {
+          "id": "D",
+          "text": "Полные координаты"
+        }
+      ],
+      "shuffle": true,
+      "retry": true,
+      "diagnostic": false
+    },
+    {
+      "position": 44,
+      "id": "T03-Q02",
+      "title": "Атомы",
+      "type": "choice_single",
+      "file": "steps/44-T03-Q02.md",
+      "route": "core",
+      "options": [
+        {
+          "id": "A",
+          "text": "1"
+        },
+        {
+          "id": "B",
+          "text": "2"
+        },
+        {
+          "id": "C",
+          "text": "3"
+        },
+        {
+          "id": "D",
+          "text": "4"
+        }
+      ],
+      "shuffle": true,
+      "retry": true,
+      "diagnostic": false
+    },
+    {
+      "position": 45,
+      "id": "T03-Q03",
+      "title": "Двойная связь",
+      "type": "choice_single",
+      "file": "steps/45-T03-Q03.md",
+      "route": "core",
+      "options": [
+        {
+          "id": "A",
+          "text": "Равенство"
+        },
+        {
+          "id": "B",
+          "text": "Двойную связь"
+        },
+        {
+          "id": "C",
+          "text": "Ветвление"
+        },
+        {
+          "id": "D",
+          "text": "Заряд"
+        }
+      ],
+      "shuffle": true,
+      "retry": true,
+      "diagnostic": false
+    },
+    {
+      "position": 46,
+      "id": "T03-Q04",
+      "title": "Скобки",
+      "type": "choice_single",
+      "file": "steps/46-T03-Q04.md",
+      "route": "core",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ветвление"
+        },
+        {
+          "id": "B",
+          "text": "Число атомов"
+        },
+        {
+          "id": "C",
+          "text": "Масса"
+        },
+        {
+          "id": "D",
+          "text": "Изотоп"
+        }
+      ],
+      "shuffle": true,
+      "retry": true,
+      "diagnostic": false
+    },
+    {
+      "position": 47,
+      "id": "T03-Q05",
+      "title": "Цикл",
+      "type": "choice_single",
+      "file": "steps/47-T03-Q05.md",
+      "route": "core",
+      "options": [
+        {
+          "id": "A",
+          "text": "Число H"
+        },
+        {
+          "id": "B",
+          "text": "Номер элемента"
+        },
+        {
+          "id": "C",
+          "text": "Замыкание связи"
+        },
+        {
+          "id": "D",
+          "text": "Заряд"
+        }
+      ],
+      "shuffle": true,
+      "retry": true,
+      "diagnostic": false
+    },
+    {
+      "position": 48,
+      "id": "T03-Q06",
+      "title": "Хлор",
+      "type": "choice_single",
+      "file": "steps/48-T03-Q06.md",
+      "route": "core",
+      "options": [
+        {
+          "id": "A",
+          "text": "0"
+        },
+        {
+          "id": "B",
+          "text": "1"
+        },
+        {
+          "id": "C",
+          "text": "2"
+        },
+        {
+          "id": "D",
+          "text": "3"
+        }
+      ],
+      "shuffle": true,
+      "retry": true,
+      "diagnostic": false
+    },
+    {
+      "position": 49,
+      "id": "T03-Q07",
+      "title": "Структура",
+      "type": "choice_single",
+      "file": "steps/49-T03-Q07.md",
+      "route": "core",
+      "options": [
+        {
+          "id": "A",
+          "text": "Линейную из четырёх C"
+        },
+        {
+          "id": "B",
+          "text": "Разветвлённую из четырёх C"
+        },
+        {
+          "id": "C",
+          "text": "Цикл из четырёх C"
+        },
+        {
+          "id": "D",
+          "text": "Три C"
+        }
+      ],
+      "shuffle": true,
+      "retry": true,
+      "diagnostic": false
+    },
+    {
+      "position": 50,
+      "id": "T03-Q08",
+      "title": "Регистр",
+      "type": "choice_single",
+      "file": "steps/50-T03-Q08.md",
+      "route": "core",
+      "options": [
+        {
+          "id": "A",
+          "text": "Да"
+        },
+        {
+          "id": "B",
+          "text": "Нет"
+        }
+      ],
+      "shuffle": true,
+      "retry": true,
+      "diagnostic": false
+    },
+    {
+      "position": 51,
+      "id": "T03-N01",
+      "title": "Число вершин",
+      "type": "numeric",
+      "file": "steps/51-T03-N01.md",
+      "route": "extended",
+      "unit": "",
+      "retry": true
+    },
+    {
+      "position": 52,
+      "id": "T03-N02",
+      "title": "Число рёбер",
+      "type": "numeric",
+      "file": "steps/52-T03-N02.md",
+      "route": "extended",
+      "unit": "",
+      "retry": true
+    },
+    {
+      "position": 53,
+      "id": "T03-N03",
+      "title": "Сумма порядков связей",
+      "type": "numeric",
+      "file": "steps/53-T03-N03.md",
+      "route": "extended",
+      "unit": "",
+      "retry": true
+    },
+    {
+      "position": 54,
+      "id": "T03-P01",
+      "title": "Восстановление графа CC(C)CO",
+      "type": "open",
+      "file": "steps/54-T03-P01.md",
+      "route": "core",
+      "assets": [
+        "assets/T03-smiles.html"
+      ]
+    },
+    {
+      "position": 55,
+      "id": "T03-P02",
+      "title": "Обратное преобразование",
+      "type": "open",
+      "file": "steps/55-T03-P02.md",
+      "route": "core",
+      "assets": [
+        "assets/T03-smiles.html"
+      ]
+    },
+    {
+      "position": 56,
+      "id": "T03-P03",
+      "title": "Независимый перенос",
+      "type": "open",
+      "file": "steps/56-T03-P03.md",
+      "route": "core"
+    },
+    {
+      "position": 57,
+      "id": "T03-R01",
+      "title": "Рефлексия и переход к RDKit",
+      "type": "text",
+      "file": "steps/57-T03-R01.md",
       "route": "core"
     }
   ]
