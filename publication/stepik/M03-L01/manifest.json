@@ -2,15 +2,15 @@
   "schema": "stepik-manual-publication-v1",
   "lesson_id": "M03-L01",
   "title": "Молекулярная идентичность",
-  "scope": "T01–T06",
+  "scope": "T01–T07",
   "publication_status": "AUTHOR_APPROVED_SOURCE",
   "adapter_status": "NOT_RUN",
-  "step_count": 140,
+  "step_count": 172,
   "counts": {
-    "choice_single": 61,
-    "text": 54,
-    "numeric": 13,
-    "open": 12
+    "choice_single": 73,
+    "text": 69,
+    "numeric": 16,
+    "open": 14
   },
   "steps": [
     {
@@ -2357,6 +2357,498 @@
       "title": "Рефлексия и переход",
       "type": "text",
       "file": "steps/140-T06-R01.md",
+      "route": "core"
+    },
+    {
+      "position": 141,
+      "id": "T07-D01-Q01",
+      "title": "Диагностика: формула",
+      "type": "choice_single",
+      "file": "steps/141-T07-D01-Q01.md",
+      "route": "core",
+      "options": [
+        {
+          "id": "A",
+          "text": "Да"
+        },
+        {
+          "id": "B",
+          "text": "Нет"
+        }
+      ],
+      "shuffle": true,
+      "retry": true,
+      "diagnostic": true
+    },
+    {
+      "position": 142,
+      "id": "T07-D01-Q02",
+      "title": "Диагностика: происхождение",
+      "type": "choice_single",
+      "file": "steps/142-T07-D01-Q02.md",
+      "route": "core",
+      "options": [
+        {
+          "id": "A",
+          "text": "Исходную запись"
+        },
+        {
+          "id": "B",
+          "text": "Только канонический SMILES"
+        },
+        {
+          "id": "C",
+          "text": "Только массу"
+        }
+      ],
+      "shuffle": true,
+      "retry": true,
+      "diagnostic": true
+    },
+    {
+      "position": 143,
+      "id": "T07-D01-Q03",
+      "title": "Диагностика: сериализация",
+      "type": "choice_single",
+      "file": "steps/143-T07-D01-Q03.md",
+      "route": "core",
+      "options": [
+        {
+          "id": "A",
+          "text": "Стереохимическая и изотопная информация"
+        },
+        {
+          "id": "B",
+          "text": "Все связи"
+        },
+        {
+          "id": "C",
+          "text": "Все O"
+        }
+      ],
+      "shuffle": true,
+      "retry": true,
+      "diagnostic": true
+    },
+    {
+      "position": 144,
+      "id": "T07-D01-Q04",
+      "title": "Диагностика: разбор",
+      "type": "choice_single",
+      "file": "steps/144-T07-D01-Q04.md",
+      "route": "core",
+      "options": [
+        {
+          "id": "A",
+          "text": "Чистоту"
+        },
+        {
+          "id": "B",
+          "text": "Получение объекта по правилам инструмента"
+        },
+        {
+          "id": "C",
+          "text": "Активность"
+        }
+      ],
+      "shuffle": true,
+      "retry": true,
+      "diagnostic": true
+    },
+    {
+      "position": 145,
+      "id": "T07",
+      "title": "Паспорт молекулярной идентичности — практикум A",
+      "type": "text",
+      "file": "steps/145-T07.md",
+      "route": "core",
+      "assets": [
+        "assets/T07-passport.html"
+      ]
+    },
+    {
+      "position": 146,
+      "id": "T07-D03",
+      "title": "Экспериментальный дизайн",
+      "type": "text",
+      "file": "steps/146-T07-D03.md",
+      "route": "core",
+      "assets": [
+        "assets/T07-passport.html"
+      ]
+    },
+    {
+      "position": 147,
+      "id": "T07-D04",
+      "title": "Окружение и входные данные",
+      "type": "text",
+      "file": "steps/147-T07-D04.md",
+      "route": "core"
+    },
+    {
+      "position": 148,
+      "id": "T07-D05",
+      "title": "Происхождение записи",
+      "type": "text",
+      "file": "steps/148-T07-D05.md",
+      "route": "core",
+      "assets": [
+        "assets/T07-passport.html"
+      ]
+    },
+    {
+      "position": 149,
+      "id": "T07-D06",
+      "title": "Проверка химического объекта",
+      "type": "text",
+      "file": "steps/149-T07-D06.md",
+      "route": "core"
+    },
+    {
+      "position": 150,
+      "id": "T07-D07",
+      "title": "Состав и масса",
+      "type": "text",
+      "file": "steps/150-T07-D07.md",
+      "route": "core",
+      "assets": [
+        "assets/T07-passport.html"
+      ]
+    },
+    {
+      "position": 151,
+      "id": "T07-N01",
+      "title": "Тяжёлые атомы",
+      "type": "numeric",
+      "file": "steps/151-T07-N01.md",
+      "route": "extended",
+      "unit": "",
+      "retry": true
+    },
+    {
+      "position": 152,
+      "id": "T07-N02",
+      "title": "Все атомы",
+      "type": "numeric",
+      "file": "steps/152-T07-N02.md",
+      "route": "extended",
+      "unit": "",
+      "retry": true
+    },
+    {
+      "position": 153,
+      "id": "T07-N03",
+      "title": "Водороды",
+      "type": "numeric",
+      "file": "steps/153-T07-N03.md",
+      "route": "extended",
+      "unit": "",
+      "retry": true
+    },
+    {
+      "position": 154,
+      "id": "T07-D08",
+      "title": "Два представления",
+      "type": "text",
+      "file": "steps/154-T07-D08.md",
+      "route": "core",
+      "assets": [
+        "assets/T07-passport.html"
+      ]
+    },
+    {
+      "position": 155,
+      "id": "T07-D09",
+      "title": "Инспектор связей",
+      "type": "text",
+      "file": "steps/155-T07-D09.md",
+      "route": "core",
+      "assets": [
+        "assets/T07-passport.html"
+      ]
+    },
+    {
+      "position": 156,
+      "id": "T07-D10",
+      "title": "Контролируемый round-trip",
+      "type": "text",
+      "file": "steps/156-T07-D10.md",
+      "route": "core",
+      "assets": [
+        "assets/T07-passport.html"
+      ]
+    },
+    {
+      "position": 157,
+      "id": "T07-D11",
+      "title": "Структура паспорта",
+      "type": "text",
+      "file": "steps/157-T07-D11.md",
+      "route": "core",
+      "assets": [
+        "assets/T07-passport.html"
+      ]
+    },
+    {
+      "position": 158,
+      "id": "T07-D12",
+      "title": "Сохранение результата",
+      "type": "text",
+      "file": "steps/158-T07-D12.md",
+      "route": "core"
+    },
+    {
+      "position": 159,
+      "id": "T07-D13",
+      "title": "Инспектор досье",
+      "type": "text",
+      "file": "steps/159-T07-D13.md",
+      "route": "core",
+      "assets": [
+        "assets/T07-passport.html"
+      ]
+    },
+    {
+      "position": 160,
+      "id": "T07-D14",
+      "title": "Приёмка и ограничения",
+      "type": "text",
+      "file": "steps/160-T07-D14.md",
+      "route": "core"
+    },
+    {
+      "position": 161,
+      "id": "T07-Q01",
+      "title": "Объект",
+      "type": "choice_single",
+      "file": "steps/161-T07-Q01.md",
+      "route": "core",
+      "options": [
+        {
+          "id": "A",
+          "text": "Физический препарат"
+        },
+        {
+          "id": "B",
+          "text": "Цифровая запись истрадефиллина"
+        },
+        {
+          "id": "C",
+          "text": "Активность"
+        }
+      ],
+      "shuffle": true,
+      "retry": true,
+      "diagnostic": false
+    },
+    {
+      "position": 162,
+      "id": "T07-Q02",
+      "title": "Переменная",
+      "type": "choice_single",
+      "file": "steps/162-T07-Q02.md",
+      "route": "core",
+      "options": [
+        {
+          "id": "A",
+          "text": "Температура"
+        },
+        {
+          "id": "B",
+          "text": "Масса"
+        },
+        {
+          "id": "C",
+          "text": "isomericSmiles"
+        }
+      ],
+      "shuffle": true,
+      "retry": true,
+      "diagnostic": false
+    },
+    {
+      "position": 163,
+      "id": "T07-Q03",
+      "title": "Round-trip",
+      "type": "choice_single",
+      "file": "steps/163-T07-Q03.md",
+      "route": "core",
+      "options": [
+        {
+          "id": "A",
+          "text": "Проверить сохранённую информацию"
+        },
+        {
+          "id": "B",
+          "text": "Изменить состав"
+        },
+        {
+          "id": "C",
+          "text": "Измерить растворимость"
+        }
+      ],
+      "shuffle": true,
+      "retry": true,
+      "diagnostic": false
+    },
+    {
+      "position": 164,
+      "id": "T07-Q04",
+      "title": "Конфигурация",
+      "type": "choice_single",
+      "file": "steps/164-T07-Q04.md",
+      "route": "core",
+      "options": [
+        {
+          "id": "A",
+          "text": "Заданная E-конфигурация"
+        },
+        {
+          "id": "B",
+          "text": "Нет двойной связи"
+        },
+        {
+          "id": "C",
+          "text": "Отрицательный заряд"
+        }
+      ],
+      "shuffle": true,
+      "retry": true,
+      "diagnostic": false
+    },
+    {
+      "position": 165,
+      "id": "T07-Q05",
+      "title": "Индексы",
+      "type": "choice_single",
+      "file": "steps/165-T07-Q05.md",
+      "route": "core",
+      "options": [
+        {
+          "id": "A",
+          "text": "Они зависят от порядка построения графа"
+        },
+        {
+          "id": "B",
+          "text": "Всегда случайны"
+        },
+        {
+          "id": "C",
+          "text": "Обозначают массу"
+        }
+      ],
+      "shuffle": true,
+      "retry": true,
+      "diagnostic": false
+    },
+    {
+      "position": 166,
+      "id": "T07-Q06",
+      "title": "Допуск",
+      "type": "choice_single",
+      "file": "steps/166-T07-Q06.md",
+      "route": "core",
+      "options": [
+        {
+          "id": "A",
+          "text": "Идентичность"
+        },
+        {
+          "id": "B",
+          "text": "Численную близость"
+        },
+        {
+          "id": "C",
+          "text": "Чистоту"
+        }
+      ],
+      "shuffle": true,
+      "retry": true,
+      "diagnostic": false
+    },
+    {
+      "position": 167,
+      "id": "T07-Q07",
+      "title": "Вывод",
+      "type": "choice_single",
+      "file": "steps/167-T07-Q07.md",
+      "route": "core",
+      "options": [
+        {
+          "id": "A",
+          "text": "Масса гарантирует идентичность"
+        },
+        {
+          "id": "B",
+          "text": "Потеря активности"
+        },
+        {
+          "id": "C",
+          "text": "Неизомерическая сериализация может терять конфигурацию"
+        }
+      ],
+      "shuffle": true,
+      "retry": true,
+      "diagnostic": false
+    },
+    {
+      "position": 168,
+      "id": "T07-Q08",
+      "title": "Воспроизводимость",
+      "type": "choice_single",
+      "file": "steps/168-T07-Q08.md",
+      "route": "core",
+      "options": [
+        {
+          "id": "A",
+          "text": "Воспроизводимость"
+        },
+        {
+          "id": "B",
+          "text": "Увеличение массы"
+        },
+        {
+          "id": "C",
+          "text": "Восстановление активности"
+        }
+      ],
+      "shuffle": true,
+      "retry": true,
+      "diagnostic": false
+    },
+    {
+      "position": 169,
+      "id": "T07-P01",
+      "title": "Мини-рецензия",
+      "type": "open",
+      "file": "steps/169-T07-P01.md",
+      "route": "core"
+    },
+    {
+      "position": 170,
+      "id": "T07-P02",
+      "title": "Независимый перенос",
+      "type": "open",
+      "file": "steps/170-T07-P02.md",
+      "route": "core"
+    },
+    {
+      "position": 171,
+      "id": "T07-C01",
+      "title": "Чек-лист и формирующая рубрика",
+      "type": "text",
+      "file": "steps/171-T07-C01.md",
+      "route": "core",
+      "assets": [
+        "assets/T07-passport.html"
+      ]
+    },
+    {
+      "position": 172,
+      "id": "T07-R01",
+      "title": "Рефлексия и переход",
+      "type": "text",
+      "file": "steps/172-T07-R01.md",
       "route": "core"
     }
   ]
