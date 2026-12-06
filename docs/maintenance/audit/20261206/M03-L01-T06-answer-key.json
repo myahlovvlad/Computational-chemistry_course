@@ -1,0 +1,68 @@
+{
+  "lesson_id": "M03-L01",
+  "topic": "T06",
+  "answers": {
+    "T06-D01-Q01": {
+      "correct_option_id": "A",
+      "feedback": "Формула не задаёт структуру."
+    },
+    "T06-D01-Q02": {
+      "correct_option_id": "B",
+      "feedback": "Это сравнение цифровых представлений."
+    },
+    "T06-D01-Q03": {
+      "correct_option_id": "B",
+      "feedback": "Нужны атрибуты и конфигурация."
+    },
+    "T06-Q01": {
+      "correct_option_id": "B",
+      "feedback": "Различается пространственное расположение."
+    },
+    "T06-Q02": {
+      "correct_option_id": "B",
+      "feedback": "Зависит от порядка соседей."
+    },
+    "T06-Q03": {
+      "correct_option_id": "A",
+      "feedback": "Центр найден, конфигурация не задана."
+    },
+    "T06-Q04": {
+      "correct_option_id": "B",
+      "feedback": "Меняется сериализация."
+    },
+    "T06-Q05": {
+      "correct_option_id": "B",
+      "feedback": "Изомерическая сериализация."
+    },
+    "T06-Q06": {
+      "correct_option_id": "B",
+      "feedback": "Состав смеси неизвестен."
+    },
+    "T06-Q07": {
+      "correct_option_id": "A",
+      "feedback": "Исключаются метки."
+    },
+    "T06-Q08": {
+      "correct_option_id": "B",
+      "feedback": "Это атрибут связи, не полная классификация."
+    },
+    "T06-N01": {
+      "answer": 4,
+      "tolerance": 0
+    },
+    "T06-N02": {
+      "answer": 2,
+      "tolerance": 0
+    },
+    "T06-N03": {
+      "answer": 1,
+      "tolerance": 0
+    },
+    "T06-P01": {
+      "expected": "8 приняты, 7 изомерических групп (R02/R04 вместе), 3 неизомерические группы (R01–R04; R05–R07; R08). R09 PARSE_FAILED. R03 имеет '?'; R07 STEREONONE при потенциальной E/Z."
+    },
+    "T06-P02": {
+      "expected": "5 приняты; 5 изомерических групп; 2 неизомерические группы (S01–S03; S04/S05). S06 PARSE_FAILED. S01 R, S02 S, S03 '?'."
+    }
+  }
+}

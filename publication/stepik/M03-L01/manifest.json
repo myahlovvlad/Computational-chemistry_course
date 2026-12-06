@@ -2,15 +2,15 @@
   "schema": "stepik-manual-publication-v1",
   "lesson_id": "M03-L01",
   "title": "Молекулярная идентичность",
-  "scope": "T01–T05",
+  "scope": "T01–T06",
   "publication_status": "AUTHOR_APPROVED_SOURCE",
   "adapter_status": "NOT_RUN",
-  "step_count": 112,
+  "step_count": 140,
   "counts": {
-    "choice_single": 50,
-    "text": 42,
-    "numeric": 10,
-    "open": 10
+    "choice_single": 61,
+    "text": 54,
+    "numeric": 13,
+    "open": 12
   },
   "steps": [
     {
@@ -1930,6 +1930,433 @@
       "title": "Рефлексия",
       "type": "text",
       "file": "steps/112-T05-R01.md",
+      "route": "core"
+    },
+    {
+      "position": 113,
+      "id": "T06-D01-Q01",
+      "title": "Диагностика: состав",
+      "type": "choice_single",
+      "file": "steps/113-T06-D01-Q01.md",
+      "route": "core",
+      "options": [
+        {
+          "id": "A",
+          "text": "Да"
+        },
+        {
+          "id": "B",
+          "text": "Нет"
+        }
+      ],
+      "shuffle": true,
+      "retry": true,
+      "diagnostic": true
+    },
+    {
+      "position": 114,
+      "id": "T06-D01-Q02",
+      "title": "Диагностика: канонизация",
+      "type": "choice_single",
+      "file": "steps/114-T06-D01-Q02.md",
+      "route": "core",
+      "options": [
+        {
+          "id": "A",
+          "text": "Чистоту"
+        },
+        {
+          "id": "B",
+          "text": "Эквивалентность представлений в заданной модели"
+        },
+        {
+          "id": "C",
+          "text": "Активность"
+        }
+      ],
+      "shuffle": true,
+      "retry": true,
+      "diagnostic": true
+    },
+    {
+      "position": 115,
+      "id": "T06-D01-Q03",
+      "title": "Диагностика: граф",
+      "type": "choice_single",
+      "file": "steps/115-T06-D01-Q03.md",
+      "route": "core",
+      "options": [
+        {
+          "id": "A",
+          "text": "Да"
+        },
+        {
+          "id": "B",
+          "text": "Нет"
+        }
+      ],
+      "shuffle": true,
+      "retry": true,
+      "diagnostic": true
+    },
+    {
+      "position": 116,
+      "id": "T06",
+      "title": "Как компьютер различает стереоизомеры?",
+      "type": "text",
+      "file": "steps/116-T06.md",
+      "route": "core",
+      "assets": [
+        "assets/T06-stereo.html"
+      ]
+    },
+    {
+      "position": 117,
+      "id": "T06-D02",
+      "title": "Тетраэдрический центр",
+      "type": "text",
+      "file": "steps/117-T06-D02.md",
+      "route": "core",
+      "assets": [
+        "assets/T06-stereo.html"
+      ]
+    },
+    {
+      "position": 118,
+      "id": "T06-D03",
+      "title": "Символы @ и @@",
+      "type": "text",
+      "file": "steps/118-T06-D03.md",
+      "route": "core",
+      "assets": [
+        "assets/T06-stereo.html"
+      ]
+    },
+    {
+      "position": 119,
+      "id": "T06-D04",
+      "title": "Инспектор центров",
+      "type": "text",
+      "file": "steps/119-T06-D04.md",
+      "route": "core",
+      "assets": [
+        "assets/T06-stereo.html"
+      ]
+    },
+    {
+      "position": 120,
+      "id": "T06-D05",
+      "title": "Управление сериализацией",
+      "type": "text",
+      "file": "steps/120-T06-D05.md",
+      "route": "core",
+      "assets": [
+        "assets/T06-stereo.html"
+      ]
+    },
+    {
+      "position": 121,
+      "id": "T06-D06",
+      "title": "Две политики идентичности",
+      "type": "text",
+      "file": "steps/121-T06-D06.md",
+      "route": "core",
+      "assets": [
+        "assets/T06-stereo.html"
+      ]
+    },
+    {
+      "position": 122,
+      "id": "T06-D07",
+      "title": "Неопределённая конфигурация",
+      "type": "text",
+      "file": "steps/122-T06-D07.md",
+      "route": "core",
+      "assets": [
+        "assets/T06-stereo.html"
+      ]
+    },
+    {
+      "position": 123,
+      "id": "T06-D08",
+      "title": "Геометрическая изомерия",
+      "type": "text",
+      "file": "steps/123-T06-D08.md",
+      "route": "core",
+      "assets": [
+        "assets/T06-stereo.html"
+      ]
+    },
+    {
+      "position": 124,
+      "id": "T06-D09",
+      "title": "Атрибуты двойных связей",
+      "type": "text",
+      "file": "steps/124-T06-D09.md",
+      "route": "core",
+      "assets": [
+        "assets/T06-stereo.html"
+      ]
+    },
+    {
+      "position": 125,
+      "id": "T06-D10",
+      "title": "Изотопные метки",
+      "type": "text",
+      "file": "steps/125-T06-D10.md",
+      "route": "extended",
+      "assets": [
+        "assets/T06-stereo.html"
+      ]
+    },
+    {
+      "position": 126,
+      "id": "T06-D11",
+      "title": "Паспорт стереохимии",
+      "type": "text",
+      "file": "steps/126-T06-D11.md",
+      "route": "extended"
+    },
+    {
+      "position": 127,
+      "id": "T06-Q01",
+      "title": "Стереоизомеры",
+      "type": "choice_single",
+      "file": "steps/127-T06-Q01.md",
+      "route": "core",
+      "options": [
+        {
+          "id": "A",
+          "text": "Формула"
+        },
+        {
+          "id": "B",
+          "text": "Пространственное расположение при одинаковой связности"
+        },
+        {
+          "id": "C",
+          "text": "Число элементов"
+        }
+      ],
+      "shuffle": true,
+      "retry": true,
+      "diagnostic": false
+    },
+    {
+      "position": 128,
+      "id": "T06-Q02",
+      "title": "Локальная ориентация",
+      "type": "choice_single",
+      "file": "steps/128-T06-Q02.md",
+      "route": "core",
+      "options": [
+        {
+          "id": "A",
+          "text": "Да"
+        },
+        {
+          "id": "B",
+          "text": "Нет"
+        }
+      ],
+      "shuffle": true,
+      "retry": true,
+      "diagnostic": false
+    },
+    {
+      "position": 129,
+      "id": "T06-Q03",
+      "title": "Неопределённость",
+      "type": "choice_single",
+      "file": "steps/129-T06-Q03.md",
+      "route": "core",
+      "options": [
+        {
+          "id": "A",
+          "text": "Конфигурация не задана"
+        },
+        {
+          "id": "B",
+          "text": "Центр отсутствует"
+        },
+        {
+          "id": "C",
+          "text": "Рацемат"
+        }
+      ],
+      "shuffle": true,
+      "retry": true,
+      "diagnostic": false
+    },
+    {
+      "position": 130,
+      "id": "T06-Q04",
+      "title": "Исходный объект",
+      "type": "choice_single",
+      "file": "steps/130-T06-Q04.md",
+      "route": "core",
+      "options": [
+        {
+          "id": "A",
+          "text": "Да"
+        },
+        {
+          "id": "B",
+          "text": "Нет"
+        }
+      ],
+      "shuffle": true,
+      "retry": true,
+      "diagnostic": false
+    },
+    {
+      "position": 131,
+      "id": "T06-Q05",
+      "title": "Параметр",
+      "type": "choice_single",
+      "file": "steps/131-T06-Q05.md",
+      "route": "core",
+      "options": [
+        {
+          "id": "A",
+          "text": "canonical=False"
+        },
+        {
+          "id": "B",
+          "text": "isomericSmiles=True"
+        },
+        {
+          "id": "C",
+          "text": "sanitize=False"
+        }
+      ],
+      "shuffle": true,
+      "retry": true,
+      "diagnostic": false
+    },
+    {
+      "position": 132,
+      "id": "T06-Q06",
+      "title": "Рацемат",
+      "type": "choice_single",
+      "file": "steps/132-T06-Q06.md",
+      "route": "core",
+      "options": [
+        {
+          "id": "A",
+          "text": "Всегда"
+        },
+        {
+          "id": "B",
+          "text": "Нет без дополнительных сведений"
+        }
+      ],
+      "shuffle": true,
+      "retry": true,
+      "diagnostic": false
+    },
+    {
+      "position": 133,
+      "id": "T06-Q07",
+      "title": "Изотопы",
+      "type": "choice_single",
+      "file": "steps/133-T06-Q07.md",
+      "route": "core",
+      "options": [
+        {
+          "id": "A",
+          "text": "Изотопные метки"
+        },
+        {
+          "id": "B",
+          "text": "Все двойные связи"
+        },
+        {
+          "id": "C",
+          "text": "Все H"
+        }
+      ],
+      "shuffle": true,
+      "retry": true,
+      "diagnostic": false
+    },
+    {
+      "position": 134,
+      "id": "T06-Q08",
+      "title": "Связи",
+      "type": "choice_single",
+      "file": "steps/134-T06-Q08.md",
+      "route": "core",
+      "options": [
+        {
+          "id": "A",
+          "text": "Массу"
+        },
+        {
+          "id": "B",
+          "text": "Стереохимический атрибут связи"
+        },
+        {
+          "id": "C",
+          "text": "Число атомов"
+        }
+      ],
+      "shuffle": true,
+      "retry": true,
+      "diagnostic": false
+    },
+    {
+      "position": 135,
+      "id": "T06-N01",
+      "title": "Изомерические группы",
+      "type": "numeric",
+      "file": "steps/135-T06-N01.md",
+      "route": "extended",
+      "unit": "",
+      "retry": true
+    },
+    {
+      "position": 136,
+      "id": "T06-N02",
+      "title": "Неизомерические группы",
+      "type": "numeric",
+      "file": "steps/136-T06-N02.md",
+      "route": "extended",
+      "unit": "",
+      "retry": true
+    },
+    {
+      "position": 137,
+      "id": "T06-N03",
+      "title": "Неопределённые центры",
+      "type": "numeric",
+      "file": "steps/137-T06-N03.md",
+      "route": "extended",
+      "unit": "",
+      "retry": true
+    },
+    {
+      "position": 138,
+      "id": "T06-P01",
+      "title": "Реестр стереохимической идентичности",
+      "type": "open",
+      "file": "steps/138-T06-P01.md",
+      "route": "core"
+    },
+    {
+      "position": 139,
+      "id": "T06-P02",
+      "title": "Независимый перенос",
+      "type": "open",
+      "file": "steps/139-T06-P02.md",
+      "route": "core"
+    },
+    {
+      "position": 140,
+      "id": "T06-R01",
+      "title": "Рефлексия и переход",
+      "type": "text",
+      "file": "steps/140-T06-R01.md",
       "route": "core"
     }
   ]

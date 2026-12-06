@@ -1,5 +1,5 @@
-# M03-L01 — T01–T05
+# M03-L01 — T01–T06
 
-112 физических шагов. T01–T03 сохранены. T04–T05 утверждены автором; основная и углублённая траектории в manifest. Диагностика без суммативного балла. Ключи T01–T03: docs/maintenance/audit/20261202; T04–T05: docs/maintenance/audit/20261203. Публичный репозиторий не защищает ответы. HTML открывается локально или на статическом хостинге. Stepik live, браузерная приёмка и педагогический пилот NOT_RUN. Время проектное.
+140 физических шагов. T01–T05 сохранены. T06 утверждён автором. Траектории в manifest; диагностика без суммативного балла. Ключи T01–T03: docs/maintenance/audit/20261202; T04–T05: docs/maintenance/audit/20261203; T06: docs/maintenance/audit/20261206. Публичный репозиторий не защищает ответы. HTML открывается локально или на статическом хостинге. Stepik live, браузерная приёмка и педагогический пилот NOT_RUN. Время проектное.
 
-Регрессия: cd publication/stepik/M03-L01/assets && python -m unittest -v test_identity
+Регрессия: cd publication/stepik/M03-L01/assets && python -m unittest -v test_identity test_stereo
