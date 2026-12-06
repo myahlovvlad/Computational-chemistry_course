@@ -2,15 +2,15 @@
   "schema": "stepik-manual-publication-v1",
   "lesson_id": "M03-L01",
   "title": "Молекулярная идентичность",
-  "scope": "T01–T07",
+  "scope": "T01–T08",
   "publication_status": "AUTHOR_APPROVED_SOURCE",
   "adapter_status": "NOT_RUN",
-  "step_count": 172,
+  "step_count": 190,
   "counts": {
-    "choice_single": 73,
-    "text": 69,
+    "choice_single": 77,
+    "text": 75,
     "numeric": 16,
-    "open": 14
+    "open": 22
   },
   "steps": [
     {
@@ -2849,6 +2849,241 @@
       "title": "Рефлексия и переход",
       "type": "text",
       "file": "steps/172-T07-R01.md",
+      "route": "core"
+    },
+    {
+      "position": 173,
+      "id": "T08-D01-Q01",
+      "title": "Диагностика: вход",
+      "type": "choice_single",
+      "file": "steps/173-T08-D01-Q01.md",
+      "route": "core",
+      "options": [
+        {
+          "id": "A",
+          "text": "Проверить источник и пригодность объекта"
+        },
+        {
+          "id": "B",
+          "text": "Округлить массу"
+        },
+        {
+          "id": "C",
+          "text": "Удалить стереохимию"
+        }
+      ],
+      "shuffle": true,
+      "retry": true,
+      "diagnostic": true
+    },
+    {
+      "position": 174,
+      "id": "T08-D01-Q02",
+      "title": "Диагностика: воспроизводимость",
+      "type": "choice_single",
+      "file": "steps/174-T08-D01-Q02.md",
+      "route": "core",
+      "options": [
+        {
+          "id": "A",
+          "text": "Только конечный SMILES"
+        },
+        {
+          "id": "B",
+          "text": "Исходную запись, версию и параметры"
+        },
+        {
+          "id": "C",
+          "text": "Только формулу"
+        }
+      ],
+      "shuffle": true,
+      "retry": true,
+      "diagnostic": true
+    },
+    {
+      "position": 175,
+      "id": "T08-D01-Q03",
+      "title": "Диагностика: конфигурация",
+      "type": "choice_single",
+      "file": "steps/175-T08-D01-Q03.md",
+      "route": "core",
+      "options": [
+        {
+          "id": "A",
+          "text": "Да"
+        },
+        {
+          "id": "B",
+          "text": "Нет"
+        }
+      ],
+      "shuffle": true,
+      "retry": true,
+      "diagnostic": true
+    },
+    {
+      "position": 176,
+      "id": "T08-D01-Q04",
+      "title": "Диагностика: образец",
+      "type": "choice_single",
+      "file": "steps/176-T08-D01-Q04.md",
+      "route": "core",
+      "options": [
+        {
+          "id": "A",
+          "text": "Успешный запуск RDKit"
+        },
+        {
+          "id": "B",
+          "text": "Независимые экспериментальные свидетельства"
+        },
+        {
+          "id": "C",
+          "text": "Только CID"
+        }
+      ],
+      "shuffle": true,
+      "retry": true,
+      "diagnostic": true
+    },
+    {
+      "position": 177,
+      "id": "T08",
+      "title": "Самостоятельный практикум B — аторвастатин",
+      "type": "text",
+      "file": "steps/177-T08.md",
+      "route": "core"
+    },
+    {
+      "position": 178,
+      "id": "T08-D03",
+      "title": "Окружение",
+      "type": "text",
+      "file": "steps/178-T08-D03.md",
+      "route": "core"
+    },
+    {
+      "position": 179,
+      "id": "T08-D04",
+      "title": "Исходная запись",
+      "type": "text",
+      "file": "steps/179-T08-D04.md",
+      "route": "core",
+      "assets": [
+        "assets/T08-lab.html"
+      ]
+    },
+    {
+      "position": 180,
+      "id": "T08-P01",
+      "title": "Исследовательский протокол",
+      "type": "open",
+      "file": "steps/180-T08-P01.md",
+      "route": "core",
+      "assets": [
+        "assets/T08-lab.html"
+      ]
+    },
+    {
+      "position": 181,
+      "id": "T08-P02",
+      "title": "Кейс 1. Паспорт",
+      "type": "open",
+      "file": "steps/181-T08-P02.md",
+      "route": "core",
+      "assets": [
+        "assets/T08-lab.html"
+      ]
+    },
+    {
+      "position": 182,
+      "id": "T08-P03",
+      "title": "Кейс 2. Прогноз",
+      "type": "open",
+      "file": "steps/182-T08-P03.md",
+      "route": "core",
+      "assets": [
+        "assets/T08-lab.html"
+      ]
+    },
+    {
+      "position": 183,
+      "id": "T08-P04",
+      "title": "Кейс 2. Контролируемое сравнение",
+      "type": "open",
+      "file": "steps/183-T08-P04.md",
+      "route": "core",
+      "assets": [
+        "assets/T08-lab.html"
+      ]
+    },
+    {
+      "position": 184,
+      "id": "T08-P05",
+      "title": "Кейс 2. Политика передачи",
+      "type": "open",
+      "file": "steps/184-T08-P05.md",
+      "route": "core",
+      "assets": [
+        "assets/T08-lab.html"
+      ]
+    },
+    {
+      "position": 185,
+      "id": "T08-P06",
+      "title": "Кейс 3. Независимый эксперимент",
+      "type": "open",
+      "file": "steps/185-T08-P06.md",
+      "route": "core",
+      "assets": [
+        "assets/T08-lab.html"
+      ]
+    },
+    {
+      "position": 186,
+      "id": "T08-P07",
+      "title": "Кейс 3. Карта утверждений",
+      "type": "open",
+      "file": "steps/186-T08-P07.md",
+      "route": "core",
+      "assets": [
+        "assets/T08-lab.html"
+      ]
+    },
+    {
+      "position": 187,
+      "id": "T08-P08",
+      "title": "Независимый перенос",
+      "type": "open",
+      "file": "steps/187-T08-P08.md",
+      "route": "core"
+    },
+    {
+      "position": 188,
+      "id": "T08-D05",
+      "title": "Исследовательский пакет",
+      "type": "text",
+      "file": "steps/188-T08-D05.md",
+      "route": "core"
+    },
+    {
+      "position": 189,
+      "id": "T08-C01",
+      "title": "Рубрика и приёмка",
+      "type": "text",
+      "file": "steps/189-T08-C01.md",
+      "route": "core",
+      "assets": [
+        "assets/T08-lab.html"
+      ]
+    },
+    {
+      "position": 190,
+      "id": "T08-R01",
+      "title": "Рефлексия",
+      "type": "text",
+      "file": "steps/190-T08-R01.md",
       "route": "core"
     }
   ]
