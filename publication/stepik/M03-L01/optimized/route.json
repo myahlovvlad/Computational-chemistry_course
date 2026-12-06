@@ -1,6 +1,6 @@
 {
   "schema": "stepik-route-plan-v1",
-  "status": "AUTHOR_REQUESTED_ROUTE_DRAFT",
+  "status": "SOURCE_ASSEMBLED",
   "master_count": 208,
   "core_count": 43,
   "extended_count": 165,
@@ -277,5 +277,5 @@
       ]
     }
   ],
-  "note": "Сокращённый маршрут требует объединения обязательных объяснений в текстовые шаги; исходные материалы сохранены; не импортный API payload."
+  "note": "43 физических Markdown шага; исходные 208 сохранены; импорт Stepik не выполнен."
 }

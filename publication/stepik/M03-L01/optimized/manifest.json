@@ -1,0 +1,581 @@
+{
+  "schema": "stepik-manual-publication-v1",
+  "source_commit": "7ddebaf368222e59cac7d48ab7cd4ff23e25f394",
+  "step_count": 43,
+  "lessons": [
+    {
+      "id": "T01",
+      "steps": [
+        {
+          "position": 1,
+          "id": "T01",
+          "title": "Что значит одно и то же вещество?",
+          "type": "text",
+          "file": "core/T01/01-T01.md",
+          "route": "core",
+          "assets": [
+            "../assets/T01-identity.html"
+          ]
+        },
+        {
+          "position": 2,
+          "id": "T01-Q01",
+          "title": "Структурные изомеры",
+          "type": "choice_single",
+          "file": "core/T01/02-T01-Q01.md",
+          "route": "core",
+          "options": [
+            {
+              "id": "A",
+              "text": "Одинаковые состав и связность"
+            },
+            {
+              "id": "B",
+              "text": "Одинаковый состав, различная связность"
+            },
+            {
+              "id": "C",
+              "text": "Различный состав, одинаковая связность"
+            },
+            {
+              "id": "D",
+              "text": "Различные молекулярные формулы"
+            }
+          ],
+          "shuffle": true,
+          "retry": true,
+          "diagnostic": false,
+          "assets": []
+        },
+        {
+          "position": 3,
+          "id": "T01-C01",
+          "title": "Обоснуйте решение о дубликате",
+          "type": "open",
+          "file": "core/T01/03-T01-C01.md",
+          "route": "core",
+          "assets": []
+        }
+      ]
+    },
+    {
+      "id": "T02",
+      "steps": [
+        {
+          "position": 1,
+          "id": "T02",
+          "title": "Как компьютер представляет молекулу?",
+          "type": "text",
+          "file": "core/T02/01-T02.md",
+          "route": "core",
+          "assets": [
+            "../assets/T02-graph.html"
+          ]
+        },
+        {
+          "position": 2,
+          "id": "T02-D02",
+          "title": "Исследователь молекулярного графа",
+          "type": "text",
+          "file": "core/T02/02-T02-D02.md",
+          "route": "core",
+          "assets": [
+            "../assets/T02-graph.html"
+          ]
+        },
+        {
+          "position": 3,
+          "id": "T02-Q02",
+          "title": "Двойная связь",
+          "type": "choice_single",
+          "file": "core/T02/03-T02-Q02.md",
+          "route": "core",
+          "options": [
+            {
+              "id": "A",
+              "text": "Двумя вершинами"
+            },
+            {
+              "id": "B",
+              "text": "Двумя соседними атомами вместо одного"
+            },
+            {
+              "id": "C",
+              "text": "Одним ребром с порядком связи 2"
+            },
+            {
+              "id": "D",
+              "text": "Удалением ребра"
+            }
+          ],
+          "shuffle": true,
+          "retry": true,
+          "diagnostic": false,
+          "assets": []
+        },
+        {
+          "position": 4,
+          "id": "T02-P01",
+          "title": "Самостоятельное построение графа ацетона",
+          "type": "open",
+          "file": "core/T02/04-T02-P01.md",
+          "route": "core",
+          "assets": [
+            "../assets/T02-graph.html"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "T03",
+      "steps": [
+        {
+          "position": 1,
+          "id": "T03",
+          "title": "Как прочитать молекулу по строке SMILES?",
+          "type": "text",
+          "file": "core/T03/01-T03.md",
+          "route": "core",
+          "assets": [
+            "../assets/T03-smiles.html"
+          ]
+        },
+        {
+          "position": 2,
+          "id": "T03-D07",
+          "title": "Тренажёр чтения SMILES",
+          "type": "text",
+          "file": "core/T03/02-T03-D07.md",
+          "route": "core",
+          "assets": [
+            "../assets/T03-smiles.html"
+          ]
+        },
+        {
+          "position": 3,
+          "id": "T03-Q05",
+          "title": "Цикл",
+          "type": "choice_single",
+          "file": "core/T03/03-T03-Q05.md",
+          "route": "core",
+          "options": [
+            {
+              "id": "A",
+              "text": "Число H"
+            },
+            {
+              "id": "B",
+              "text": "Номер элемента"
+            },
+            {
+              "id": "C",
+              "text": "Замыкание связи"
+            },
+            {
+              "id": "D",
+              "text": "Заряд"
+            }
+          ],
+          "shuffle": true,
+          "retry": true,
+          "diagnostic": false,
+          "assets": []
+        },
+        {
+          "position": 4,
+          "id": "T03-P01",
+          "title": "Восстановление графа CC(C)CO",
+          "type": "open",
+          "file": "core/T03/04-T03-P01.md",
+          "route": "core",
+          "assets": [
+            "../assets/T03-smiles.html"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "T04",
+      "steps": [
+        {
+          "position": 1,
+          "id": "T04",
+          "title": "Как RDKit превращает строку в химический объект?",
+          "type": "text",
+          "file": "core/T04/01-T04.md",
+          "route": "core",
+          "assets": [
+            "../assets/T04-rdkit.html"
+          ]
+        },
+        {
+          "position": 2,
+          "id": "T04-D11",
+          "title": "Контракт безопасного разбора",
+          "type": "text",
+          "file": "core/T04/02-T04-D11.md",
+          "route": "core",
+          "assets": []
+        },
+        {
+          "position": 3,
+          "id": "T04-Q04",
+          "title": "Пустой вход",
+          "type": "choice_single",
+          "file": "core/T04/03-T04-Q04.md",
+          "route": "core",
+          "options": [
+            {
+              "id": "A",
+              "text": "Непустой Mol"
+            },
+            {
+              "id": "B",
+              "text": "Mol с нулём атомов"
+            },
+            {
+              "id": "C",
+              "text": "1"
+            },
+            {
+              "id": "D",
+              "text": "Только исключение"
+            }
+          ],
+          "shuffle": true,
+          "retry": true,
+          "diagnostic": false,
+          "assets": []
+        },
+        {
+          "position": 4,
+          "id": "T04-P01",
+          "title": "Паспорт разбора",
+          "type": "open",
+          "file": "core/T04/04-T04-P01.md",
+          "route": "core",
+          "assets": []
+        }
+      ]
+    },
+    {
+      "id": "T05",
+      "steps": [
+        {
+          "position": 1,
+          "id": "T05",
+          "title": "Почему разные SMILES могут описывать одну молекулу?",
+          "type": "text",
+          "file": "core/T05/01-T05.md",
+          "route": "core",
+          "assets": [
+            "../assets/T05-canonical.html"
+          ]
+        },
+        {
+          "position": 2,
+          "id": "T05-D03",
+          "title": "Канонический SMILES",
+          "type": "text",
+          "file": "core/T05/02-T05-D03.md",
+          "route": "core",
+          "assets": []
+        },
+        {
+          "position": 3,
+          "id": "T05-Q07",
+          "title": "Стандартизация",
+          "type": "choice_single",
+          "file": "core/T05/03-T05-Q07.md",
+          "route": "core",
+          "options": [
+            {
+              "id": "A",
+              "text": "Да"
+            },
+            {
+              "id": "B",
+              "text": "Нет"
+            }
+          ],
+          "shuffle": true,
+          "retry": true,
+          "diagnostic": false,
+          "assets": []
+        },
+        {
+          "position": 4,
+          "id": "T05-P01",
+          "title": "Реестр дубликатов",
+          "type": "open",
+          "file": "core/T05/04-T05-P01.md",
+          "route": "core",
+          "assets": []
+        }
+      ]
+    },
+    {
+      "id": "T06",
+      "steps": [
+        {
+          "position": 1,
+          "id": "T06",
+          "title": "Как компьютер различает стереоизомеры?",
+          "type": "text",
+          "file": "core/T06/01-T06.md",
+          "route": "core",
+          "assets": [
+            "../assets/T06-stereo.html"
+          ]
+        },
+        {
+          "position": 2,
+          "id": "T06-D06",
+          "title": "Две политики идентичности",
+          "type": "text",
+          "file": "core/T06/02-T06-D06.md",
+          "route": "core",
+          "assets": [
+            "../assets/T06-stereo.html"
+          ]
+        },
+        {
+          "position": 3,
+          "id": "T06-D07",
+          "title": "Неопределённая конфигурация",
+          "type": "text",
+          "file": "core/T06/03-T06-D07.md",
+          "route": "core",
+          "assets": [
+            "../assets/T06-stereo.html"
+          ]
+        },
+        {
+          "position": 4,
+          "id": "T06-D08",
+          "title": "Геометрическая изомерия",
+          "type": "text",
+          "file": "core/T06/04-T06-D08.md",
+          "route": "core",
+          "assets": [
+            "../assets/T06-stereo.html"
+          ]
+        },
+        {
+          "position": 5,
+          "id": "T06-D10",
+          "title": "Изотопные метки",
+          "type": "text",
+          "file": "core/T06/05-T06-D10.md",
+          "route": "extended",
+          "assets": [
+            "../assets/T06-stereo.html"
+          ]
+        },
+        {
+          "position": 6,
+          "id": "T06-P01",
+          "title": "Реестр стереохимической идентичности",
+          "type": "open",
+          "file": "core/T06/06-T06-P01.md",
+          "route": "core",
+          "assets": []
+        }
+      ]
+    },
+    {
+      "id": "T07",
+      "steps": [
+        {
+          "position": 1,
+          "id": "T07",
+          "title": "Паспорт молекулярной идентичности — практикум A",
+          "type": "text",
+          "file": "core/T07/01-T07.md",
+          "route": "core",
+          "assets": [
+            "../assets/T07-passport.html"
+          ]
+        },
+        {
+          "position": 2,
+          "id": "T07-D03",
+          "title": "Экспериментальный дизайн",
+          "type": "text",
+          "file": "core/T07/02-T07-D03.md",
+          "route": "core",
+          "assets": [
+            "../assets/T07-passport.html"
+          ]
+        },
+        {
+          "position": 3,
+          "id": "T07-D10",
+          "title": "Контролируемый round-trip",
+          "type": "text",
+          "file": "core/T07/03-T07-D10.md",
+          "route": "core",
+          "assets": [
+            "../assets/T07-passport.html"
+          ]
+        },
+        {
+          "position": 4,
+          "id": "T07-D12",
+          "title": "Сохранение результата",
+          "type": "text",
+          "file": "core/T07/04-T07-D12.md",
+          "route": "core",
+          "assets": []
+        },
+        {
+          "position": 5,
+          "id": "T07-P01",
+          "title": "Мини-рецензия",
+          "type": "open",
+          "file": "core/T07/05-T07-P01.md",
+          "route": "core",
+          "assets": []
+        },
+        {
+          "position": 6,
+          "id": "T07-P02",
+          "title": "Независимый перенос",
+          "type": "open",
+          "file": "core/T07/06-T07-P02.md",
+          "route": "core",
+          "assets": []
+        }
+      ]
+    },
+    {
+      "id": "T08",
+      "steps": [
+        {
+          "position": 1,
+          "id": "T08",
+          "title": "Самостоятельный практикум B — аторвастатин",
+          "type": "text",
+          "file": "core/T08/01-T08.md",
+          "route": "core",
+          "assets": []
+        },
+        {
+          "position": 2,
+          "id": "T08-P02",
+          "title": "Кейс 1. Паспорт",
+          "type": "open",
+          "file": "core/T08/02-T08-P02.md",
+          "route": "core",
+          "assets": [
+            "../assets/T08-lab.html"
+          ]
+        },
+        {
+          "position": 3,
+          "id": "T08-P04",
+          "title": "Кейс 2. Контролируемое сравнение",
+          "type": "open",
+          "file": "core/T08/03-T08-P04.md",
+          "route": "core",
+          "assets": [
+            "../assets/T08-lab.html"
+          ]
+        },
+        {
+          "position": 4,
+          "id": "T08-P06",
+          "title": "Кейс 3. Независимый эксперимент",
+          "type": "open",
+          "file": "core/T08/04-T08-P06.md",
+          "route": "core",
+          "assets": [
+            "../assets/T08-lab.html"
+          ]
+        },
+        {
+          "position": 5,
+          "id": "T08-P07",
+          "title": "Кейс 3. Карта утверждений",
+          "type": "open",
+          "file": "core/T08/05-T08-P07.md",
+          "route": "core",
+          "assets": [
+            "../assets/T08-lab.html"
+          ]
+        },
+        {
+          "position": 6,
+          "id": "T08-P08",
+          "title": "Независимый перенос",
+          "type": "open",
+          "file": "core/T08/06-T08-P08.md",
+          "route": "core",
+          "assets": []
+        }
+      ]
+    },
+    {
+      "id": "T09",
+      "steps": [
+        {
+          "position": 1,
+          "id": "T09",
+          "title": "Независимый перенос и научное рецензирование",
+          "type": "text",
+          "file": "core/T09/01-T09.md",
+          "route": "core",
+          "assets": []
+        },
+        {
+          "position": 2,
+          "id": "T09-D04",
+          "title": "Материалы для рецензии",
+          "type": "text",
+          "file": "core/T09/02-T09-D04.md",
+          "route": "core",
+          "assets": []
+        },
+        {
+          "position": 3,
+          "id": "T09-P01",
+          "title": "Первичная рецензия",
+          "type": "open",
+          "file": "core/T09/03-T09-P01.md",
+          "route": "core",
+          "assets": []
+        },
+        {
+          "position": 4,
+          "id": "T09-P04",
+          "title": "Воспроизведение дефекта",
+          "type": "open",
+          "file": "core/T09/04-T09-P04.md",
+          "route": "core",
+          "assets": []
+        },
+        {
+          "position": 5,
+          "id": "T09-P05",
+          "title": "Исправленная процедура",
+          "type": "open",
+          "file": "core/T09/05-T09-P05.md",
+          "route": "core",
+          "assets": []
+        },
+        {
+          "position": 6,
+          "id": "T09-P07",
+          "title": "Независимый перенос",
+          "type": "open",
+          "file": "core/T09/06-T09-P07.md",
+          "route": "core",
+          "assets": []
+        }
+      ]
+    }
+  ],
+  "extended_count": 165,
+  "publication_status": "SOURCE_ASSEMBLED",
+  "adapter_status": "NOT_RUN"
+}
