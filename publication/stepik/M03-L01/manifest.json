@@ -2,15 +2,15 @@
   "schema": "stepik-manual-publication-v1",
   "lesson_id": "M03-L01",
   "title": "Молекулярная идентичность",
-  "scope": "T01–T08",
+  "scope": "T01–T09",
   "publication_status": "AUTHOR_APPROVED_SOURCE",
   "adapter_status": "NOT_RUN",
-  "step_count": 190,
+  "step_count": 208,
   "counts": {
-    "choice_single": 77,
-    "text": 75,
+    "choice_single": 81,
+    "text": 81,
     "numeric": 16,
-    "open": 22
+    "open": 30
   },
   "steps": [
     {
@@ -3084,6 +3084,206 @@
       "title": "Рефлексия",
       "type": "text",
       "file": "steps/190-T08-R01.md",
+      "route": "core"
+    },
+    {
+      "position": 191,
+      "id": "T09-D01-Q01",
+      "title": "Диагностика: 1",
+      "type": "choice_single",
+      "file": "steps/191-T09-D01-Q01.md",
+      "route": "core",
+      "options": [
+        {
+          "id": "A",
+          "text": "Да"
+        },
+        {
+          "id": "B",
+          "text": "Нет"
+        }
+      ],
+      "shuffle": true,
+      "retry": true,
+      "diagnostic": true
+    },
+    {
+      "position": 192,
+      "id": "T09-D01-Q02",
+      "title": "Диагностика: 2",
+      "type": "choice_single",
+      "file": "steps/192-T09-D01-Q02.md",
+      "route": "core",
+      "options": [
+        {
+          "id": "A",
+          "text": "Да"
+        },
+        {
+          "id": "B",
+          "text": "Нет"
+        }
+      ],
+      "shuffle": true,
+      "retry": true,
+      "diagnostic": true
+    },
+    {
+      "position": 193,
+      "id": "T09-D01-Q03",
+      "title": "Диагностика: 3",
+      "type": "choice_single",
+      "file": "steps/193-T09-D01-Q03.md",
+      "route": "core",
+      "options": [
+        {
+          "id": "A",
+          "text": "Удалить результат"
+        },
+        {
+          "id": "B",
+          "text": "Установить причину, последствия и проверку"
+        },
+        {
+          "id": "C",
+          "text": "Исправить без проверки"
+        }
+      ],
+      "shuffle": true,
+      "retry": true,
+      "diagnostic": true
+    },
+    {
+      "position": 194,
+      "id": "T09-D01-Q04",
+      "title": "Диагностика: 4",
+      "type": "choice_single",
+      "file": "steps/194-T09-D01-Q04.md",
+      "route": "core",
+      "options": [
+        {
+          "id": "A",
+          "text": "Да"
+        },
+        {
+          "id": "B",
+          "text": "Нет"
+        }
+      ],
+      "shuffle": true,
+      "retry": true,
+      "diagnostic": true
+    },
+    {
+      "position": 195,
+      "id": "T09",
+      "title": "Независимый перенос и научное рецензирование",
+      "type": "text",
+      "file": "steps/195-T09.md",
+      "route": "core"
+    },
+    {
+      "position": 196,
+      "id": "T09-D03",
+      "title": "Исходный набор",
+      "type": "text",
+      "file": "steps/196-T09-D03.md",
+      "route": "core"
+    },
+    {
+      "position": 197,
+      "id": "T09-D04",
+      "title": "Материалы для рецензии",
+      "type": "text",
+      "file": "steps/197-T09-D04.md",
+      "route": "core"
+    },
+    {
+      "position": 198,
+      "id": "T09-P01",
+      "title": "Первичная рецензия",
+      "type": "open",
+      "file": "steps/198-T09-P01.md",
+      "route": "core"
+    },
+    {
+      "position": 199,
+      "id": "T09-D05",
+      "title": "Метод рецензирования",
+      "type": "text",
+      "file": "steps/199-T09-D05.md",
+      "route": "core"
+    },
+    {
+      "position": 200,
+      "id": "T09-P02",
+      "title": "Реестр замечаний",
+      "type": "open",
+      "file": "steps/200-T09-P02.md",
+      "route": "core"
+    },
+    {
+      "position": 201,
+      "id": "T09-P03",
+      "title": "Существенность ошибок",
+      "type": "open",
+      "file": "steps/201-T09-P03.md",
+      "route": "core"
+    },
+    {
+      "position": 202,
+      "id": "T09-P04",
+      "title": "Воспроизведение дефекта",
+      "type": "open",
+      "file": "steps/202-T09-P04.md",
+      "route": "core"
+    },
+    {
+      "position": 203,
+      "id": "T09-P05",
+      "title": "Исправленная процедура",
+      "type": "open",
+      "file": "steps/203-T09-P05.md",
+      "route": "core"
+    },
+    {
+      "position": 204,
+      "id": "T09-P06",
+      "title": "Политики идентичности",
+      "type": "open",
+      "file": "steps/204-T09-P06.md",
+      "route": "core"
+    },
+    {
+      "position": 205,
+      "id": "T09-D06",
+      "title": "Решение рецензента",
+      "type": "open",
+      "file": "steps/205-T09-D06.md",
+      "route": "core"
+    },
+    {
+      "position": 206,
+      "id": "T09-P07",
+      "title": "Независимый перенос",
+      "type": "open",
+      "file": "steps/206-T09-P07.md",
+      "route": "core"
+    },
+    {
+      "position": 207,
+      "id": "T09-C01",
+      "title": "Рубрика и самоконтроль",
+      "type": "text",
+      "file": "steps/207-T09-C01.md",
+      "route": "core"
+    },
+    {
+      "position": 208,
+      "id": "T09-R01",
+      "title": "Итоговая рефлексия",
+      "type": "text",
+      "file": "steps/208-T09-R01.md",
       "route": "core"
     }
   ]

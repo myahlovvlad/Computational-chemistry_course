@@ -1,0 +1,74 @@
+{
+  "main": [
+    {
+      "id": "R01",
+      "smiles": "CCO"
+    },
+    {
+      "id": "R02",
+      "smiles": "OCC"
+    },
+    {
+      "id": "R03",
+      "smiles": "COC"
+    },
+    {
+      "id": "R04",
+      "smiles": "C[C@H](O)C(=O)O"
+    },
+    {
+      "id": "R05",
+      "smiles": "C[C@@H](O)C(=O)O"
+    },
+    {
+      "id": "R06",
+      "smiles": "CC(O)C(=O)O"
+    },
+    {
+      "id": "R07",
+      "smiles": "[13CH3]CO"
+    },
+    {
+      "id": "R08",
+      "smiles": "C1CC"
+    },
+    {
+      "id": "R09",
+      "smiles": ""
+    },
+    {
+      "id": "R10",
+      "smiles": null
+    }
+  ],
+  "transfer": [
+    {
+      "id": "N01",
+      "smiles": "CC(=O)O"
+    },
+    {
+      "id": "N02",
+      "smiles": "OC(=O)C"
+    },
+    {
+      "id": "N03",
+      "smiles": "COC=O"
+    },
+    {
+      "id": "N04",
+      "smiles": "F/C=C/F"
+    },
+    {
+      "id": "N05",
+      "smiles": "F/C=C\\F"
+    },
+    {
+      "id": "N06",
+      "smiles": "FC=CF"
+    },
+    {
+      "id": "N07",
+      "smiles": "C1CCC"
+    }
+  ]
+}
