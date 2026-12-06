@@ -46,5 +46,20 @@ class Package(unittest.TestCase):
         self.assertEqual([a["heavy"], b["heavy"]], [13, 13])
         self.assertEqual((P / m["steps"][6]["file"]).read_text(encoding="utf-8").count("<details>"), 3)
 
+    def test_t03(self):
+        import re
+        m = json.loads((P / "manifest.json").read_text(encoding="utf-8"))
+        k = json.loads(K.read_text(encoding="utf-8"))["T03"]
+        self.assertEqual(k["block_rubric"]["max_score"], 6)
+        self.assertEqual(len(k["block_rubric"]["criteria"]), 6)
+        self.assertEqual(k["T03-S04"]["correct_value"], -1)
+        self.assertEqual(k["T03-S04"]["tolerance"], 0)
+        html = (P / "assets/V02.html").read_text(encoding="utf-8")
+        experiments = json.loads(re.search(r'<script id="experiments" type="application/json">(.*?)</script>', html, re.S).group(1))
+        self.assertEqual([-e["a"]+e["z"]*e["c"] for e in experiments], k["T03-S03"]["expected"])
+        self.assertEqual((P / m["steps"][10]["file"]).read_text(encoding="utf-8").count("<details>"), 3)
+        self.assertNotIn("fetch(", html)
+        self.assertIn("assets/V02.html", m["steps"][9]["assets"])
+
 if __name__ == "__main__":
     unittest.main()
