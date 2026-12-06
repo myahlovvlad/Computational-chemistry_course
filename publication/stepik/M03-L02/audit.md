@@ -1,0 +1,4 @@
+# Приёмка T01, 06.12.2026
+Статическая проверка сформированных данных перед коммитом (JavaScript): core: PASS; extended: PASS; time: PASS; sequence: PASS; unique: PASS; files: PASS; separation: PASS; charge: PASS; option: PASS; hints: PASS; readyOnly: PASS.
+Научная сверка с исходными 01_problem.md, 02_model.md, compounds.json и RUBRIC.md: состав форм, заряд, число компонентов, происхождение аниона и ограничение карты сохранены. Молочная кислота — утверждённый новый перенос. Схемы представлены доступным текстом вместо непроверенных внешних изображений; это решение реализации, не изменение учебных целей.
+Python test_package.py добавлен, но не запускался в GitHub Actions или локальной Python-среде в этом сеансе. RDKit execution NOT_RUN; Stepik adapter NOT_RUN; пилот NOT_RUN; независимая рецензия NOT_RUN. Полная регрессия курса не заявлена. T02–T09 и E01–E08 не реализованы.

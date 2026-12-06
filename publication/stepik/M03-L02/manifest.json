@@ -1,0 +1,421 @@
+{
+  "schema": "stepik-manual-publication-v1",
+  "lesson_id": "M03-L02",
+  "title": "Одинаковая масса, разные молекулы; одно имя, разные формы",
+  "source_commit": "78a53a2466cefbd538f220cd11d8756068670a0b",
+  "publication_status": "PARTIAL_AUTHOR_APPROVED_SOURCE",
+  "adapter_status": "NOT_RUN",
+  "step_count": 36,
+  "ready_step_count": 3,
+  "extended_count": 8,
+  "extended_ready_count": 0,
+  "minutes": 180,
+  "extended_minutes": 45,
+  "blocks": [
+    {
+      "id": "T01",
+      "minutes": 10,
+      "step_count": 3
+    },
+    {
+      "id": "T02",
+      "minutes": 15,
+      "step_count": 4
+    },
+    {
+      "id": "T03",
+      "minutes": 20,
+      "step_count": 4
+    },
+    {
+      "id": "T04",
+      "minutes": 20,
+      "step_count": 4
+    },
+    {
+      "id": "T05",
+      "minutes": 20,
+      "step_count": 4
+    },
+    {
+      "id": "T06",
+      "minutes": 15,
+      "step_count": 3
+    },
+    {
+      "id": "T07",
+      "minutes": 20,
+      "step_count": 4
+    },
+    {
+      "id": "T08",
+      "minutes": 35,
+      "step_count": 6
+    },
+    {
+      "id": "T09",
+      "minutes": 25,
+      "step_count": 4
+    }
+  ],
+  "steps": [
+    {
+      "position": 1,
+      "id": "T01-S01",
+      "title": "Отложенная проверка урока 3.1",
+      "type": "open",
+      "route": "core",
+      "status": "AUTHOR_APPROVED_SOURCE",
+      "file": "core/01-T01-S01.md",
+      "minutes": 3,
+      "diagnostic": true
+    },
+    {
+      "position": 2,
+      "id": "T01-S02",
+      "title": "Почему одно название не определяет форму вещества?",
+      "type": "text",
+      "route": "core",
+      "status": "AUTHOR_APPROVED_SOURCE",
+      "file": "core/02-T01-S02.md",
+      "minutes": 5
+    },
+    {
+      "position": 3,
+      "id": "T01-S03",
+      "title": "Входная проверка заряда соли",
+      "type": "choice_single",
+      "route": "core",
+      "status": "AUTHOR_APPROVED_SOURCE",
+      "file": "core/03-T01-S03.md",
+      "minutes": 2,
+      "options": [
+        {
+          "id": "A",
+          "text": "Заряд 0; один органический эквивалент; одна нейтральная молекула."
+        },
+        {
+          "id": "B",
+          "text": "Заряд 0; два органических эквивалента; многокомпонентная запись."
+        },
+        {
+          "id": "C",
+          "text": "Заряд −2; два органических эквивалента; многокомпонентная запись."
+        },
+        {
+          "id": "D",
+          "text": "Заряд +2; один органический эквивалент; многокомпонентная запись."
+        }
+      ],
+      "shuffle": true,
+      "retry": true,
+      "diagnostic": true
+    },
+    {
+      "position": 4,
+      "id": "T02-S01",
+      "title": "Конституционные и позиционные изомеры",
+      "type": "text",
+      "route": "core",
+      "status": "PLANNED"
+    },
+    {
+      "position": 5,
+      "id": "T02-S02",
+      "title": "Молекулярные структуры и положение заместителей",
+      "type": "text",
+      "route": "core",
+      "status": "PLANNED"
+    },
+    {
+      "position": 6,
+      "id": "T02-S03",
+      "title": "Критерий различения изомеров",
+      "type": "choice_single",
+      "route": "core",
+      "status": "PLANNED"
+    },
+    {
+      "position": 7,
+      "id": "T02-S04",
+      "title": "Самостоятельное сравнение структур",
+      "type": "open",
+      "route": "core",
+      "status": "PLANNED"
+    },
+    {
+      "position": 8,
+      "id": "T03-S01",
+      "title": "Протонирование, депротонирование и заряд",
+      "type": "text",
+      "route": "core",
+      "status": "PLANNED"
+    },
+    {
+      "position": 9,
+      "id": "T03-S02",
+      "title": "Формальный заряд в RDKit",
+      "type": "text",
+      "route": "core",
+      "status": "PLANNED"
+    },
+    {
+      "position": 10,
+      "id": "T03-S03",
+      "title": "Интерактивная лаборатория заряда",
+      "type": "text",
+      "route": "core",
+      "status": "PLANNED"
+    },
+    {
+      "position": 11,
+      "id": "T03-S04",
+      "title": "Расчёт заряда химической записи",
+      "type": "numeric",
+      "route": "core",
+      "status": "PLANNED"
+    },
+    {
+      "position": 12,
+      "id": "T04-S01",
+      "title": "Соль как многокомпонентная запись",
+      "type": "text",
+      "route": "core",
+      "status": "PLANNED"
+    },
+    {
+      "position": 13,
+      "id": "T04-S02",
+      "title": "Разбиение на фрагменты в RDKit",
+      "type": "text",
+      "route": "core",
+      "status": "PLANNED"
+    },
+    {
+      "position": 14,
+      "id": "T04-S03",
+      "title": "Инспектор компонентов и стехиометрии",
+      "type": "text",
+      "route": "core",
+      "status": "PLANNED"
+    },
+    {
+      "position": 15,
+      "id": "T04-S04",
+      "title": "Число органических эквивалентов",
+      "type": "numeric",
+      "route": "core",
+      "status": "PLANNED"
+    },
+    {
+      "position": 16,
+      "id": "T05-S01",
+      "title": "Что такое стандартизация структуры?",
+      "type": "text",
+      "route": "core",
+      "status": "PLANNED"
+    },
+    {
+      "position": 17,
+      "id": "T05-S02",
+      "title": "Parent-представление и потеря информации",
+      "type": "text",
+      "route": "core",
+      "status": "PLANNED"
+    },
+    {
+      "position": 18,
+      "id": "T05-S03",
+      "title": "Выбор допустимой политики нормализации",
+      "type": "choice_single",
+      "route": "core",
+      "status": "PLANNED"
+    },
+    {
+      "position": 19,
+      "id": "T05-S04",
+      "title": "Обоснование политики идентичности",
+      "type": "open",
+      "route": "core",
+      "status": "PLANNED"
+    },
+    {
+      "position": 20,
+      "id": "T06-S01",
+      "title": "Образование лактона и изменение графа",
+      "type": "text",
+      "route": "core",
+      "status": "PLANNED"
+    },
+    {
+      "position": 21,
+      "id": "T06-S02",
+      "title": "Контроль баланса состава",
+      "type": "numeric",
+      "route": "core",
+      "status": "PLANNED"
+    },
+    {
+      "position": 22,
+      "id": "T06-S03",
+      "title": "Карта возможных химических переходов",
+      "type": "text",
+      "route": "core",
+      "status": "PLANNED"
+    },
+    {
+      "position": 23,
+      "id": "T07-S01",
+      "title": "Постановка контролируемого эксперимента A",
+      "type": "text",
+      "route": "core",
+      "status": "PLANNED"
+    },
+    {
+      "position": 24,
+      "id": "T07-S02",
+      "title": "Вычислительное сравнение ксантинов",
+      "type": "text",
+      "route": "core",
+      "status": "PLANNED"
+    },
+    {
+      "position": 25,
+      "id": "T07-S03",
+      "title": "Сохранение isomer_comparison.json",
+      "type": "text",
+      "route": "core",
+      "status": "PLANNED"
+    },
+    {
+      "position": 26,
+      "id": "T07-S04",
+      "title": "Интерпретация контрпримера",
+      "type": "open",
+      "route": "core",
+      "status": "PLANNED"
+    },
+    {
+      "position": 27,
+      "id": "T08-S01",
+      "title": "Самостоятельный исследовательский протокол B",
+      "type": "open",
+      "route": "core",
+      "status": "PLANNED"
+    },
+    {
+      "position": 28,
+      "id": "T08-S02",
+      "title": "Реестр четырёх форм аторвастатина",
+      "type": "text",
+      "route": "core",
+      "status": "PLANNED"
+    },
+    {
+      "position": 29,
+      "id": "T08-S03",
+      "title": "Диагностика parent-нормализации",
+      "type": "open",
+      "route": "core",
+      "status": "PLANNED"
+    },
+    {
+      "position": 30,
+      "id": "T08-S04",
+      "title": "Построение карты химических переходов",
+      "type": "text",
+      "route": "core",
+      "status": "PLANNED"
+    },
+    {
+      "position": 31,
+      "id": "T08-S05",
+      "title": "Стехиометрия и запрос аналитической лаборатории",
+      "type": "open",
+      "route": "core",
+      "status": "PLANNED"
+    },
+    {
+      "position": 32,
+      "id": "T08-S06",
+      "title": "Исследовательское досье и суммативная оценка",
+      "type": "open",
+      "route": "core",
+      "status": "PLANNED"
+    },
+    {
+      "position": 33,
+      "id": "T09-S01",
+      "title": "Разбор первичной научной статьи A",
+      "type": "text",
+      "route": "core",
+      "status": "PLANNED"
+    },
+    {
+      "position": 34,
+      "id": "T09-S02",
+      "title": "Извлечение условий и численных данных",
+      "type": "text",
+      "route": "core",
+      "status": "PLANNED"
+    },
+    {
+      "position": 35,
+      "id": "T09-S03",
+      "title": "Самостоятельная мини-рецензия B",
+      "type": "open",
+      "route": "core",
+      "status": "PLANNED"
+    },
+    {
+      "position": 36,
+      "id": "T09-S04",
+      "title": "Итоговая рефлексия и переход к M04",
+      "type": "open",
+      "route": "core",
+      "status": "PLANNED"
+    }
+  ],
+  "extended": [
+    {
+      "id": "E01",
+      "title": "Номенклатура конституционных изомеров",
+      "status": "PLANNED"
+    },
+    {
+      "id": "E02",
+      "title": "Формальный заряд, частичный заряд и степень окисления",
+      "status": "PLANNED"
+    },
+    {
+      "id": "E03",
+      "title": "Кислотно-основные равновесия и распределение форм",
+      "status": "PLANNED"
+    },
+    {
+      "id": "E04",
+      "title": "Многокомпонентные SMILES",
+      "status": "PLANNED"
+    },
+    {
+      "id": "E05",
+      "title": "Алгоритмы молекулярной стандартизации",
+      "status": "PLANNED"
+    },
+    {
+      "id": "E06",
+      "title": "Гидраты, сольваты и расчёт основы содержания",
+      "status": "PLANNED"
+    },
+    {
+      "id": "E07",
+      "title": "Контролируемое преобразование молекулярного графа",
+      "status": "PLANNED"
+    },
+    {
+      "id": "E08",
+      "title": "Ограничения кинетических моделей превращения форм",
+      "status": "PLANNED"
+    }
+  ]
+}
