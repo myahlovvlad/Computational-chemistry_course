@@ -1,4 +1,4 @@
-"""Structural regression for approved M03-L02 T01; standard library only."""
+"""Structural regression for approved M03-L02 steps; standard library only."""
 import json
 from pathlib import Path
 import unittest
@@ -28,6 +28,23 @@ class Package(unittest.TestCase):
         self.assertEqual(sum([-1,-1,2]),0)
         self.assertEqual(len(m["steps"][2]["options"]),4)
         self.assertIn("C[C@H](O)C(=O)O",(P / m["steps"][0]["file"]).read_text(encoding="utf-8"))
+
+    def test_t02(self):
+        import re
+        m = json.loads((P / "manifest.json").read_text(encoding="utf-8"))
+        k = json.loads(K.read_text(encoding="utf-8"))["T02"]
+        self.assertEqual(k["T02-S03"]["correct_option_id"], "B")
+        self.assertEqual(k["T02-S04"]["max_score"], 4)
+        self.assertEqual(len(m["steps"][5]["options"]), 4)
+        html = (P / "assets/V01.html").read_text(encoding="utf-8")
+        data = json.loads(re.search(r'<script id="data" type="application/json">(.*?)</script>', html, re.S).group(1))
+        a, b = data["rows"]
+        self.assertEqual(a["formula"], b["formula"])
+        self.assertAlmostEqual(a["mw"], b["mw"], places=8)
+        self.assertNotEqual(a["canonical"], b["canonical"])
+        self.assertEqual([a["sites"], b["sites"]], [[1, 3], [3, 7]])
+        self.assertEqual([a["heavy"], b["heavy"]], [13, 13])
+        self.assertEqual((P / m["steps"][6]["file"]).read_text(encoding="utf-8").count("<details>"), 3)
 
 if __name__ == "__main__":
     unittest.main()

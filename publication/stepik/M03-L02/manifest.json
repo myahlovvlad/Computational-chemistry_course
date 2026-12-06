@@ -6,7 +6,7 @@
   "publication_status": "PARTIAL_AUTHOR_APPROVED_SOURCE",
   "adapter_status": "NOT_RUN",
   "step_count": 36,
-  "ready_step_count": 3,
+  "ready_step_count": 7,
   "extended_count": 8,
   "extended_ready_count": 0,
   "minutes": 180,
@@ -117,7 +117,9 @@
       "title": "Конституционные и позиционные изомеры",
       "type": "text",
       "route": "core",
-      "status": "PLANNED"
+      "status": "AUTHOR_APPROVED_SOURCE",
+      "file": "core/04-T02-S01.md",
+      "minutes": 4
     },
     {
       "position": 5,
@@ -125,7 +127,12 @@
       "title": "Молекулярные структуры и положение заместителей",
       "type": "text",
       "route": "core",
-      "status": "PLANNED"
+      "status": "AUTHOR_APPROVED_SOURCE",
+      "file": "core/05-T02-S02.md",
+      "minutes": 5,
+      "assets": [
+        "assets/V01.html"
+      ]
     },
     {
       "position": 6,
@@ -133,7 +140,30 @@
       "title": "Критерий различения изомеров",
       "type": "choice_single",
       "route": "core",
-      "status": "PLANNED"
+      "status": "AUTHOR_APPROVED_SOURCE",
+      "file": "core/06-T02-S03.md",
+      "minutes": 2,
+      "options": [
+        {
+          "id": "A",
+          "text": "Объединить записи по большинству совпадающих характеристик."
+        },
+        {
+          "id": "B",
+          "text": "Сохранить записи отдельно, поскольку различается химическое строение."
+        },
+        {
+          "id": "C",
+          "text": "Увеличить точность вычисления молярной массы."
+        },
+        {
+          "id": "D",
+          "text": "Считать записи эквивалентными, поскольку совпадает элементный состав."
+        }
+      ],
+      "shuffle": true,
+      "retry": true,
+      "diagnostic": false
     },
     {
       "position": 7,
@@ -141,7 +171,9 @@
       "title": "Самостоятельное сравнение структур",
       "type": "open",
       "route": "core",
-      "status": "PLANNED"
+      "status": "AUTHOR_APPROVED_SOURCE",
+      "file": "core/07-T02-S04.md",
+      "minutes": 4
     },
     {
       "position": 8,
