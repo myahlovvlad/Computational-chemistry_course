@@ -269,5 +269,44 @@
       "acid": 241.76405317121385,
       "fraction": 0.9670562126848554
     }
+  },
+  "T09": {
+    "rubric": {
+      "max_score": 12,
+      "criteria": [
+        "Вопрос и источник",
+        "Данные и условия",
+        "Воспроизводимость",
+        "Критическая оценка",
+        "Перенос B",
+        "Следующая проверка"
+      ],
+      "threshold": 9,
+      "nonzero": [
+        1,
+        2,
+        4
+      ],
+      "critical": [
+        "invented_observation",
+        "form_or_endpoint_substitution",
+        "simulation_as_measurement"
+      ]
+    },
+    "A": {
+      "ids": [
+        "r1c8",
+        "r2c8"
+      ],
+      "ratio": 10
+    },
+    "B": {
+      "example_ids": [
+        "r3c7",
+        "r3c8"
+      ],
+      "ratio": "59.5"
+    },
+    "formative_key": "B"
   }
 }

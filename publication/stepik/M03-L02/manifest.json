@@ -3,12 +3,12 @@
   "lesson_id": "M03-L02",
   "title": "Одинаковая масса, разные молекулы; одно имя, разные формы",
   "source_commit": "78a53a2466cefbd538f220cd11d8756068670a0b",
-  "publication_status": "PARTIAL_AUTHOR_APPROVED_SOURCE",
+  "publication_status": "COMPLETE_SOURCE_PENDING_FINAL_AUDIT",
   "adapter_status": "NOT_RUN",
   "step_count": 36,
-  "ready_step_count": 32,
+  "ready_step_count": 36,
   "extended_count": 8,
-  "extended_ready_count": 0,
+  "extended_ready_count": 8,
   "minutes": 180,
   "extended_minutes": 45,
   "blocks": [
@@ -506,7 +506,9 @@
       "title": "Разбор первичной научной статьи A",
       "type": "text",
       "route": "core",
-      "status": "PLANNED"
+      "status": "AUTHOR_APPROVED_SOURCE",
+      "file": "core/33-T09-S01.md",
+      "minutes": 6
     },
     {
       "position": 34,
@@ -514,7 +516,15 @@
       "title": "Извлечение условий и численных данных",
       "type": "text",
       "route": "core",
-      "status": "PLANNED"
+      "status": "AUTHOR_APPROVED_SOURCE",
+      "file": "core/34-T09-S02.md",
+      "minutes": 7,
+      "assets": [
+        "assets/T09-article-inspector.html",
+        "assets/statin_kinetics.csv",
+        "assets/extract_statin_table.py",
+        "assets/T09-review.ipynb"
+      ]
     },
     {
       "position": 35,
@@ -522,7 +532,13 @@
       "title": "Самостоятельная мини-рецензия B",
       "type": "open",
       "route": "core",
-      "status": "PLANNED"
+      "status": "AUTHOR_APPROVED_SOURCE",
+      "file": "core/35-T09-S03.md",
+      "minutes": 8,
+      "assets": [
+        "assets/article_review.schema.json",
+        "assets/t09_submit.py"
+      ]
     },
     {
       "position": 36,
@@ -530,49 +546,96 @@
       "title": "Итоговая рефлексия и переход к M04",
       "type": "open",
       "route": "core",
-      "status": "PLANNED"
+      "status": "AUTHOR_APPROVED_SOURCE",
+      "file": "core/36-T09-S04.md",
+      "minutes": 4,
+      "outputs": [
+        "article_reviews/M03.md",
+        "article_reviews/M03_evidence.csv",
+        "article_reviews/M03_calculation.py"
+      ]
     }
   ],
   "extended": [
     {
       "id": "E01",
       "title": "Номенклатура конституционных изомеров",
-      "status": "PLANNED"
+      "status": "IMPLEMENTED_SOURCE",
+      "file": "extended/E01.md",
+      "minutes": 5,
+      "after": "T02",
+      "route": "extended",
+      "type": "text"
     },
     {
       "id": "E02",
       "title": "Формальный заряд, частичный заряд и степень окисления",
-      "status": "PLANNED"
+      "status": "IMPLEMENTED_SOURCE",
+      "file": "extended/E02.md",
+      "minutes": 5,
+      "after": "T03",
+      "route": "extended",
+      "type": "text"
     },
     {
       "id": "E03",
       "title": "Кислотно-основные равновесия и распределение форм",
-      "status": "PLANNED"
+      "status": "IMPLEMENTED_SOURCE",
+      "file": "extended/E03.md",
+      "minutes": 6,
+      "after": "T03",
+      "route": "extended",
+      "type": "text"
     },
     {
       "id": "E04",
       "title": "Многокомпонентные SMILES",
-      "status": "PLANNED"
+      "status": "IMPLEMENTED_SOURCE",
+      "file": "extended/E04.md",
+      "minutes": 5,
+      "after": "T04",
+      "route": "extended",
+      "type": "text"
     },
     {
       "id": "E05",
       "title": "Алгоритмы молекулярной стандартизации",
-      "status": "PLANNED"
+      "status": "IMPLEMENTED_SOURCE",
+      "file": "extended/E05.md",
+      "minutes": 6,
+      "after": "T05",
+      "route": "extended",
+      "type": "text"
     },
     {
       "id": "E06",
       "title": "Гидраты, сольваты и расчёт основы содержания",
-      "status": "PLANNED"
+      "status": "IMPLEMENTED_SOURCE",
+      "file": "extended/E06.md",
+      "minutes": 6,
+      "after": "T08",
+      "route": "extended",
+      "type": "text"
     },
     {
       "id": "E07",
       "title": "Контролируемое преобразование молекулярного графа",
-      "status": "PLANNED"
+      "status": "IMPLEMENTED_SOURCE",
+      "file": "extended/E07.md",
+      "minutes": 6,
+      "after": "T06",
+      "route": "extended",
+      "type": "text"
     },
     {
       "id": "E08",
       "title": "Ограничения кинетических моделей превращения форм",
-      "status": "PLANNED"
+      "status": "IMPLEMENTED_SOURCE",
+      "file": "extended/E08.md",
+      "minutes": 6,
+      "after": "T09",
+      "route": "extended",
+      "type": "text"
     }
   ]
 }

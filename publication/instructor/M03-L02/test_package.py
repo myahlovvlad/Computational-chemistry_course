@@ -126,5 +126,15 @@ class Package(unittest.TestCase):
         self.assertIn("form_registry = None",str(nb))
         self.assertEqual((P/m["steps"][27]["file"]).read_text(encoding="utf-8").count("<details>"),3)
 
+    def test_t09_and_extended(self):
+        m=json.loads((P/"manifest.json").read_text(encoding="utf-8"))
+        self.assertEqual(m["ready_step_count"],36)
+        self.assertEqual(m["extended_ready_count"],8)
+        self.assertEqual(sum(e["minutes"] for e in m["extended"]),45)
+        for e in m["extended"]:
+            self.assertTrue((P/e["file"]).is_file())
+        self.assertEqual(json.loads(K.read_text(encoding="utf-8"))["T09"]["rubric"]["max_score"],12)
+        self.assertEqual((P/m["steps"][34]["file"]).read_text(encoding="utf-8").count("<details>"),3)
+
 if __name__ == "__main__":
     unittest.main()

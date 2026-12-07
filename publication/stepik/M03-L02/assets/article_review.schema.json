@@ -1,0 +1,169 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "doi": {
+      "const": "10.3390/pharmaceutics17070808"
+    },
+    "source_sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "evidence": {
+      "type": "array",
+      "minItems": 2,
+      "maxItems": 16,
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^r[1-4]c(7|8|9|10)$"
+          },
+          "value": {
+            "anyOf": [
+              {
+                "type": "string",
+                "pattern": "^[0-9]+\\.[0-9]+$"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          }
+        },
+        "required": [
+          "id",
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "question": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "source_location": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "conditions": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "observation": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "author_calculation": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "interpretation": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "operation": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "result": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "missing_data": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "strength": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "limitation": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "alternative": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "transfer": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "dossier_change": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "next_experiment": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "control": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "expected_outcome": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "alternative_outcome": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "revision_criterion": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "reflection": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    }
+  },
+  "required": [
+    "doi",
+    "source_sha256",
+    "evidence",
+    "question",
+    "source_location",
+    "conditions",
+    "observation",
+    "author_calculation",
+    "interpretation",
+    "operation",
+    "result",
+    "missing_data",
+    "strength",
+    "limitation",
+    "alternative",
+    "transfer",
+    "dossier_change",
+    "next_experiment",
+    "control",
+    "expected_outcome",
+    "alternative_outcome",
+    "revision_criterion",
+    "reflection"
+  ],
+  "additionalProperties": false
+}
