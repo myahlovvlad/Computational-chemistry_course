@@ -6,7 +6,7 @@
   "publication_status": "PARTIAL_AUTHOR_APPROVED_SOURCE",
   "adapter_status": "NOT_RUN",
   "step_count": 36,
-  "ready_step_count": 19,
+  "ready_step_count": 22,
   "extended_count": 8,
   "extended_ready_count": 0,
   "minutes": 180,
@@ -333,7 +333,9 @@
       "title": "Образование лактона и изменение графа",
       "type": "text",
       "route": "core",
-      "status": "PLANNED"
+      "status": "AUTHOR_APPROVED_SOURCE",
+      "file": "core/20-T06-S01.md",
+      "minutes": 6
     },
     {
       "position": 21,
@@ -341,7 +343,10 @@
       "title": "Контроль баланса состава",
       "type": "numeric",
       "route": "core",
-      "status": "PLANNED"
+      "status": "AUTHOR_APPROVED_SOURCE",
+      "file": "core/21-T06-S02.md",
+      "minutes": 4,
+      "retry": true
     },
     {
       "position": 22,
@@ -349,7 +354,12 @@
       "title": "Карта возможных химических переходов",
       "type": "text",
       "route": "core",
-      "status": "PLANNED"
+      "status": "AUTHOR_APPROVED_SOURCE",
+      "file": "core/22-T06-S03.md",
+      "minutes": 5,
+      "assets": [
+        "assets/T06-form-map.html"
+      ]
     },
     {
       "position": 23,

@@ -88,5 +88,19 @@ class Package(unittest.TestCase):
         self.assertEqual(d["entries"][2]["canonical"],d["acid_canonical"])
         self.assertIn("assets/V04.html",m["steps"][16]["assets"])
 
+    def test_t06(self):
+        import re
+        m=json.loads((P/"manifest.json").read_text(encoding="utf-8"))
+        k=json.loads(K.read_text(encoding="utf-8"))["T06"]
+        self.assertEqual(k["block_rubric"]["max_score"],8)
+        self.assertEqual(k["T06-S02"]["correct_value"],18.015)
+        self.assertEqual((P/m["steps"][20]["file"]).read_text(encoding="utf-8").count("<details>"),3)
+        html=(P/"assets/T06-form-map.html").read_text(encoding="utf-8")
+        d=json.loads(re.search(r'<script id="data" type="application/json">(.*?)</script>',html,re.S).group(1))
+        self.assertEqual(len(d["transitions"]),4)
+        self.assertEqual([x[1] for x in d["cases"]],k["T06-S03"]["classification"])
+        self.assertEqual(d["counts"]["acid"],[x+y for x,y in zip(d["counts"]["lactone"],d["counts"]["water"])])
+        self.assertIn("assets/T06-form-map.html",m["steps"][21]["assets"])
+
 if __name__ == "__main__":
     unittest.main()
