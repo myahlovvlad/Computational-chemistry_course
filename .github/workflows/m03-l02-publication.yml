@@ -12,7 +12,7 @@ permissions:
   contents: read
 jobs:
   acceptance:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     env:
       PYTHONUTF8: '1'
       PYTHONNOUSERSITE: '1'
@@ -30,6 +30,7 @@ jobs:
       - name: Install Chromium
         run: python -m playwright install --with-deps chromium
       - name: Exact regression and package build
+        if: always()
         run: python parser/check_m03_l02_publication.py --out tmp/m03-l02-acceptance
       - uses: actions/upload-artifact@v4
         if: always()
