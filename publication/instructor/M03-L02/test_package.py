@@ -73,5 +73,20 @@ class Package(unittest.TestCase):
         self.assertEqual((P/m["steps"][14]["file"]).read_text(encoding="utf-8").count("<details>"),3)
         self.assertIn("assets/V03.html",m["steps"][13]["assets"])
 
+    def test_t05(self):
+        import re
+        m=json.loads((P/"manifest.json").read_text(encoding="utf-8"))
+        k=json.loads(K.read_text(encoding="utf-8"))["T05"]
+        self.assertEqual(k["T05-S03"]["correct_option_id"],"C")
+        self.assertEqual(k["T05-S04"]["max_score"],8)
+        self.assertEqual(len(k["T05-S04"]["criteria"]),8)
+        self.assertEqual((P/m["steps"][18]["file"]).read_text(encoding="utf-8").count("<details>"),3)
+        html=(P/"assets/V04.html").read_text(encoding="utf-8")
+        d=json.loads(re.search(r'<script id="data" type="application/json">(.*?)</script>',html,re.S).group(1))
+        self.assertEqual([x["q"] for x in d["entries"]],[0,-1,0])
+        self.assertEqual([len(x["ids"]) for x in d["entries"]],[3,1,1])
+        self.assertEqual(d["entries"][2]["canonical"],d["acid_canonical"])
+        self.assertIn("assets/V04.html",m["steps"][16]["assets"])
+
 if __name__ == "__main__":
     unittest.main()
