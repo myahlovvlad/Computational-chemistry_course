@@ -20,12 +20,15 @@ class T09(unittest.TestCase):
     def test_submission(self):
         schema=ASSETS/"article_review.schema.json"
         review={key:"Technical fixture, not a scientific conclusion" for key in json.loads(schema.read_text(encoding="utf-8"))["properties"]}
-        review.update(doi="10.3390/pharmaceutics17070808",source_sha256=source_sha(),evidence=[{"id":"r3c7","value":"0.119"},{"id":"r3c9","value":None}])
+        review.update(doi="10.3390/pharmaceutics17070808",source_sha256=source_sha(),evidence=[{"id":"r3c7","value":"0.119"},{"id":"r3c8","value":"0.002"},{"id":"r3c9","value":None}])
         with tempfile.TemporaryDirectory() as tmp:
             dossier=Path(tmp);target=dossier/"02_forms_and_descriptors.md";target.write_text("earlier work\n",encoding="utf-8")
             self.assertEqual(submit(None,None,dossier,schema)["status"],"NOT_RUN")
             for bad in [[{"id":"r3c7","value":"0.999"},{"id":"r3c9","value":None}],[{"id":"r3c7","value":"0.119"},{"id":"r3c9","value":"0.0"}]]:
                 self.assertFalse(submit({**review,"evidence":bad},"print(1)",dossier,schema)["technical_complete"])
+            self.assertFalse(submit({**review,"evidence":[{"id":"r3c7","value":"0.119"},{"id":"r3c7","value":"0.119"}]},"print(1)",dossier,schema)["technical_complete"])
+            self.assertFalse(submit({**review,"source_sha256":"0"*64},"print(1)",dossier,schema)["technical_complete"])
+            self.assertFalse(submit({**review,"evidence":[{"id":"r3c7","value":"0.119"},{"id":"r3c9","value":None}]},"print(1)",dossier,schema)["technical_complete"])
             self.assertFalse((dossier/"article_reviews").exists())
             self.assertTrue(submit(review,"print(1)",dossier,schema)["technical_complete"])
             self.assertEqual(len(list((dossier/"article_reviews").iterdir())),3)

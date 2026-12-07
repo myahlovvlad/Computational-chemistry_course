@@ -10,7 +10,7 @@ def submit(review,calculation,dossier,schema_path,source=SOURCE):
     lookup={r["id"]:r for r in extract(source)}
     ids=[e["id"] for e in review["evidence"]]
     if len(set(ids))!=len(ids) or any(e["id"] not in lookup or e["value"]!=lookup[e["id"]]["value"] for e in review["evidence"]): return {"status":"REVIEW_REQUIRED","technical_complete":False,"reason":"source mismatch"}
-    if not any(lookup[i]["start_form"]=="Ring-opened" for i in ids): return {"status":"REVIEW_REQUIRED","technical_complete":False,"reason":"independent case missing"}
+    if not {"2","4.5"}.issubset({lookup[i]["pH"] for i in ids if lookup[i]["start_form"]=="Ring-opened" and lookup[i]["value"] is not None}): return {"status":"REVIEW_REQUIRED","technical_complete":False,"reason":"independent case missing"}
     folder=Path(dossier)/"article_reviews"
     stream=io.StringIO();selected=[lookup[i] for i in ids]
     writer=csv.DictWriter(stream,fieldnames=list(selected[0]),lineterminator="\n");writer.writeheader();writer.writerows(selected)
