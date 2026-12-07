@@ -1,0 +1,79 @@
+{
+  "lesson_id": "M03-L02",
+  "competencies": [
+    {
+      "id": "C1",
+      "goal": "Различать состав, связность, стереохимию и заряд",
+      "blocks": [
+        "T01",
+        "T02",
+        "T03"
+      ],
+      "evidence": [
+        "T01-S01",
+        "T02-S04",
+        "T03-S04"
+      ]
+    },
+    {
+      "id": "C2",
+      "goal": "Сохранить кратность, источник и допустимую производную",
+      "blocks": [
+        "T04",
+        "T05",
+        "T06"
+      ],
+      "evidence": [
+        "T04-S04",
+        "T05-S04",
+        "T06-S03"
+      ]
+    },
+    {
+      "id": "C3",
+      "goal": "Воспроизводимо вычислить и интерпретировать контрпример",
+      "blocks": [
+        "T07"
+      ],
+      "evidence": [
+        "isomer_comparison.json",
+        "T07-journal.md",
+        "T07-S04"
+      ]
+    },
+    {
+      "id": "C4",
+      "goal": "Самостоятельно построить реестр, карту и лабораторный запрос",
+      "blocks": [
+        "T08"
+      ],
+      "evidence": [
+        "form_registry.json",
+        "normalization_decision.json",
+        "form_map.json",
+        "stoichiometric_check.json",
+        "laboratory_request.md",
+        "research_conclusion.md"
+      ]
+    },
+    {
+      "id": "C5",
+      "goal": "Ограничить перенос первичной кинетической оценки",
+      "blocks": [
+        "T09"
+      ],
+      "evidence": [
+        "article_reviews/M03.md",
+        "article_reviews/M03_evidence.csv",
+        "article_reviews/M03_calculation.py"
+      ]
+    }
+  ],
+  "prerequisites": [
+    "M01",
+    "M02",
+    "M03-L01"
+  ],
+  "next": "M04-L01",
+  "extended_optional": true
+}

@@ -3,8 +3,8 @@
   "lesson_id": "M03-L02",
   "title": "Одинаковая масса, разные молекулы; одно имя, разные формы",
   "source_commit": "78a53a2466cefbd538f220cd11d8756068670a0b",
-  "publication_status": "COMPLETE_SOURCE_PENDING_FINAL_AUDIT",
-  "adapter_status": "NOT_RUN",
+  "publication_status": "OFFLINE_RELEASE_CANDIDATE_PENDING_EXACT_CI_AND_LIVE",
+  "adapter_status": "MANUAL_MAP_PREPARED_LIVE_NOT_RUN",
   "step_count": 36,
   "ready_step_count": 36,
   "extended_count": 8,
@@ -637,5 +637,7 @@
       "route": "extended",
       "type": "text"
     }
-  ]
+  ],
+  "platform_map": "platform-map.json",
+  "platform_lesson_count": 4
 }

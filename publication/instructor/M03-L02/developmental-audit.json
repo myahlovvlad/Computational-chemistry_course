@@ -1,0 +1,187 @@
+{
+  "rubric": "developmental-pedagogy-auditor v2.1",
+  "method": "manual source audit",
+  "scope": "44 steps M03-L02",
+  "source_commit": "0ad333b872d383b7c176bfcd46ff07f59f50db6c",
+  "coverage": 100,
+  "before": 86,
+  "after": 86,
+  "delta": 0,
+  "indicators": [
+    {
+      "id": "A1.1",
+      "weight": 5,
+      "level_before": 1,
+      "level_after": 1,
+      "score": 5,
+      "locator": "T01-S01/S03, T01.md",
+      "observation": "Входная проба и восстановительная пара, критерии 0–4 и маршрут."
+    },
+    {
+      "id": "A1.2",
+      "weight": 5,
+      "level_before": 1,
+      "level_after": 1,
+      "score": 5,
+      "locator": "T02-S04; T03-S04; T05-S04; T08-S01–05; T09-S03",
+      "observation": "Три последовательные подсказки после попытки; помощь отдельно."
+    },
+    {
+      "id": "A1.3",
+      "weight": 5,
+      "level_before": 0.5,
+      "level_after": 0.5,
+      "score": 2.5,
+      "locator": "orientation.md; T07.md; T08-S01",
+      "observation": "Снятие помощи предусмотрено, но условия переходов не везде одинаково явны."
+    },
+    {
+      "id": "A2.1",
+      "weight": 5,
+      "level_before": 1,
+      "level_after": 1,
+      "score": 5,
+      "locator": "T02-S01; T05-S01; T06-S01; T07-S01",
+      "observation": "Контрпример и прогноз, конфликт состава и графа/цели."
+    },
+    {
+      "id": "A2.2",
+      "weight": 5,
+      "level_before": 1,
+      "level_after": 1,
+      "score": 5,
+      "locator": "T02-S03; V02/V04; T07-S04; T09-S03",
+      "observation": "Сравнение, объяснение и диагностическая обратная связь."
+    },
+    {
+      "id": "A2.3",
+      "weight": 5,
+      "level_before": 0.5,
+      "level_after": 0.5,
+      "score": 2.5,
+      "locator": "T09.md; T07-S04; ARTICLE_REVIEW_RUBRIC.md",
+      "observation": "Рецензирование и вопросы предусмотрены, взаимный пересмотр не реализован для самоучителя."
+    },
+    {
+      "id": "A3.1",
+      "weight": 5,
+      "level_before": 1,
+      "level_after": 1,
+      "score": 5,
+      "locator": "V01–V05; T06-S03",
+      "observation": "Модели используются для вычисления, классификации, вывода."
+    },
+    {
+      "id": "A3.2",
+      "weight": 5,
+      "level_before": 1,
+      "level_after": 1,
+      "score": 5,
+      "locator": "T04-S03; T08-S04; E07",
+      "observation": "Изменение копии, собственная карта и контролируемый граф."
+    },
+    {
+      "id": "B1.1",
+      "weight": 7,
+      "level_before": 1,
+      "level_after": 1,
+      "score": 7,
+      "locator": "T03-S01/02; T04-S02; T06-S02",
+      "observation": "Формальный заряд, аддитивность компонентов, баланс атомов и контрпример."
+    },
+    {
+      "id": "B1.2",
+      "weight": 8,
+      "level_before": 0.5,
+      "level_after": 0.5,
+      "score": 4,
+      "locator": "T01-S02; orientation.md; T08-S01",
+      "observation": "Общий алгоритм дан; самостоятельное выделение ориентиров частично, карта предзадана."
+    },
+    {
+      "id": "B1.3",
+      "weight": 5,
+      "level_before": 1,
+      "level_after": 1,
+      "score": 5,
+      "locator": "T05-S02; T06-S01; T08-S05; T09-S03; E08",
+      "observation": "Ограничения, контрпримеры, недостающие сведения и независимый контроль."
+    },
+    {
+      "id": "B1.4",
+      "weight": 5,
+      "level_before": 1,
+      "level_after": 1,
+      "score": 5,
+      "locator": "T03-S02; T04-S02; T07-S03; T08-S06",
+      "observation": "Проверки до/после, инварианты, сериализация, корректирующие действия."
+    },
+    {
+      "id": "B2.1",
+      "weight": 5,
+      "level_before": 1,
+      "level_after": 1,
+      "score": 5,
+      "locator": "T01-S02; T07-S01; T08-S01",
+      "observation": "Профессиональная задача, последствия ошибки и исследовательский продукт."
+    },
+    {
+      "id": "B2.2",
+      "weight": 5,
+      "level_before": 1,
+      "level_after": 1,
+      "score": 5,
+      "locator": "orientation.md; V02/V03; T06-form-map; T07",
+      "observation": "Материализованное действие и карта до самостоятельного решения."
+    },
+    {
+      "id": "B2.3",
+      "weight": 5,
+      "level_before": 0.5,
+      "level_after": 0.5,
+      "score": 2.5,
+      "locator": "T05-S04; T07-S04; T08.md; T09.md",
+      "observation": "Письменное обоснование и критерии есть; адаптивная речевая коррекция зависит от преподавателя."
+    },
+    {
+      "id": "B2.4",
+      "weight": 5,
+      "level_before": 0.5,
+      "level_after": 0.5,
+      "score": 2.5,
+      "locator": "T07→T08; T02-S04; T03-S04",
+      "observation": "Переход к независимому действию есть, свёртывание внутренней речи не наблюдалось."
+    },
+    {
+      "id": "B3.1",
+      "weight": 5,
+      "level_before": 1,
+      "level_after": 1,
+      "score": 5,
+      "locator": "T02-S04; T03-S04; T06-S02; T07-S04",
+      "observation": "Новые формы примеров и восстановительные задачи без подсказок."
+    },
+    {
+      "id": "B3.2",
+      "weight": 5,
+      "level_before": 1,
+      "level_after": 1,
+      "score": 5,
+      "locator": "T05-S04; T08-S03; T09-S03",
+      "observation": "Распознавание непригодности операции/переноса и обоснование альтернативы."
+    },
+    {
+      "id": "B3.3",
+      "weight": 5,
+      "level_before": 1,
+      "level_after": 1,
+      "score": 5,
+      "locator": "T08-S01–06; T09-S04",
+      "observation": "Совмещение графов, вычислительного протокола, стехиометрии и источника."
+    }
+  ],
+  "pilot": "NOT_RUN",
+  "independent_review": "NOT_RUN",
+  "runtime": "NOT_RUN",
+  "note": "Local report, not a runtime schema export; source review only."
+}

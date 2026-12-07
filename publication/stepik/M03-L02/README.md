@@ -31,3 +31,6 @@
 
 ## T09 и дополнительная траектория
 Шаги 33–36: статья, извлечение, мини-рецензия, рефлексия. Из корня: `python publication/stepik/M03-L02/assets/extract_statin_table.py --check`, `python publication/instructor/M03-L02/test_t09.py`, `python publication/instructor/M03-L02/test_extended.py`, `python publication/instructor/M03-L02/test_package.py`. Требуются jsonschema, nbformat, RDKit 2025.09.4. E01–E08 — 45 минут дополнительно, после указанных в manifest блоков. COMPLETE_SOURCE_PENDING_FINAL_AUDIT не означает опубликованный урок. Проверить хостинг HTML и раздачу файлов, ключи отдельно.
+
+## Итоговый пакет
+См. TRAJECTORIES.md, DEPENDENCIES.md, SOURCE-LEDGER.md, PUBLISHING.md, platform-map.json. Сборка: python parser/build_m03_l02_manual.py --out tmp/m03-l02-release. Статус live NOT_RUN; exact CI отдельно. 36+8 без изменения архитектуры.
