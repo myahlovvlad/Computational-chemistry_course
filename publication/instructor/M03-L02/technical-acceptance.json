@@ -1,0 +1,105 @@
+{
+  "scope": "exact repository files",
+  "checks": [
+    {
+      "name": "RDKit version",
+      "status": "PASS",
+      "detail": "2025.09.4"
+    },
+    {
+      "name": "platform map",
+      "status": "PASS",
+      "detail": 4
+    },
+    {
+      "name": "Python fenced blocks syntax",
+      "status": "PASS",
+      "detail": 25
+    },
+    {
+      "name": "JS syntax and embedded JSON",
+      "status": "PASS",
+      "detail": 7
+    },
+    {
+      "name": "PubChem input SHA256",
+      "status": "PASS",
+      "detail": 5
+    },
+    {
+      "name": "generate_v01",
+      "status": "PASS",
+      "detail": "generate_v01.log"
+    },
+    {
+      "name": "generate_v03",
+      "status": "PASS",
+      "detail": "generate_v03.log"
+    },
+    {
+      "name": "generate_v04",
+      "status": "PASS",
+      "detail": "generate_v04.log"
+    },
+    {
+      "name": "generate_t06",
+      "status": "PASS",
+      "detail": "generate_t06.log"
+    },
+    {
+      "name": "XML extraction",
+      "status": "PASS",
+      "detail": "xml.log"
+    },
+    {
+      "name": "unittest exact suite",
+      "status": "PASS",
+      "detail": "unittest.log"
+    },
+    {
+      "name": "blank Notebook and dossier handoff",
+      "status": "PASS",
+      "detail": "handoff.log"
+    },
+    {
+      "name": "browser E2E seven offline tools",
+      "status": "PASS",
+      "detail": "browser.log"
+    },
+    {
+      "name": "offline packages",
+      "status": "PASS",
+      "detail": {
+        "status": "OFFLINE_MANUAL_RELEASE_CANDIDATE_BUILT",
+        "steps": 44,
+        "lessons": 4,
+        "assessment_settings": 16,
+        "live": "NOT_RUN",
+        "archive_sha256": {
+          "learner.zip": "97d99404a7681129433c21bd9140fe39e604b39f19947fd2e8547f5043167476",
+          "teacher.zip": "5a2a5d752a2e612b5527529e05414208b2b1343df2b31407d5b1f5e79f6a3812"
+        }
+      }
+    }
+  ],
+  "status": "PASS",
+  "live_stepik": "NOT_RUN",
+  "pilot": "NOT_RUN",
+  "tested_commit": "1ee46399a8204b8d86d787d64a5e228dd56f2c8e",
+  "workflow_run_id": 47818549382,
+  "workflow_url": "https://github.com/myahlovvlad/Computational-chemistry_course/actions/runs/47818549382",
+  "job_id": 146626832664,
+  "artifacts": {
+    "learner": "https://github.com/myahlovvlad/Computational-chemistry_course/actions/runs/47818549382/artifacts/16058577806",
+    "teacher": "https://github.com/myahlovvlad/Computational-chemistry_course/actions/runs/47818549382/artifacts/16058872502",
+    "evidence": "https://github.com/myahlovvlad/Computational-chemistry_course/actions/runs/47818549382/artifacts/16058849085"
+  },
+  "recorded_date": "2026-12-07",
+  "limitations": [
+    "Offline manual publication candidate only; no live Stepik upload or rendering check.",
+    "Chromium E2E, not multi-browser or complete accessibility certification.",
+    "Independent expert review and learner pilot NOT_RUN.",
+    "Course-wide CI at tested revision was in progress when evidence was recorded.",
+    "Archives were built from the tested commit; subsequent commit records acceptance metadata only."
+  ]
+}
