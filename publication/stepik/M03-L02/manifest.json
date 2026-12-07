@@ -6,7 +6,7 @@
   "publication_status": "PARTIAL_AUTHOR_APPROVED_SOURCE",
   "adapter_status": "NOT_RUN",
   "step_count": 36,
-  "ready_step_count": 26,
+  "ready_step_count": 32,
   "extended_count": 8,
   "extended_ready_count": 0,
   "minutes": 180,
@@ -418,7 +418,12 @@
       "title": "Самостоятельный исследовательский протокол B",
       "type": "open",
       "route": "core",
-      "status": "PLANNED"
+      "status": "AUTHOR_APPROVED_SOURCE",
+      "file": "core/27-T08-S01.md",
+      "minutes": 4,
+      "assets": [
+        "assets/T08-journal.md"
+      ]
     },
     {
       "position": 28,
@@ -426,7 +431,13 @@
       "title": "Реестр четырёх форм аторвастатина",
       "type": "text",
       "route": "core",
-      "status": "PLANNED"
+      "status": "AUTHOR_APPROVED_SOURCE",
+      "file": "core/28-T08-S02.md",
+      "minutes": 7,
+      "assets": [
+        "assets/T08-lab-B.ipynb",
+        "assets/V03.html"
+      ]
     },
     {
       "position": 29,
@@ -434,7 +445,12 @@
       "title": "Диагностика parent-нормализации",
       "type": "open",
       "route": "core",
-      "status": "PLANNED"
+      "status": "AUTHOR_APPROVED_SOURCE",
+      "file": "core/29-T08-S03.md",
+      "minutes": 5,
+      "assets": [
+        "assets/V04.html"
+      ]
     },
     {
       "position": 30,
@@ -442,7 +458,12 @@
       "title": "Построение карты химических переходов",
       "type": "text",
       "route": "core",
-      "status": "PLANNED"
+      "status": "AUTHOR_APPROVED_SOURCE",
+      "file": "core/30-T08-S04.md",
+      "minutes": 5,
+      "assets": [
+        "assets/T06-form-map.html"
+      ]
     },
     {
       "position": 31,
@@ -450,7 +471,12 @@
       "title": "Стехиометрия и запрос аналитической лаборатории",
       "type": "open",
       "route": "core",
-      "status": "PLANNED"
+      "status": "AUTHOR_APPROVED_SOURCE",
+      "file": "core/31-T08-S05.md",
+      "minutes": 8,
+      "assets": [
+        "assets/V05.html"
+      ]
     },
     {
       "position": 32,
@@ -458,7 +484,21 @@
       "title": "Исследовательское досье и суммативная оценка",
       "type": "open",
       "route": "core",
-      "status": "PLANNED"
+      "status": "AUTHOR_APPROVED_SOURCE",
+      "file": "core/32-T08-S06.md",
+      "minutes": 6,
+      "assets": [
+        "assets/T08-dossier.schema.json",
+        "assets/t08_submit.py"
+      ],
+      "outputs": [
+        "form_registry.json",
+        "normalization_decision.json",
+        "form_map.json",
+        "stoichiometric_check.json",
+        "laboratory_request.md",
+        "research_conclusion.md"
+      ]
     },
     {
       "position": 33,

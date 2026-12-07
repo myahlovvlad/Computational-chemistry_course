@@ -114,5 +114,17 @@ class Package(unittest.TestCase):
         ref=json.loads((K.parent/"T07-isomer_comparison.reference.json").read_text(encoding="utf-8"))
         self.assertEqual(ref["comparison"],k["T07-S04"]["comparison"])
 
+    def test_t08(self):
+        m=json.loads((P/"manifest.json").read_text(encoding="utf-8"))
+        k=json.loads(K.read_text(encoding="utf-8"))["T08"]
+        self.assertEqual(k["rubric"]["max_score"],18)
+        self.assertEqual(len(k["rubric"]["criteria"]),9)
+        self.assertEqual(len(k["rubric"]["critical"]),5)
+        self.assertEqual(len(m["steps"][31]["outputs"]),6)
+        self.assertIn("assets/V05.html",m["steps"][30]["assets"])
+        nb=json.loads((P/"assets/T08-lab-B.ipynb").read_text(encoding="utf-8"))
+        self.assertIn("form_registry = None",str(nb))
+        self.assertEqual((P/m["steps"][27]["file"]).read_text(encoding="utf-8").count("<details>"),3)
+
 if __name__ == "__main__":
     unittest.main()

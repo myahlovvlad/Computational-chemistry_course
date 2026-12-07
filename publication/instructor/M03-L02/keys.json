@@ -212,5 +212,62 @@
         "same_canonical_graph": false
       }
     }
+  },
+  "T08": {
+    "rubric": {
+      "max_score": 18,
+      "criteria": [
+        {
+          "name": "Источники",
+          "max_score": 2
+        },
+        {
+          "name": "Характеристики",
+          "max_score": 2
+        },
+        {
+          "name": "Происхождение аниона",
+          "max_score": 2
+        },
+        {
+          "name": "Компонентный состав",
+          "max_score": 2
+        },
+        {
+          "name": "Нормализация",
+          "max_score": 2
+        },
+        {
+          "name": "Карта переходов",
+          "max_score": 2
+        },
+        {
+          "name": "Стехиометрия",
+          "max_score": 2
+        },
+        {
+          "name": "Лабораторная проверка",
+          "max_score": 2
+        },
+        {
+          "name": "Досье",
+          "max_score": 2
+        }
+      ],
+      "critical": [
+        "source_loss",
+        "incorrect_stoichiometry",
+        "lactone_equals_acid",
+        "invented_hydration_or_purity",
+        "computed_as_measured"
+      ]
+    },
+    "reference": {
+      "mass_mg": 250,
+      "salt": 0.21638239789780173,
+      "organic": 0.43276479579560345,
+      "acid": 241.76405317121385,
+      "fraction": 0.9670562126848554
+    }
   }
 }
