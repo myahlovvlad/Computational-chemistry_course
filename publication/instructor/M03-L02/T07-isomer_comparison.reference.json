@@ -1,0 +1,39 @@
+{
+  "lesson_id": "M03-L02",
+  "experiment_id": "A",
+  "rows": [
+    {
+      "name": "theophylline",
+      "cid": 2153,
+      "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/theophylline/property/MolecularFormula,MolecularWeight,CanonicalSMILES,IsomericSMILES,XLogP,TPSA/JSON",
+      "source_sha256": "3e5920b69f37fddcbcbf88d6db9eda726ac1c6cad9873fef83ea754c28f73827",
+      "source_smiles": "CN1C2=C(C(=O)N(C1=O)C)NC=N2",
+      "formula": "C7H8N4O2",
+      "MW_g_mol": 180.167,
+      "canonical_smiles": "Cn1c(=O)c2[nH]cnc2n(C)c1=O"
+    },
+    {
+      "name": "theobromine",
+      "cid": 5429,
+      "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/theobromine/property/MolecularFormula,MolecularWeight,CanonicalSMILES,IsomericSMILES,XLogP,TPSA/JSON",
+      "source_sha256": "1d445933e7af411613835e86b073f1616a2396aef56074dee0a07f74a16cefc6",
+      "source_smiles": "CN1C=NC2=C1C(=O)NC(=O)N2C",
+      "formula": "C7H8N4O2",
+      "MW_g_mol": 180.16699999999997,
+      "canonical_smiles": "Cn1cnc2c1c(=O)[nH]c(=O)n2C"
+    }
+  ],
+  "comparison": {
+    "same_formula": true,
+    "same_mass": true,
+    "same_canonical_graph": false
+  },
+  "rdkit": "2025.09.4",
+  "comparison_parameters": {
+    "isomericSmiles": true,
+    "mass_rel_tol": 0,
+    "mass_abs_tol_g_mol": 1e-9
+  },
+  "decision": "Не объединять конституционные изомеры по формуле или массе.",
+  "next_check": "Выбрать аналитический метод, способный различать изомеры, и сравнить образец со стандартами."
+}

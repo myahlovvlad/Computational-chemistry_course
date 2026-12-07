@@ -182,5 +182,35 @@
         "data"
       ]
     }
+  },
+  "T07": {
+    "block_rubric": {
+      "max_score": 10,
+      "formative": true,
+      "criteria": [
+        "Гипотеза",
+        "Обоснование контрпримера",
+        "Прогноз",
+        "Загрузка источников",
+        "Вычислительное сравнение",
+        "Воспроизводимый JSON",
+        "Зависимость формулы и массы",
+        "Политика дедупликации",
+        "Граф и физический образец",
+        "Дополнительная проверка"
+      ]
+    },
+    "T07-S04": {
+      "comparison": {
+        "same_formula": true,
+        "same_mass": true,
+        "same_canonical_graph": false
+      },
+      "transfer": {
+        "same_formula": true,
+        "same_mass": true,
+        "same_canonical_graph": false
+      }
+    }
   }
 }

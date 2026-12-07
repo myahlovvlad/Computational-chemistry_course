@@ -102,5 +102,17 @@ class Package(unittest.TestCase):
         self.assertEqual(d["counts"]["acid"],[x+y for x,y in zip(d["counts"]["lactone"],d["counts"]["water"])])
         self.assertIn("assets/T06-form-map.html",m["steps"][21]["assets"])
 
+    def test_t07(self):
+        m=json.loads((P/"manifest.json").read_text(encoding="utf-8"))
+        k=json.loads(K.read_text(encoding="utf-8"))["T07"]
+        self.assertEqual(k["block_rubric"]["max_score"],10)
+        self.assertEqual(len(k["block_rubric"]["criteria"]),10)
+        self.assertEqual((P/m["steps"][25]["file"]).read_text(encoding="utf-8").count("<details>"),3)
+        nb=json.loads((P/"assets/T07-case-A.ipynb").read_text(encoding="utf-8"))
+        self.assertEqual(len([c for c in nb["cells"] if c["cell_type"]=="code"]),4)
+        self.assertEqual(m["steps"][24]["output"],"isomer_comparison.json")
+        ref=json.loads((K.parent/"T07-isomer_comparison.reference.json").read_text(encoding="utf-8"))
+        self.assertEqual(ref["comparison"],k["T07-S04"]["comparison"])
+
 if __name__ == "__main__":
     unittest.main()

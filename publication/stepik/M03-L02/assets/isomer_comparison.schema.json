@@ -1,0 +1,128 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+    "lesson_id",
+    "experiment_id",
+    "rows",
+    "comparison",
+    "rdkit",
+    "comparison_parameters",
+    "decision",
+    "next_check"
+  ],
+  "properties": {
+    "lesson_id": {
+      "const": "M03-L02"
+    },
+    "experiment_id": {
+      "const": "A"
+    },
+    "rows": {
+      "type": "array",
+      "minItems": 2,
+      "maxItems": 2,
+      "items": {
+        "type": "object",
+        "required": [
+          "name",
+          "cid",
+          "source",
+          "source_sha256",
+          "source_smiles",
+          "formula",
+          "MW_g_mol",
+          "canonical_smiles"
+        ],
+        "properties": {
+          "name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "cid": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "source": {
+            "type": "string",
+            "format": "uri"
+          },
+          "source_sha256": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          },
+          "source_smiles": {
+            "type": "string",
+            "minLength": 1
+          },
+          "formula": {
+            "type": "string",
+            "minLength": 1
+          },
+          "MW_g_mol": {
+            "type": "number",
+            "exclusiveMinimum": 0
+          },
+          "canonical_smiles": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "comparison": {
+      "type": "object",
+      "required": [
+        "same_formula",
+        "same_mass",
+        "same_canonical_graph"
+      ],
+      "properties": {
+        "same_formula": {
+          "type": "boolean"
+        },
+        "same_mass": {
+          "type": "boolean"
+        },
+        "same_canonical_graph": {
+          "type": "boolean"
+        }
+      },
+      "additionalProperties": false
+    },
+    "rdkit": {
+      "type": "string",
+      "minLength": 1
+    },
+    "comparison_parameters": {
+      "type": "object",
+      "required": [
+        "isomericSmiles",
+        "mass_rel_tol",
+        "mass_abs_tol_g_mol"
+      ],
+      "properties": {
+        "isomericSmiles": {
+          "const": true
+        },
+        "mass_rel_tol": {
+          "const": 0
+        },
+        "mass_abs_tol_g_mol": {
+          "const": 1e-9
+        }
+      },
+      "additionalProperties": false
+    },
+    "decision": {
+      "type": "string",
+      "minLength": 1
+    },
+    "next_check": {
+      "type": "string",
+      "minLength": 1
+    }
+  },
+  "additionalProperties": false
+}

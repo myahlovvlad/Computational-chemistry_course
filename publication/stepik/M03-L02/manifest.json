@@ -6,7 +6,7 @@
   "publication_status": "PARTIAL_AUTHOR_APPROVED_SOURCE",
   "adapter_status": "NOT_RUN",
   "step_count": 36,
-  "ready_step_count": 22,
+  "ready_step_count": 26,
   "extended_count": 8,
   "extended_ready_count": 0,
   "minutes": 180,
@@ -367,7 +367,12 @@
       "title": "Постановка контролируемого эксперимента A",
       "type": "text",
       "route": "core",
-      "status": "PLANNED"
+      "status": "AUTHOR_APPROVED_SOURCE",
+      "file": "core/23-T07-S01.md",
+      "minutes": 4,
+      "assets": [
+        "assets/T07-journal.md"
+      ]
     },
     {
       "position": 24,
@@ -375,7 +380,13 @@
       "title": "Вычислительное сравнение ксантинов",
       "type": "text",
       "route": "core",
-      "status": "PLANNED"
+      "status": "AUTHOR_APPROVED_SOURCE",
+      "file": "core/24-T07-S02.md",
+      "minutes": 7,
+      "assets": [
+        "assets/T07-case-A.ipynb",
+        "assets/V01.html"
+      ]
     },
     {
       "position": 25,
@@ -383,7 +394,13 @@
       "title": "Сохранение isomer_comparison.json",
       "type": "text",
       "route": "core",
-      "status": "PLANNED"
+      "status": "AUTHOR_APPROVED_SOURCE",
+      "file": "core/25-T07-S03.md",
+      "minutes": 5,
+      "assets": [
+        "assets/isomer_comparison.schema.json"
+      ],
+      "output": "isomer_comparison.json"
     },
     {
       "position": 26,
@@ -391,7 +408,9 @@
       "title": "Интерпретация контрпримера",
       "type": "open",
       "route": "core",
-      "status": "PLANNED"
+      "status": "AUTHOR_APPROVED_SOURCE",
+      "file": "core/26-T07-S04.md",
+      "minutes": 4
     },
     {
       "position": 27,
