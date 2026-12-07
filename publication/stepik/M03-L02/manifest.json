@@ -6,7 +6,7 @@
   "publication_status": "PARTIAL_AUTHOR_APPROVED_SOURCE",
   "adapter_status": "NOT_RUN",
   "step_count": 36,
-  "ready_step_count": 11,
+  "ready_step_count": 15,
   "extended_count": 8,
   "extended_ready_count": 0,
   "minutes": 180,
@@ -225,7 +225,9 @@
       "title": "Соль как многокомпонентная запись",
       "type": "text",
       "route": "core",
-      "status": "PLANNED"
+      "status": "AUTHOR_APPROVED_SOURCE",
+      "file": "core/12-T04-S01.md",
+      "minutes": 5
     },
     {
       "position": 13,
@@ -233,7 +235,9 @@
       "title": "Разбиение на фрагменты в RDKit",
       "type": "text",
       "route": "core",
-      "status": "PLANNED"
+      "status": "AUTHOR_APPROVED_SOURCE",
+      "file": "core/13-T04-S02.md",
+      "minutes": 6
     },
     {
       "position": 14,
@@ -241,7 +245,12 @@
       "title": "Инспектор компонентов и стехиометрии",
       "type": "text",
       "route": "core",
-      "status": "PLANNED"
+      "status": "AUTHOR_APPROVED_SOURCE",
+      "file": "core/14-T04-S03.md",
+      "minutes": 6,
+      "assets": [
+        "assets/V03.html"
+      ]
     },
     {
       "position": 15,
@@ -249,7 +258,10 @@
       "title": "Число органических эквивалентов",
       "type": "numeric",
       "route": "core",
-      "status": "PLANNED"
+      "status": "AUTHOR_APPROVED_SOURCE",
+      "file": "core/15-T04-S04.md",
+      "minutes": 3,
+      "retry": true
     },
     {
       "position": 16,

@@ -61,5 +61,17 @@ class Package(unittest.TestCase):
         self.assertNotIn("fetch(", html)
         self.assertIn("assets/V02.html", m["steps"][9]["assets"])
 
+    def test_t04(self):
+        import re
+        m=json.loads((P/"manifest.json").read_text(encoding="utf-8"))
+        k=json.loads(K.read_text(encoding="utf-8"))["T04"]
+        self.assertEqual(k["block_rubric"]["max_score"],8)
+        self.assertEqual(k["T04-S04"]["correct_value"],2)
+        html=(P/"assets/V03.html").read_text(encoding="utf-8")
+        d=json.loads(re.search(r'<script id="data" type="application/json">(.*?)</script>',html,re.S).group(1))
+        self.assertEqual([[len(f["ids"]),len(set(f["ids"])),sum(d["components"][i]["q"] for i in f["ids"])] for f in d["forms"]],k["T04-S03"]["expected"])
+        self.assertEqual((P/m["steps"][14]["file"]).read_text(encoding="utf-8").count("<details>"),3)
+        self.assertIn("assets/V03.html",m["steps"][13]["assets"])
+
 if __name__ == "__main__":
     unittest.main()
