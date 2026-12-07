@@ -31,6 +31,14 @@ class T08(unittest.TestCase):
             for key,mutation in [("form_registry",{}),("stoichiometric_check",{**d["stoichiometric_check"],"real_sample_hydration":"3H2O"}),("laboratory_request","   ")]:
                 bad={**d,key:mutation}
                 self.assertFalse(submit(bad,out,dossier,schema)["technical_complete"])
+            for mutation in ("duplicate","mass","stoichiometry","source","edge"):
+                bad=copy.deepcopy(d)
+                if mutation=="duplicate": bad["form_registry"]["forms"][1]=copy.deepcopy(bad["form_registry"]["forms"][0])
+                elif mutation=="mass": bad["form_registry"]["forms"][0]["MW_g_mol"]=1
+                elif mutation=="stoichiometry": bad["stoichiometric_check"]["organic_components"]=1
+                elif mutation=="source": bad["form_registry"]["forms"][0]["source_sha256"]="0"*64
+                else: bad["form_map"]["edges"][0]=copy.deepcopy(bad["form_map"]["edges"][1])
+                self.assertFalse(submit(bad,out,dossier,schema)["technical_complete"],mutation)
             self.assertFalse(out.exists())
             result=submit(d,out,dossier,schema)
             self.assertEqual(result["status"],"REVIEW_REQUIRED")

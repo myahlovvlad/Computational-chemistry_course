@@ -29,6 +29,7 @@ class T09(unittest.TestCase):
             self.assertFalse(submit({**review,"evidence":[{"id":"r3c7","value":"0.119"},{"id":"r3c7","value":"0.119"}]},"print(1)",dossier,schema)["technical_complete"])
             self.assertFalse(submit({**review,"source_sha256":"0"*64},"print(1)",dossier,schema)["technical_complete"])
             self.assertFalse(submit({**review,"evidence":[{"id":"r3c7","value":"0.119"},{"id":"r3c9","value":None}]},"print(1)",dossier,schema)["technical_complete"])
+            self.assertFalse(submit({**review,"evidence":[{"id":"r3c7","value":"0.119"},{"id":"r4c8","value":"0.004"}]},"print(1)",dossier,schema)["technical_complete"])
             self.assertFalse((dossier/"article_reviews").exists())
             self.assertTrue(submit(review,"print(1)",dossier,schema)["technical_complete"])
             self.assertEqual(len(list((dossier/"article_reviews").iterdir())),3)
