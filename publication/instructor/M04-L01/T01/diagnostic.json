@@ -1,0 +1,39 @@
+{
+  "id": "T01-S01",
+  "formative": true,
+  "points_toward_9": 0,
+  "criteria": [
+    {
+      "id": "charge",
+      "expected": 0
+    },
+    {
+      "id": "acetate_components",
+      "expected": 2
+    },
+    {
+      "id": "g_L",
+      "expected": 0.001
+    },
+    {
+      "id": "argument",
+      "expected": "Определить аналит, форму и концентрационную основу; не утверждать насыщение."
+    }
+  ],
+  "hints": [
+    "Что обозначают точки и заряды?",
+    "Рассмотрите компоненты раздельно; к чьей массе относится число?",
+    "Баланс +2−1−1; 1 мкг/мл=1 мг/л."
+  ],
+  "remediation": {
+    "charge": "M03-L02-T03",
+    "acetate_components": "M03-L02-T04",
+    "g_L": "1 мкг/мл = 0,001 г/л"
+  },
+  "retry": {
+    "charge": 0,
+    "acetate_components": 2,
+    "g_L": 0.0004
+  },
+  "record_help_separately": true
+}

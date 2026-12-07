@@ -1,0 +1,23 @@
+{
+  "status": "STATIC_AND_NUMERICAL_REFERENCE_CHECKS_PASS",
+  "base": "f3e166461264d7f72a4cef0fcb062c8f8e30a558",
+  "checks": {
+    "source_csv_8_rows": "PASS",
+    "source_ratio": "PASS",
+    "diagnostic_units_charge": "PASS",
+    "html_balance_source": "PASS",
+    "balance_reference_420_states": "PASS",
+    "python_example_reference": "PASS",
+    "three_steps_ten_minutes": "PASS",
+    "architecture": "PASS",
+    "feedback_coverage": "PASS",
+    "asset_references": "PASS"
+  },
+  "limitations": [
+    "Reference arithmetic executed in JS, not Python interpreter.",
+    "HTML formula source inspected and equivalent arithmetic tested; browser E2E not run.",
+    "Stepik live not run; manual mapping only.",
+    "No pilot or independent scientific review."
+  ],
+  "author_approved": true
+}

@@ -1,0 +1,16 @@
+{
+  "id": "T01-S03",
+  "type": "choice_single",
+  "key": "C",
+  "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+  ],
+  "formative": true,
+  "points_toward_9": 0,
+  "shuffle": true,
+  "retry": true,
+  "argument": "Согласовать измеряемую величину, основу, насыщение и равновесие."
+}

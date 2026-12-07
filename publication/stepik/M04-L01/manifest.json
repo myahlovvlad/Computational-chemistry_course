@@ -1,0 +1,135 @@
+{
+  "schema": "stepik-manual-publication-v1",
+  "lesson_id": "M04-L01",
+  "title": "pH, химическая форма и определение растворимости",
+  "publication_status": "IN_DEVELOPMENT",
+  "adapter_status": "MANUAL_MAP_PLANNED_LIVE_NOT_RUN",
+  "step_count": 37,
+  "ready_step_count": 3,
+  "extended_count": 8,
+  "extended_ready_count": 0,
+  "minutes": 195,
+  "blocks": [
+    {
+      "id": "T01",
+      "step_count": 3,
+      "minutes": 10,
+      "status": "AUTHOR_APPROVED_SOURCE"
+    },
+    {
+      "id": "T02",
+      "step_count": 4,
+      "minutes": 15,
+      "status": "PLANNED"
+    },
+    {
+      "id": "T03",
+      "step_count": 4,
+      "minutes": 20,
+      "status": "PLANNED"
+    },
+    {
+      "id": "T04",
+      "step_count": 4,
+      "minutes": 20,
+      "status": "PLANNED"
+    },
+    {
+      "id": "T05",
+      "step_count": 4,
+      "minutes": 20,
+      "status": "PLANNED"
+    },
+    {
+      "id": "T06",
+      "step_count": 4,
+      "minutes": 20,
+      "status": "PLANNED"
+    },
+    {
+      "id": "T07",
+      "step_count": 4,
+      "minutes": 25,
+      "status": "PLANNED"
+    },
+    {
+      "id": "T08",
+      "step_count": 6,
+      "minutes": 40,
+      "status": "PLANNED"
+    },
+    {
+      "id": "T09",
+      "step_count": 4,
+      "minutes": 25,
+      "status": "PLANNED"
+    }
+  ],
+  "steps": [
+    {
+      "position": 1,
+      "id": "T01-S01",
+      "title": "Что осталось от предыдущего исследования?",
+      "type": "open",
+      "file": "core/01-T01-S01.md",
+      "minutes": 3,
+      "diagnostic": true,
+      "route": "core",
+      "status": "AUTHOR_APPROVED_SOURCE"
+    },
+    {
+      "position": 2,
+      "id": "T01-S02",
+      "title": "Что скрывается за одним числом?",
+      "type": "text",
+      "file": "core/02-T01-S02.md",
+      "minutes": 5,
+      "assets": [
+        "assets/T01-concentration-balance.svg",
+        "assets/T01-concentration-balance.html"
+      ],
+      "route": "core",
+      "status": "AUTHOR_APPROVED_SOURCE"
+    },
+    {
+      "position": 3,
+      "id": "T01-S03",
+      "title": "Можно ли сравнивать результаты?",
+      "type": "choice_single",
+      "file": "core/03-T01-S03.md",
+      "minutes": 2,
+      "options": [
+        {
+          "id": "A",
+          "text": "Да, поскольку совпадают концентрация и температура."
+        },
+        {
+          "id": "B",
+          "text": "Нет, поскольку изменение pH обязательно изменяет растворимость любого вещества."
+        },
+        {
+          "id": "C",
+          "text": "Недостаточно данных: измеряются разные величины, а состояние равновесия не установлено."
+        },
+        {
+          "id": "D",
+          "text": "Да, поскольку в обоих случаях используется одно вещество."
+        }
+      ],
+      "shuffle": true,
+      "retry": true,
+      "route": "core",
+      "status": "AUTHOR_APPROVED_SOURCE"
+    }
+  ],
+  "platform_map_planned": [
+    11,
+    12,
+    14,
+    8
+  ],
+  "simulators_planned": 6,
+  "narrative": "B+C",
+  "summative_rubric": "0–9",
+  "decision": "Architecture and T01 explicitly approved by author in dialogue; V02 balance is a component, not a seventh simulator."
+}
