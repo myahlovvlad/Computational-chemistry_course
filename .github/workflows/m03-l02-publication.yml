@@ -1,0 +1,54 @@
+name: M03-L02 exact-file publication acceptance
+on:
+  push:
+    paths:
+      - 'publication/stepik/M03-L02/**'
+      - 'publication/instructor/M03-L02/**'
+      - 'parser/*m03_l02*'
+      - 'practicuum/shared/**'
+      - '.github/workflows/m03-l02-publication.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  acceptance:
+    runs-on: ubuntu-latest
+    env:
+      PYTHONUTF8: '1'
+      PYTHONNOUSERSITE: '1'
+      MPLBACKEND: Agg
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install dedicated publication environment
+        run: python -m pip install -r publication/stepik/M03-L02/requirements-publication.txt playwright==1.57.0
+      - name: Install Chromium
+        run: python -m playwright install --with-deps chromium
+      - name: Exact regression and package build
+        run: python parser/check_m03_l02_publication.py --out tmp/m03-l02-acceptance
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: m03-l02-release-evidence
+          path: |
+            tmp/m03-l02-acceptance/*.log
+            tmp/m03-l02-acceptance/checks.json
+            tmp/m03-l02-acceptance/publication/build-report.json
+          if-no-files-found: warn
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: m03-l02-learner-release-candidate
+          path: tmp/m03-l02-acceptance/publication/learner.zip
+          if-no-files-found: warn
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: m03-l02-teacher-release-candidate
+          path: tmp/m03-l02-acceptance/publication/teacher.zip
+          if-no-files-found: warn
