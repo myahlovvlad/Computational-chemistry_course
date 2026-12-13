@@ -1,0 +1,36 @@
+{
+  "status": "ANALYTICAL_REFERENCE_NOT_EXECUTED",
+  "guided": {
+    "epsilon": 1.2,
+    "sigma": 0.35,
+    "rmin": 0.39286171690828053
+  },
+  "transfer": {
+    "epsilon": 0.8,
+    "sigma": 0.32,
+    "rmin": 0.3591878554589994
+  },
+  "coulomb": [
+    {
+      "epsilon_r": 1,
+      "U": -277.870912
+    },
+    {
+      "epsilon_r": 2,
+      "U": -138.935456
+    },
+    {
+      "epsilon_r": 24.3,
+      "U": -11.43501695473251
+    },
+    {
+      "epsilon_r": 46.7,
+      "U": -5.9501265952890785
+    },
+    {
+      "epsilon_r": 78.4,
+      "U": -3.5442718367346933
+    }
+  ],
+  "warning": "Public teacher reference; not independent fit evidence"
+}

@@ -6,9 +6,9 @@
   "adapter_status": "MANUAL_MAP_PLANNED_LIVE_NOT_RUN",
   "minutes": 240,
   "step_count": null,
-  "ready_step_count": 4,
+  "ready_step_count": 8,
   "extended_count": null,
-  "extended_ready_count": 1,
+  "extended_ready_count": 2,
   "blocks": [
     {
       "id": "T01",
@@ -22,9 +22,9 @@
       "id": "T02",
       "title": "Межмолекулярные взаимодействия",
       "minutes": 20,
-      "step_count": null,
-      "status": "PLANNED",
-      "validation_status": "NOT_AUTHORED"
+      "step_count": 4,
+      "status": "AUTHOR_APPROVED_SOURCE",
+      "validation_status": "VALIDATION_PENDING"
     },
     {
       "id": "T03",
@@ -154,12 +154,81 @@
       "route": "core",
       "status": "AUTHOR_APPROVED_SOURCE",
       "validation_status": "VALIDATION_PENDING"
+    },
+    {
+      "position": 5,
+      "id": "T02-S01",
+      "title": "Почему молекулы взаимодействуют?",
+      "type": "open",
+      "file": "core/05-T02-S01.md",
+      "minutes": 4,
+      "assets": [
+        "assets/T02-interaction-types.svg",
+        "assets/T02-interactions.html"
+      ],
+      "route": "core",
+      "status": "AUTHOR_APPROVED_SOURCE",
+      "validation_status": "VALIDATION_PENDING"
+    },
+    {
+      "position": 6,
+      "id": "T02-S02",
+      "title": "Электростатическое взаимодействие и потенциал Кулона",
+      "type": "text",
+      "file": "core/06-T02-S02.md",
+      "minutes": 5,
+      "assets": [
+        "assets/T02_interactions.py",
+        "assets/T02-interactions.html"
+      ],
+      "route": "core",
+      "status": "AUTHOR_APPROVED_SOURCE",
+      "validation_status": "VALIDATION_PENDING"
+    },
+    {
+      "position": 7,
+      "id": "T02-S03",
+      "title": "Потенциал Леннарда — Джонса и молекулярная механика",
+      "type": "text",
+      "file": "core/07-T02-S03.md",
+      "minutes": 6,
+      "assets": [
+        "assets/T02-potential-energy.svg",
+        "assets/T02-interactions.html"
+      ],
+      "route": "core",
+      "status": "AUTHOR_APPROVED_SOURCE",
+      "validation_status": "VALIDATION_PENDING"
+    },
+    {
+      "position": 8,
+      "id": "T02-S04",
+      "title": "Вычислительное исследование и независимый перенос",
+      "type": "open",
+      "file": "core/08-T02-S04.md",
+      "minutes": 5,
+      "assets": [
+        "assets/T02_experiment.ipynb",
+        "assets/T02-synthetic-LJ.csv",
+        "assets/T02-independent-transfer.csv",
+        "assets/T02-molecular-interactions.json"
+      ],
+      "route": "core",
+      "status": "AUTHOR_APPROVED_SOURCE",
+      "validation_status": "VALIDATION_PENDING"
     }
   ],
   "extended_steps": [
     {
       "id": "T01-E01",
       "file": "extended/T01-E01.md",
+      "route": "extended",
+      "status": "AUTHOR_APPROVED_SOURCE",
+      "validation_status": "VALIDATION_PENDING"
+    },
+    {
+      "id": "T02-E01",
+      "file": "extended/T02-E01.md",
       "route": "extended",
       "status": "AUTHOR_APPROVED_SOURCE",
       "validation_status": "VALIDATION_PENDING"
@@ -172,9 +241,15 @@
       "file": "assets/T01-medium.html",
       "modes": 4,
       "status": "VALIDATION_PENDING"
+    },
+    {
+      "id": "V02",
+      "file": "assets/T02-interactions.html",
+      "modes": 6,
+      "status": "VALIDATION_PENDING"
     }
   ],
   "narrative": "B+C",
   "summative_rubric": "0–9 proposed; no additive block scores",
-  "decision": "Ten blocks and six simulators approved by author 2026-12-13; T01 four core plus one extended approved; remaining step counts not yet determined."
+  "decision": "Ten blocks and six simulators approved by author 2026-12-13; T01 four core plus one extended approved; remaining step counts not yet determined. T02 approved; four core plus one extended, V02 six modes; RDKit structure linkage and execution pending."
 }

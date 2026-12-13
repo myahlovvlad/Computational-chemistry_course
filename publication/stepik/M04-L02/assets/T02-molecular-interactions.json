@@ -1,0 +1,21 @@
+{
+  "istradefylline": {
+    "source": "https://pubchem.ncbi.nlm.nih.gov/compound/Istradefylline",
+    "hypotheses": [
+      "carbonyl acceptors",
+      "methoxy polar sites",
+      "aromatic dispersion"
+    ],
+    "structure_status": "VERIFY_REUSE_M03"
+  },
+  "atorvastatin": {
+    "source": "https://pubchem.ncbi.nlm.nih.gov/compound/60823",
+    "forms": [
+      "free acid",
+      "carboxylate",
+      "lactone"
+    ],
+    "structure_status": "VERIFY_REUSE_M03"
+  },
+  "warning": "Synthetic LJ pairs are not molecular force-field parameters. Verify exact structures and stereochemistry before RDKit."
+}
