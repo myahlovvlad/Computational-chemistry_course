@@ -1,0 +1,26 @@
+{
+  "diagnostic": [
+    100,
+    false,
+    false
+  ],
+  "synthetic": {
+    "S0": 5,
+    "pKa": 5
+  },
+  "transfer": {
+    "kind": "base",
+    "S0": 20,
+    "pKa": 6,
+    "S_7_4": 20.796214341106992,
+    "remaining_umol": 6
+  },
+  "control": [
+    16,
+    202,
+    30,
+    "check model and experiment",
+    "parameter correlation"
+  ],
+  "warning": "Public repository; instructor key is not confidential."
+}

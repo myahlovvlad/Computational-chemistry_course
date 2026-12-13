@@ -5,9 +5,9 @@
   "publication_status": "IN_DEVELOPMENT",
   "adapter_status": "MANUAL_MAP_PLANNED_LIVE_NOT_RUN",
   "step_count": 37,
-  "ready_step_count": 11,
+  "ready_step_count": 15,
   "extended_count": 8,
-  "extended_ready_count": 2,
+  "extended_ready_count": 3,
   "minutes": 195,
   "blocks": [
     {
@@ -32,7 +32,7 @@
       "id": "T04",
       "step_count": 4,
       "minutes": 20,
-      "status": "PLANNED"
+      "status": "AUTHOR_APPROVED_SOURCE"
     },
     {
       "id": "T05",
@@ -226,6 +226,60 @@
       ],
       "route": "core",
       "status": "AUTHOR_APPROVED_SOURCE"
+    },
+    {
+      "position": 12,
+      "id": "T04-S01",
+      "title": "Внутренняя и суммарная растворимость",
+      "type": "open",
+      "file": "core/12-T04-S01.md",
+      "minutes": 4,
+      "assets": [
+        "assets/T04-solubility.svg"
+      ],
+      "route": "core",
+      "status": "AUTHOR_APPROVED_SOURCE"
+    },
+    {
+      "position": 13,
+      "id": "T04-S02",
+      "title": "Вывод S(pH)",
+      "type": "text",
+      "file": "core/13-T04-S02.md",
+      "minutes": 5,
+      "assets": [],
+      "route": "core",
+      "status": "AUTHOR_APPROVED_SOURCE"
+    },
+    {
+      "position": 14,
+      "id": "T04-S03",
+      "title": "Вычислительная модель и обратная задача",
+      "type": "text",
+      "file": "core/14-T04-S03.md",
+      "minutes": 6,
+      "assets": [
+        "assets/T04-solubility.html",
+        "assets/T04_solubility.py",
+        "assets/T04_experiment.ipynb",
+        "assets/T04-synthetic-data.csv"
+      ],
+      "route": "core",
+      "status": "AUTHOR_APPROVED_SOURCE"
+    },
+    {
+      "position": 15,
+      "id": "T04-S04",
+      "title": "Истрадефиллин: конкурирующие гипотезы и перенос",
+      "type": "open",
+      "file": "core/15-T04-S04.md",
+      "minutes": 5,
+      "assets": [
+        "assets/T04-independent-transfer.csv",
+        "assets/T04-solubility.html"
+      ],
+      "route": "core",
+      "status": "AUTHOR_APPROVED_SOURCE"
     }
   ],
   "platform_map_planned": [
@@ -237,7 +291,7 @@
   "simulators_planned": 6,
   "narrative": "B+C",
   "summative_rubric": "0–9",
-  "decision": "Architecture and T01 explicitly approved by author in dialogue; V02 balance is a component, not a seventh simulator. T02 author approved 2026-12-13; four core steps, one extended, combined simulator components; time estimates unvalidated. T03 approved 2026-12-13; four core steps and one extended; one HTML with four modes.",
+  "decision": "Architecture and T01 explicitly approved by author in dialogue; V02 balance is a component, not a seventh simulator. T02 author approved 2026-12-13; four core steps, one extended, combined simulator components; time estimates unvalidated. T03 approved 2026-12-13; four core steps and one extended; one HTML with four modes. T04 approved 2026-12-13; four core, one extended, one simulator with three modes.",
   "extended_steps": [
     {
       "id": "T02-E01",
@@ -248,6 +302,12 @@
     {
       "id": "T03-E01",
       "file": "extended/T03-E01.md",
+      "route": "extended",
+      "status": "AUTHOR_APPROVED_SOURCE"
+    },
+    {
+      "id": "T04-E01",
+      "file": "extended/T04-E01.md",
       "route": "extended",
       "status": "AUTHOR_APPROVED_SOURCE"
     }
