@@ -1,0 +1,12 @@
+{
+  "status": "OPEN",
+  "source_status": "AUTHOR_APPROVED_SOURCE",
+  "validation_status": "VALIDATION_PENDING",
+  "local_execution": "NOT_RUN",
+  "browser": "NOT_RUN",
+  "notebooks": "NOT_RUN",
+  "scientific_review": "NOT_RUN",
+  "stepik": "NOT_RUN",
+  "prior_head": "e9c6e55da3819282afe7117a393708457e250511",
+  "acceptance_file": "VALIDATION_PENDING.md"
+}

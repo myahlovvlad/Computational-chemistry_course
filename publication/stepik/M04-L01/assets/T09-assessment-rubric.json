@@ -1,0 +1,69 @@
+{
+  "max": 9,
+  "axes": [
+    {
+      "title": "Физико-химическое мышление",
+      "levels": [
+        {
+          "score": 0,
+          "description": "Нет модели"
+        },
+        {
+          "score": 1,
+          "description": "С существенной помощью"
+        },
+        {
+          "score": 2,
+          "description": "Самостоятельная корректная модель"
+        },
+        {
+          "score": 3,
+          "description": "Конкурирующие механизмы и ограничения"
+        }
+      ]
+    },
+    {
+      "title": "Вычислительное исследование",
+      "levels": [
+        {
+          "score": 0,
+          "description": "Нет расчёта"
+        },
+        {
+          "score": 1,
+          "description": "По шаблону"
+        },
+        {
+          "score": 2,
+          "description": "Самостоятельная реализация"
+        },
+        {
+          "score": 3,
+          "description": "Неопределённость, идентифицируемость, прогноз"
+        }
+      ]
+    },
+    {
+      "title": "Независимый перенос",
+      "levels": [
+        {
+          "score": 0,
+          "description": "Нет вывода"
+        },
+        {
+          "score": 1,
+          "description": "Частичное решение"
+        },
+        {
+          "score": 2,
+          "description": "Обоснованный вывод"
+        },
+        {
+          "score": 3,
+          "description": "Фальсификация и научная критика"
+        }
+      ]
+    }
+  ],
+  "aggregation": "one lesson rubric; no additive block scores"
+}

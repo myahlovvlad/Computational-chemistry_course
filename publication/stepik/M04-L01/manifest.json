@@ -5,9 +5,9 @@
   "publication_status": "IN_DEVELOPMENT",
   "adapter_status": "MANUAL_MAP_PLANNED_LIVE_NOT_RUN",
   "step_count": 37,
-  "ready_step_count": 27,
+  "ready_step_count": 37,
   "extended_count": 8,
-  "extended_ready_count": 6,
+  "extended_ready_count": 8,
   "minutes": 195,
   "blocks": [
     {
@@ -56,13 +56,15 @@
       "id": "T08",
       "step_count": 6,
       "minutes": 40,
-      "status": "PLANNED"
+      "status": "AUTHOR_APPROVED_SOURCE",
+      "validation_status": "VALIDATION_PENDING"
     },
     {
       "id": "T09",
       "step_count": 4,
       "minutes": 25,
-      "status": "PLANNED"
+      "status": "AUTHOR_APPROVED_SOURCE",
+      "validation_status": "VALIDATION_PENDING"
     }
   ],
   "steps": [
@@ -452,6 +454,159 @@
       ],
       "route": "core",
       "status": "AUTHOR_APPROVED_SOURCE"
+    },
+    {
+      "position": 28,
+      "id": "T08-S01",
+      "title": "Дело о противоречивой растворимости",
+      "type": "open",
+      "file": "core/28-T08-S01.md",
+      "minutes": 5,
+      "assets": [
+        "assets/T08-istradefylline-dossier.json"
+      ],
+      "route": "core",
+      "status": "AUTHOR_APPROVED_SOURCE",
+      "validation_status": "VALIDATION_PENDING"
+    },
+    {
+      "position": 29,
+      "id": "T08-S02",
+      "title": "Что именно пошло не так?",
+      "type": "open",
+      "file": "core/29-T08-S02.md",
+      "minutes": 6,
+      "assets": [
+        "assets/T08-laboratory-conflict.csv"
+      ],
+      "route": "core",
+      "status": "AUTHOR_APPROVED_SOURCE",
+      "validation_status": "VALIDATION_PENDING"
+    },
+    {
+      "position": 30,
+      "id": "T08-S03",
+      "title": "Исследование с ограниченными ресурсами",
+      "type": "open",
+      "file": "core/30-T08-S03.md",
+      "minutes": 8,
+      "assets": [
+        "assets/T08-research-laboratory.html",
+        "assets/T08-experiment-catalog.json",
+        "assets/T08-research-graph.svg",
+        "assets/T08-evidence-schema.json"
+      ],
+      "route": "core",
+      "status": "AUTHOR_APPROVED_SOURCE",
+      "validation_status": "VALIDATION_PENDING"
+    },
+    {
+      "position": 31,
+      "id": "T08-S04",
+      "title": "От свидетельств к измерительной модели",
+      "type": "open",
+      "file": "core/31-T08-S04.md",
+      "minutes": 8,
+      "assets": [
+        "assets/T08-measurement-budget.csv",
+        "assets/T08_experiment.ipynb"
+      ],
+      "route": "core",
+      "status": "AUTHOR_APPROVED_SOURCE",
+      "validation_status": "VALIDATION_PENDING"
+    },
+    {
+      "position": 32,
+      "id": "T08-S05",
+      "title": "Вычислительное расследование",
+      "type": "open",
+      "file": "core/32-T08-S05.md",
+      "minutes": 8,
+      "assets": [
+        "assets/T08_sabotaged.ipynb",
+        "assets/T08_research.py"
+      ],
+      "route": "core",
+      "status": "AUTHOR_APPROVED_SOURCE",
+      "validation_status": "VALIDATION_PENDING"
+    },
+    {
+      "position": 33,
+      "id": "T08-S06",
+      "title": "Научная рецензия и независимый перенос",
+      "type": "open",
+      "file": "core/33-T08-S06.md",
+      "minutes": 5,
+      "assets": [
+        "assets/T08-atorvastatin-transfer.csv",
+        "assets/T08-research-report-template.md"
+      ],
+      "route": "core",
+      "status": "AUTHOR_APPROVED_SOURCE",
+      "validation_status": "VALIDATION_PENDING"
+    },
+    {
+      "position": 34,
+      "id": "T09-S01",
+      "title": "От отдельных формул к системе научного мышления",
+      "type": "open",
+      "file": "core/34-T09-S01.md",
+      "minutes": 5,
+      "assets": [
+        "assets/T09-abstraction-map.svg"
+      ],
+      "route": "core",
+      "status": "AUTHOR_APPROVED_SOURCE",
+      "validation_status": "VALIDATION_PENDING"
+    },
+    {
+      "position": 35,
+      "id": "T09-S02",
+      "title": "Независимая комплексная обратная задача",
+      "type": "open",
+      "file": "core/35-T09-S02.md",
+      "minutes": 7,
+      "assets": [
+        "assets/T09-naproxen-raw-data.csv",
+        "assets/T09-naproxen-calibration.csv",
+        "assets/T09-assessment-laboratory.html",
+        "assets/T09_student.ipynb"
+      ],
+      "route": "core",
+      "status": "AUTHOR_APPROVED_SOURCE",
+      "validation_status": "VALIDATION_PENDING"
+    },
+    {
+      "position": 36,
+      "id": "T09-S03",
+      "title": "Научная экспертиза неизвестной системы",
+      "type": "open",
+      "file": "core/36-T09-S03.md",
+      "minutes": 8,
+      "assets": [
+        "assets/T09-ciprofloxacin-data.csv",
+        "assets/T09_assessment.py",
+        "assets/T09-assessment-laboratory.html"
+      ],
+      "route": "core",
+      "status": "AUTHOR_APPROVED_SOURCE",
+      "validation_status": "VALIDATION_PENDING"
+    },
+    {
+      "position": 37,
+      "id": "T09-S04",
+      "title": "Защита результата, оценивание и рефлексия",
+      "type": "open",
+      "file": "core/37-T09-S04.md",
+      "minutes": 5,
+      "assets": [
+        "assets/T09-assessment-rubric.json",
+        "assets/T09-report-template.md",
+        "assets/T09-reflection-template.md"
+      ],
+      "route": "core",
+      "status": "AUTHOR_APPROVED_SOURCE",
+      "validation_status": "VALIDATION_PENDING"
     }
   ],
   "platform_map_planned": [
@@ -463,7 +618,7 @@
   "simulators_planned": 6,
   "narrative": "B+C",
   "summative_rubric": "0–9",
-  "decision": "Architecture and T01 explicitly approved by author in dialogue; V02 balance is a component, not a seventh simulator. T02 author approved 2026-12-13; four core steps, one extended, combined simulator components; time estimates unvalidated. T03 approved 2026-12-13; four core steps and one extended; one HTML with four modes. T04 approved 2026-12-13; four core, one extended, one simulator with three modes. T05 approved 2026-12-13; four core, one extended, one simulator with five modes. T06 approved 2026-12-13; four core, one extended, one HTML with six modes. T07 approved 2026-12-13; four core, one extended, one HTML with eight modes; browser and notebook acceptance pending.",
+  "decision": "Architecture and T01 explicitly approved by author in dialogue; V02 balance is a component, not a seventh simulator. T02 author approved 2026-12-13; four core steps, one extended, combined simulator components; time estimates unvalidated. T03 approved 2026-12-13; four core steps and one extended; one HTML with four modes. T04 approved 2026-12-13; four core, one extended, one simulator with three modes. T05 approved 2026-12-13; four core, one extended, one simulator with five modes. T06 approved 2026-12-13; four core, one extended, one HTML with six modes. T07 approved 2026-12-13; four core, one extended, one HTML with eight modes; browser and notebook acceptance pending. T08/T09 author approved 2026-12-13; source packages created, local acceptance deferred; ready counts denote source availability, not release readiness.",
   "extended_steps": [
     {
       "id": "T02-E01",
@@ -500,6 +655,20 @@
       "file": "extended/T07-E01.md",
       "route": "extended",
       "status": "AUTHOR_APPROVED_SOURCE"
+    },
+    {
+      "id": "T08-E01",
+      "file": "extended/T08-E01.md",
+      "route": "extended",
+      "status": "AUTHOR_APPROVED_SOURCE",
+      "validation_status": "VALIDATION_PENDING"
+    },
+    {
+      "id": "T09-E01",
+      "file": "extended/T09-E01.md",
+      "route": "extended",
+      "status": "AUTHOR_APPROVED_SOURCE",
+      "validation_status": "VALIDATION_PENDING"
     }
   ]
 }

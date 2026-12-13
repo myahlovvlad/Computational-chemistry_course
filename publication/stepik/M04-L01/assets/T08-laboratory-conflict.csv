@@ -1,0 +1,4 @@
+lab,pH,T_C,time_h,separation,method,C_ug_mL,initial_phase,provenance
+A,6.8,25,24,filter_A,UV,0.160,I,synthetic
+B,6.8,25,1,centrifuge,UV,0.450,III,synthetic
+C,6.8,25,24,filter_B,HPLC,0.250,I,synthetic

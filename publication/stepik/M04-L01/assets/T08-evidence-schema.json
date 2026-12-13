@@ -1,0 +1,27 @@
+{
+  "type": "object",
+  "required": [
+    "id",
+    "cost",
+    "result",
+    "provenance"
+  ],
+  "properties": {
+    "id": {
+      "type": "string"
+    },
+    "cost": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "result": {
+      "type": "string"
+    },
+    "provenance": {
+      "enum": [
+        "synthetic",
+        "published"
+      ]
+    }
+  }
+}

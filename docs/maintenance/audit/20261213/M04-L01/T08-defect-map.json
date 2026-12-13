@@ -1,0 +1,37 @@
+[
+  {
+    "id": "A",
+    "defect": "wrong conversion factor",
+    "red_green": "PENDING"
+  },
+  {
+    "id": "B",
+    "defect": "multiply instead of divide recovery",
+    "red_green": "PENDING"
+  },
+  {
+    "id": "C",
+    "defect": "acid sign in base model",
+    "red_green": "PENDING"
+  },
+  {
+    "id": "D",
+    "defect": "ignored covariance",
+    "red_green": "PENDING"
+  },
+  {
+    "id": "E",
+    "defect": "data leakage",
+    "red_green": "PENDING"
+  },
+  {
+    "id": "F",
+    "defect": "release percent treated as activity",
+    "red_green": "PENDING"
+  },
+  {
+    "id": "G",
+    "defect": "stock violation",
+    "red_green": "PENDING"
+  }
+]

@@ -1,0 +1,29 @@
+{
+  "compound": "istradefylline",
+  "formula": "C20H24N4O4",
+  "molar_mass_g_mol": 384.43,
+  "source": "https://doi.org/10.3390/cryst12070917",
+  "table": 2,
+  "temperature_K": 293.15,
+  "provenance": "published_transcription_recheck_pending",
+  "pH": [
+    1,
+    2,
+    3,
+    4,
+    7,
+    8,
+    10,
+    12
+  ],
+  "S_ug_mL": [
+    0.41,
+    0.39,
+    0.32,
+    0.31,
+    0.27,
+    0.18,
+    0.11,
+    0.1
+  ]
+}
