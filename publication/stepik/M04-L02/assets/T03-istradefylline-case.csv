@@ -1,0 +1,3 @@
+case,medium,solvation_kJ_mol,sublimation_kJ_mol,provenance
+neutral_analogue,A,-35,70,synthetic_not_drug_parameters
+neutral_analogue,B,-40,70,synthetic_not_drug_parameters

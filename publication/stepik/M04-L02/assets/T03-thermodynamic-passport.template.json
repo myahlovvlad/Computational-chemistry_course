@@ -1,0 +1,16 @@
+{
+  "compound": null,
+  "chemical_form": null,
+  "temperature_K": null,
+  "gas_standard": null,
+  "solution_standard": null,
+  "charge_convention": null,
+  "solid_phase": null,
+  "ensemble": null,
+  "method": null,
+  "deltaG_solv_kJ_mol": null,
+  "uncertainty_kJ_mol": null,
+  "source": null,
+  "assumptions": [],
+  "missing_information": []
+}

@@ -1,0 +1,4 @@
+form,solv_A_kJ_mol,solv_B_kJ_mol,provenance
+neutral_acid,-32,-40,synthetic
+anion,-280,-250,synthetic_convention_dependent
+lactone,-25,-37,synthetic

@@ -1,0 +1,27 @@
+{
+  "status": "ANALYTICAL_REFERENCE_NOT_EXECUTED",
+  "T": 298.15,
+  "ensemble": {
+    "pB": 0.5709205150915793
+  },
+  "gibbs": 4.815,
+  "transfer": [
+    {
+      "g": -5,
+      "logK": 0.8759621016523119
+    },
+    {
+      "g": -8,
+      "logK": 1.401539362643699
+    },
+    {
+      "g": 30,
+      "logK": -5.255772609913872
+    },
+    {
+      "g": -12,
+      "logK": 2.1023090439655485
+    }
+  ],
+  "warning": "Single-ion results formal and convention dependent"
+}

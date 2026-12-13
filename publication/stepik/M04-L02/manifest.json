@@ -6,9 +6,9 @@
   "adapter_status": "MANUAL_MAP_PLANNED_LIVE_NOT_RUN",
   "minutes": 240,
   "step_count": null,
-  "ready_step_count": 8,
+  "ready_step_count": 13,
   "extended_count": null,
-  "extended_ready_count": 2,
+  "extended_ready_count": 3,
   "blocks": [
     {
       "id": "T01",
@@ -30,9 +30,9 @@
       "id": "T03",
       "title": "Термодинамика сольватации",
       "minutes": 25,
-      "step_count": null,
-      "status": "PLANNED",
-      "validation_status": "NOT_AUTHORED"
+      "step_count": 5,
+      "status": "AUTHOR_APPROVED_SOURCE",
+      "validation_status": "VALIDATION_PENDING"
     },
     {
       "id": "T04",
@@ -216,6 +216,84 @@
       "route": "core",
       "status": "AUTHOR_APPROVED_SOURCE",
       "validation_status": "VALIDATION_PENDING"
+    },
+    {
+      "position": 9,
+      "id": "T03-S01",
+      "title": "От одной конфигурации к статистическому ансамблю",
+      "type": "text",
+      "file": "core/09-T03-S01.md",
+      "minutes": 5,
+      "assets": [
+        "assets/T03-statistical-ensemble.svg",
+        "assets/T01-medium.html",
+        "assets/T03-synthetic-ensemble.csv"
+      ],
+      "route": "core",
+      "status": "AUTHOR_APPROVED_SOURCE",
+      "validation_status": "VALIDATION_PENDING"
+    },
+    {
+      "position": 10,
+      "id": "T03-S02",
+      "title": "Энтальпия, энтропия и свободная энергия",
+      "type": "text",
+      "file": "core/10-T03-S02.md",
+      "minutes": 5,
+      "assets": [
+        "assets/T01-medium.html"
+      ],
+      "route": "core",
+      "status": "AUTHOR_APPROVED_SOURCE",
+      "validation_status": "VALIDATION_PENDING"
+    },
+    {
+      "position": 11,
+      "id": "T03-S03",
+      "title": "Термодинамические циклы сольватации и растворения",
+      "type": "text",
+      "file": "core/11-T03-S03.md",
+      "minutes": 5,
+      "assets": [
+        "assets/T03-thermodynamic-cycle.svg",
+        "assets/T01-medium.html"
+      ],
+      "route": "core",
+      "status": "AUTHOR_APPROVED_SOURCE",
+      "validation_status": "VALIDATION_PENDING"
+    },
+    {
+      "position": 12,
+      "id": "T03-S04",
+      "title": "Электростатическая модель Борна",
+      "type": "text",
+      "file": "core/12-T03-S04.md",
+      "minutes": 5,
+      "assets": [
+        "assets/T03_solvation.py",
+        "assets/T01-medium.html"
+      ],
+      "route": "core",
+      "status": "AUTHOR_APPROVED_SOURCE",
+      "validation_status": "VALIDATION_PENDING"
+    },
+    {
+      "position": 13,
+      "id": "T03-S05",
+      "title": "Перенос между растворителями и независимое исследование",
+      "type": "open",
+      "file": "core/13-T03-S05.md",
+      "minutes": 5,
+      "assets": [
+        "assets/T03_experiment.ipynb",
+        "assets/T03-istradefylline-case.csv",
+        "assets/T03-atorvastatin-transfer.csv",
+        "assets/T03-thermodynamic-passport.template.json",
+        "assets/T03-thermodynamic-passport.schema.json"
+      ],
+      "route": "core",
+      "status": "AUTHOR_APPROVED_SOURCE",
+      "validation_status": "VALIDATION_PENDING"
     }
   ],
   "extended_steps": [
@@ -232,6 +310,13 @@
       "route": "extended",
       "status": "AUTHOR_APPROVED_SOURCE",
       "validation_status": "VALIDATION_PENDING"
+    },
+    {
+      "id": "T03-E01",
+      "file": "extended/T03-E01.md",
+      "route": "extended",
+      "status": "AUTHOR_APPROVED_SOURCE",
+      "validation_status": "VALIDATION_PENDING"
     }
   ],
   "simulators_planned": 6,
@@ -239,7 +324,7 @@
     {
       "id": "V01",
       "file": "assets/T01-medium.html",
-      "modes": 4,
+      "modes": 10,
       "status": "VALIDATION_PENDING"
     },
     {
@@ -251,5 +336,5 @@
   ],
   "narrative": "B+C",
   "summative_rubric": "0–9 proposed; no additive block scores",
-  "decision": "Ten blocks and six simulators approved by author 2026-12-13; T01 four core plus one extended approved; remaining step counts not yet determined. T02 approved; four core plus one extended, V02 six modes; RDKit structure linkage and execution pending."
+  "decision": "Ten blocks and six simulators approved by author 2026-12-13; T01 four core plus one extended approved; remaining step counts not yet determined. T02 approved; four core plus one extended, V02 six modes; RDKit structure linkage and execution pending. T03 approved; five core plus one extended; V01 extended in place, ten modes, runtime pending."
 }

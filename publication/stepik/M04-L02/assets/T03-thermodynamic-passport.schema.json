@@ -1,0 +1,107 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+    "compound",
+    "chemical_form",
+    "temperature_K",
+    "gas_standard",
+    "solution_standard",
+    "charge_convention",
+    "solid_phase",
+    "ensemble",
+    "method",
+    "deltaG_solv_kJ_mol",
+    "uncertainty_kJ_mol",
+    "source",
+    "assumptions",
+    "missing_information"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "compound": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "chemical_form": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "temperature_K": {
+      "type": [
+        "number",
+        "null"
+      ]
+    },
+    "gas_standard": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "solution_standard": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "charge_convention": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "solid_phase": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "ensemble": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "method": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "deltaG_solv_kJ_mol": {
+      "type": [
+        "number",
+        "null"
+      ]
+    },
+    "uncertainty_kJ_mol": {
+      "type": [
+        "number",
+        "null"
+      ]
+    },
+    "source": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "assumptions": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "missing_information": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  }
+}
