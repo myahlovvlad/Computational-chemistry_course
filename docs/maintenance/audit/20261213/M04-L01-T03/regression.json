@@ -1,0 +1,18 @@
+{
+  "status": "PYTEST_MODEL_PASS",
+  "tests": 146,
+  "failed": 0,
+  "python": "3.13.5",
+  "numpy": "2.3.5",
+  "pytest": "9.0.2",
+  "duration_seconds": 0.16,
+  "source_blob_expected": {
+    "T02": "0359b4d7fde7e3958ccd0ac78684ee5899d711a2",
+    "T03": "5715f8e4427fb101c04fb10bb9b8ba9d75c7b30c",
+    "tests": "102f99f8e2302d39d95ac0bba95030814169af8c"
+  },
+  "limitations": [
+    "Local Python model tests only; notebook execution and browser E2E NOT_RUN",
+    "Full repository regression, Stepik live, independent review and learner pilot NOT_RUN"
+  ]
+}

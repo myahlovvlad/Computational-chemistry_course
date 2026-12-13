@@ -1,0 +1,30 @@
+{
+  "diagnostic": [
+    "A−",
+    "BH+",
+    "нет"
+  ],
+  "energy": {
+    "Ka_ratio": 1000,
+    "delta_kJ_mol": 17.12
+  },
+  "practice": {
+    "acid_max_pH": 3.345757490560675,
+    "base_min_pH": 9.154242509439324
+  },
+  "transfer": {
+    "kind": "base within assumed two-form model",
+    "pKa": 6,
+    "charged_at_7_4": 0.03828650388225474,
+    "structure": "not identifiable"
+  },
+  "control": [
+    "1000",
+    "equal",
+    "9.09%",
+    "pH,pKa,C",
+    "fraction unchanged",
+    "different extinction coefficients"
+  ],
+  "warning": "Public repository: instructor key is not confidential."
+}

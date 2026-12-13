@@ -5,9 +5,9 @@
   "publication_status": "IN_DEVELOPMENT",
   "adapter_status": "MANUAL_MAP_PLANNED_LIVE_NOT_RUN",
   "step_count": 37,
-  "ready_step_count": 7,
+  "ready_step_count": 11,
   "extended_count": 8,
-  "extended_ready_count": 1,
+  "extended_ready_count": 2,
   "minutes": 195,
   "blocks": [
     {
@@ -26,7 +26,7 @@
       "id": "T03",
       "step_count": 4,
       "minutes": 20,
-      "status": "PLANNED"
+      "status": "AUTHOR_APPROVED_SOURCE"
     },
     {
       "id": "T04",
@@ -171,6 +171,61 @@
       ],
       "route": "core",
       "status": "AUTHOR_APPROVED_SOURCE"
+    },
+    {
+      "position": 8,
+      "id": "T03-S01",
+      "title": "Что происходит с молекулой при изменении pH?",
+      "type": "open",
+      "file": "core/08-T03-S01.md",
+      "minutes": 4,
+      "assets": [
+        "assets/T03-speciation.svg"
+      ],
+      "route": "core",
+      "status": "AUTHOR_APPROVED_SOURCE"
+    },
+    {
+      "position": 9,
+      "id": "T03-S02",
+      "title": "Физический смысл констант",
+      "type": "text",
+      "file": "core/09-T03-S02.md",
+      "minutes": 5,
+      "assets": [
+        "assets/T03-speciation.html"
+      ],
+      "route": "core",
+      "status": "AUTHOR_APPROVED_SOURCE"
+    },
+    {
+      "position": 10,
+      "id": "T03-S03",
+      "title": "От закона действующих масс к вычислительной модели",
+      "type": "text",
+      "file": "core/10-T03-S03.md",
+      "minutes": 6,
+      "assets": [
+        "assets/T03_speciation.py",
+        "assets/T03_experiment.ipynb",
+        "assets/T03-speciation.html"
+      ],
+      "route": "core",
+      "status": "AUTHOR_APPROVED_SOURCE"
+    },
+    {
+      "position": 11,
+      "id": "T03-S04",
+      "title": "Исследовательский практикум и независимый перенос",
+      "type": "open",
+      "file": "core/11-T03-S04.md",
+      "minutes": 5,
+      "assets": [
+        "assets/T03-research-data.csv",
+        "assets/T03-speciation.html"
+      ],
+      "route": "core",
+      "status": "AUTHOR_APPROVED_SOURCE"
     }
   ],
   "platform_map_planned": [
@@ -182,11 +237,17 @@
   "simulators_planned": 6,
   "narrative": "B+C",
   "summative_rubric": "0–9",
-  "decision": "Architecture and T01 explicitly approved by author in dialogue; V02 balance is a component, not a seventh simulator. T02 author approved 2026-12-13; four core steps, one extended, combined simulator components; time estimates unvalidated.",
+  "decision": "Architecture and T01 explicitly approved by author in dialogue; V02 balance is a component, not a seventh simulator. T02 author approved 2026-12-13; four core steps, one extended, combined simulator components; time estimates unvalidated. T03 approved 2026-12-13; four core steps and one extended; one HTML with four modes.",
   "extended_steps": [
     {
       "id": "T02-E01",
       "file": "extended/T02-E01.md",
+      "route": "extended",
+      "status": "AUTHOR_APPROVED_SOURCE"
+    },
+    {
+      "id": "T03-E01",
+      "file": "extended/T03-E01.md",
       "route": "extended",
       "status": "AUTHOR_APPROVED_SOURCE"
     }

@@ -1,15 +1,11 @@
 {
-  "status": "REFERENCE_ARITHMETIC_AND_MANIFEST_PASS",
-  "checks": 192,
-  "architecture": "PASS",
-  "asset_references": "PASS",
+  "status": "PYTEST_MODEL_PASS_AND_REFERENCE_ARITHMETIC_PASS",
+  "reference_js_checks": 192,
+  "python_tests": 123,
+  "previous_claim_672": "RETRACTED_UNVERIFIED",
+  "source_blob": "0359b4d7fde7e3958ccd0ac78684ee5899d711a2",
+  "evidence": "docs/maintenance/audit/20261213/M04-L01-T03/pytest.log",
   "limitations": [
-    "Python model checked in local interpreter; full plotting example and browser E2E NOT_RUN",
-    "Full repository regression, Stepik live, independent review and pilot NOT_RUN"
-  ],
-  "python_local_copy": {
-    "status": "PASS",
-    "checks": 672,
-    "scope": "Identical model source recreated in local Python; sign, monotonicity, mass balance, asymptote, invalid inputs"
-  }
+    "Browser E2E, full repository regression and Stepik live NOT_RUN"
+  ]
 }
