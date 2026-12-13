@@ -4,7 +4,12 @@
   "architecture": "PASS",
   "asset_references": "PASS",
   "limitations": [
-    "JS reference arithmetic only; Python interpreter and HTML browser not executed",
+    "Python model checked in local interpreter; full plotting example and browser E2E NOT_RUN",
     "Full repository regression, Stepik live, independent review and pilot NOT_RUN"
-  ]
+  ],
+  "python_local_copy": {
+    "status": "PASS",
+    "checks": 672,
+    "scope": "Identical model source recreated in local Python; sign, monotonicity, mass balance, asymptote, invalid inputs"
+  }
 }
