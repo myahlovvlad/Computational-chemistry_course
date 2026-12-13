@@ -1,0 +1,31 @@
+{
+  "diagnostic": [
+    false,
+    false,
+    "PXRD",
+    false
+  ],
+  "guided": {
+    "Seq": 20,
+    "C0": 100,
+    "k": 0.15,
+    "lag": 8,
+    "RMSE": 0,
+    "condition": 297.31411376371597
+  },
+  "transfer": {
+    "delta_mu_kJ": 4.441694731517669,
+    "pHmax": 7.896910013008056,
+    "Smax_umol_L": 45,
+    "Seq": 25,
+    "C0": 150,
+    "k": 0.08,
+    "lag": 5,
+    "RMSE": 2.808666774861361e-15,
+    "half_time": 8.664339756999317,
+    "precipitated_umol": 21.616617919084682,
+    "condition": 1502.1094756315263
+  },
+  "source": "https://doi.org/10.3390/cryst12070917 §3.6–3.7",
+  "warning": "Public repository; keys not confidential."
+}
