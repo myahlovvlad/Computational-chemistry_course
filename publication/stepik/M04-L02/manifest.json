@@ -1,0 +1,180 @@
+{
+  "schema": "stepik-manual-publication-v1",
+  "lesson_id": "M04-L02",
+  "title": "Среда и растворитель",
+  "publication_status": "IN_DEVELOPMENT",
+  "adapter_status": "MANUAL_MAP_PLANNED_LIVE_NOT_RUN",
+  "minutes": 240,
+  "step_count": null,
+  "ready_step_count": 4,
+  "extended_count": null,
+  "extended_ready_count": 1,
+  "blocks": [
+    {
+      "id": "T01",
+      "title": "Растворитель как физико-химическая система",
+      "minutes": 15,
+      "step_count": 4,
+      "status": "AUTHOR_APPROVED_SOURCE",
+      "validation_status": "VALIDATION_PENDING"
+    },
+    {
+      "id": "T02",
+      "title": "Межмолекулярные взаимодействия",
+      "minutes": 20,
+      "step_count": null,
+      "status": "PLANNED",
+      "validation_status": "NOT_AUTHORED"
+    },
+    {
+      "id": "T03",
+      "title": "Термодинамика сольватации",
+      "minutes": 25,
+      "step_count": null,
+      "status": "PLANNED",
+      "validation_status": "NOT_AUTHORED"
+    },
+    {
+      "id": "T04",
+      "title": "Полярность, диэлектрические свойства и шкалы растворителей",
+      "minutes": 20,
+      "step_count": null,
+      "status": "PLANNED",
+      "validation_status": "NOT_AUTHORED"
+    },
+    {
+      "id": "T05",
+      "title": "Активность, неидеальность и коэффициенты активности",
+      "minutes": 25,
+      "step_count": null,
+      "status": "PLANNED",
+      "validation_status": "NOT_AUTHORED"
+    },
+    {
+      "id": "T06",
+      "title": "Параметры растворимости Гильдебранда и Хансена",
+      "minutes": 25,
+      "step_count": null,
+      "status": "PLANNED",
+      "validation_status": "NOT_AUTHORED"
+    },
+    {
+      "id": "T07",
+      "title": "Смешанные растворители, косольвентность и комплексообразование",
+      "minutes": 30,
+      "step_count": null,
+      "status": "PLANNED",
+      "validation_status": "NOT_AUTHORED"
+    },
+    {
+      "id": "T08",
+      "title": "Вычислительные модели растворителя",
+      "minutes": 25,
+      "step_count": null,
+      "status": "PLANNED",
+      "validation_status": "NOT_AUTHORED"
+    },
+    {
+      "id": "T09",
+      "title": "Научный детектив: выбор экспериментальной среды",
+      "minutes": 35,
+      "step_count": null,
+      "status": "PLANNED",
+      "validation_status": "NOT_AUTHORED"
+    },
+    {
+      "id": "T10",
+      "title": "Независимый перенос и итоговое оценивание",
+      "minutes": 20,
+      "step_count": null,
+      "status": "PLANNED",
+      "validation_status": "NOT_AUTHORED"
+    }
+  ],
+  "steps": [
+    {
+      "position": 1,
+      "id": "T01-S01",
+      "title": "Что на самом деле окружает растворённую молекулу?",
+      "type": "open",
+      "file": "core/01-T01-S01.md",
+      "minutes": 3,
+      "assets": [
+        "assets/T01-solvation.svg",
+        "assets/T01-medium.html"
+      ],
+      "route": "core",
+      "status": "AUTHOR_APPROVED_SOURCE",
+      "validation_status": "VALIDATION_PENDING"
+    },
+    {
+      "position": 2,
+      "id": "T01-S02",
+      "title": "Концентрационные шкалы и материальное описание среды",
+      "type": "text",
+      "file": "core/02-T01-S02.md",
+      "minutes": 4,
+      "assets": [
+        "assets/T01_medium.py",
+        "assets/T01-solvent-properties.csv",
+        "assets/T01-medium.html"
+      ],
+      "route": "core",
+      "status": "AUTHOR_APPROVED_SOURCE",
+      "validation_status": "VALIDATION_PENDING"
+    },
+    {
+      "position": 3,
+      "id": "T01-S03",
+      "title": "Химический потенциал и физический смысл сольватации",
+      "type": "text",
+      "file": "core/03-T01-S03.md",
+      "minutes": 4,
+      "assets": [
+        "assets/T01_experiment.ipynb",
+        "assets/T01-medium.html"
+      ],
+      "route": "core",
+      "status": "AUTHOR_APPROVED_SOURCE",
+      "validation_status": "VALIDATION_PENDING"
+    },
+    {
+      "position": 4,
+      "id": "T01-S04",
+      "title": "Исследовательский практикум и независимый перенос",
+      "type": "open",
+      "file": "core/04-T01-S04.md",
+      "minutes": 4,
+      "assets": [
+        "assets/T01-istradefylline-case.csv",
+        "assets/T01-atorvastatin-transfer.csv",
+        "assets/T01-medium-passport.template.json",
+        "assets/T01-medium-passport.schema.json"
+      ],
+      "route": "core",
+      "status": "AUTHOR_APPROVED_SOURCE",
+      "validation_status": "VALIDATION_PENDING"
+    }
+  ],
+  "extended_steps": [
+    {
+      "id": "T01-E01",
+      "file": "extended/T01-E01.md",
+      "route": "extended",
+      "status": "AUTHOR_APPROVED_SOURCE",
+      "validation_status": "VALIDATION_PENDING"
+    }
+  ],
+  "simulators_planned": 6,
+  "simulators": [
+    {
+      "id": "V01",
+      "file": "assets/T01-medium.html",
+      "modes": 4,
+      "status": "VALIDATION_PENDING"
+    }
+  ],
+  "narrative": "B+C",
+  "summative_rubric": "0–9 proposed; no additive block scores",
+  "decision": "Ten blocks and six simulators approved by author 2026-12-13; T01 four core plus one extended approved; remaining step counts not yet determined."
+}

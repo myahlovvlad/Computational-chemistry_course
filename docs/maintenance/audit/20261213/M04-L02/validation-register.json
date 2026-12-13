@@ -1,0 +1,15 @@
+{
+  "lesson": "M04-L02",
+  "status": "OPEN",
+  "blocks": {
+    "T01": {
+      "source": "AUTHOR_APPROVED_SOURCE",
+      "pytest": "NOT_RUN",
+      "notebook": "NOT_RUN",
+      "browser": "NOT_RUN",
+      "science": "NOT_RUN",
+      "stepik": "NOT_RUN"
+    }
+  },
+  "previous_lesson_register": "docs/maintenance/audit/20261213/M04-L01/VALIDATION_PENDING.md"
+}

@@ -1,0 +1,26 @@
+{
+  "status": "ANALYTICAL_REFERENCE_NOT_EXECUTED",
+  "istradefylline": {
+    "c_mol_L": 7.02338527170096e-7,
+    "assumed_density_kg_L": 1,
+    "temperature_K": 293.15
+  },
+  "atorvastatin": [
+    {
+      "mw": 558.64,
+      "nu": 1,
+      "eq_umol_L": 179.00615781182873
+    },
+    {
+      "mw": 1155.36,
+      "nu": 2,
+      "eq_umol_L": 173.1062179753497
+    },
+    {
+      "mw": 1209.41,
+      "nu": 2,
+      "eq_umol_L": 165.3698911039267
+    }
+  ],
+  "gas_standard_kJ_mol": 7.958500693735022
+}

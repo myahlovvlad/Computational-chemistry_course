@@ -1,0 +1,188 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+    "compound",
+    "medium",
+    "concentration",
+    "thermodynamics",
+    "provenance"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "compound": {
+      "type": "object",
+      "required": [
+        "name",
+        "chemical_form",
+        "molar_mass_g_mol",
+        "equivalents_per_formula_unit"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "name": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "chemical_form": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "molar_mass_g_mol": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "equivalents_per_formula_unit": {
+          "type": [
+            "number",
+            "null"
+          ]
+        }
+      }
+    },
+    "medium": {
+      "type": "object",
+      "required": [
+        "solvent",
+        "composition",
+        "temperature_K",
+        "density_kg_L",
+        "pH"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "solvent": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "composition": {
+          "type": [
+            "object",
+            "string",
+            "null"
+          ]
+        },
+        "temperature_K": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "density_kg_L": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "pH": {
+          "type": [
+            "number",
+            "null"
+          ]
+        }
+      }
+    },
+    "concentration": {
+      "type": "object",
+      "required": [
+        "value",
+        "unit",
+        "basis",
+        "converted_mol_L"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "value": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "unit": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "basis": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "converted_mol_L": {
+          "type": [
+            "number",
+            "null"
+          ]
+        }
+      }
+    },
+    "thermodynamics": {
+      "type": "object",
+      "required": [
+        "standard_state",
+        "activity_coefficient",
+        "assumptions"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "standard_state": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "activity_coefficient": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "assumptions": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "provenance": {
+      "type": "object",
+      "required": [
+        "source",
+        "data_type",
+        "missing_information"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "source": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "data_type": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "missing_information": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  }
+}

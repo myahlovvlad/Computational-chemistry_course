@@ -1,0 +1,31 @@
+{
+  "compound": {
+    "name": null,
+    "chemical_form": null,
+    "molar_mass_g_mol": null,
+    "equivalents_per_formula_unit": null
+  },
+  "medium": {
+    "solvent": null,
+    "composition": null,
+    "temperature_K": null,
+    "density_kg_L": null,
+    "pH": null
+  },
+  "concentration": {
+    "value": null,
+    "unit": null,
+    "basis": null,
+    "converted_mol_L": null
+  },
+  "thermodynamics": {
+    "standard_state": null,
+    "activity_coefficient": null,
+    "assumptions": []
+  },
+  "provenance": {
+    "source": null,
+    "data_type": null,
+    "missing_information": []
+  }
+}
