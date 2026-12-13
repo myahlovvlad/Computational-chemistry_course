@@ -1,0 +1,22 @@
+{
+  "status": "PYTEST_PASS",
+  "total": 213,
+  "new_cases": 33,
+  "failed": 0,
+  "duration_seconds": 0.88,
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "pytest": "9.0.2",
+  "rdkit": "2025.09.4",
+  "git_blobs": {
+    "T02": "0359b4d7fde7e3958ccd0ac78684ee5899d711a2",
+    "T03": "5715f8e4427fb101c04fb10bb9b8ba9d75c7b30c",
+    "T04": "426307e1d8f94cf84175c64be7a8a102aa5735b1",
+    "T05": "9b287fdda74fc2dbf9f4e2e16ceb7ba818e9da13",
+    "T05_tests": "c91b24faa8813acc5c979f19d23dc854621730ac"
+  },
+  "limitations": [
+    "Python model and RDKit tests executed; HTML browser and notebook not executed",
+    "Full course regression, Stepik live, independent review, pilot NOT_RUN"
+  ]
+}

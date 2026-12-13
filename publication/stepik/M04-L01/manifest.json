@@ -5,9 +5,9 @@
   "publication_status": "IN_DEVELOPMENT",
   "adapter_status": "MANUAL_MAP_PLANNED_LIVE_NOT_RUN",
   "step_count": 37,
-  "ready_step_count": 15,
+  "ready_step_count": 19,
   "extended_count": 8,
-  "extended_ready_count": 3,
+  "extended_ready_count": 4,
   "minutes": 195,
   "blocks": [
     {
@@ -38,7 +38,7 @@
       "id": "T05",
       "step_count": 4,
       "minutes": 20,
-      "status": "PLANNED"
+      "status": "AUTHOR_APPROVED_SOURCE"
     },
     {
       "id": "T06",
@@ -280,6 +280,62 @@
       ],
       "route": "core",
       "status": "AUTHOR_APPROVED_SOURCE"
+    },
+    {
+      "position": 16,
+      "id": "T05-S01",
+      "title": "Почему одной молекуле соответствует несколько химических состояний?",
+      "type": "open",
+      "file": "core/16-T05-S01.md",
+      "minutes": 4,
+      "assets": [
+        "assets/T05-microstates.svg"
+      ],
+      "route": "core",
+      "status": "AUTHOR_APPROVED_SOURCE"
+    },
+    {
+      "position": 17,
+      "id": "T05-S02",
+      "title": "Математическая модель многоступенчатого равновесия",
+      "type": "text",
+      "file": "core/17-T05-S02.md",
+      "minutes": 5,
+      "assets": [
+        "assets/T05-polyprotic.html"
+      ],
+      "route": "core",
+      "status": "AUTHOR_APPROVED_SOURCE"
+    },
+    {
+      "position": 18,
+      "id": "T05-S03",
+      "title": "Обобщённая вычислительная модель и обратная задача",
+      "type": "text",
+      "file": "core/18-T05-S03.md",
+      "minutes": 6,
+      "assets": [
+        "assets/T05-polyprotic.html",
+        "assets/T05_polyprotic.py",
+        "assets/T05_experiment.ipynb",
+        "assets/T05-synthetic-data.csv"
+      ],
+      "route": "core",
+      "status": "AUTHOR_APPROVED_SOURCE"
+    },
+    {
+      "position": 19,
+      "id": "T05-S04",
+      "title": "Исследовательский практикум и независимый перенос",
+      "type": "open",
+      "file": "core/19-T05-S04.md",
+      "minutes": 5,
+      "assets": [
+        "assets/T05-independent-transfer.csv",
+        "assets/T05-polyprotic.html"
+      ],
+      "route": "core",
+      "status": "AUTHOR_APPROVED_SOURCE"
     }
   ],
   "platform_map_planned": [
@@ -291,7 +347,7 @@
   "simulators_planned": 6,
   "narrative": "B+C",
   "summative_rubric": "0–9",
-  "decision": "Architecture and T01 explicitly approved by author in dialogue; V02 balance is a component, not a seventh simulator. T02 author approved 2026-12-13; four core steps, one extended, combined simulator components; time estimates unvalidated. T03 approved 2026-12-13; four core steps and one extended; one HTML with four modes. T04 approved 2026-12-13; four core, one extended, one simulator with three modes.",
+  "decision": "Architecture and T01 explicitly approved by author in dialogue; V02 balance is a component, not a seventh simulator. T02 author approved 2026-12-13; four core steps, one extended, combined simulator components; time estimates unvalidated. T03 approved 2026-12-13; four core steps and one extended; one HTML with four modes. T04 approved 2026-12-13; four core, one extended, one simulator with three modes. T05 approved 2026-12-13; four core, one extended, one simulator with five modes.",
   "extended_steps": [
     {
       "id": "T02-E01",
@@ -308,6 +364,12 @@
     {
       "id": "T04-E01",
       "file": "extended/T04-E01.md",
+      "route": "extended",
+      "status": "AUTHOR_APPROVED_SOURCE"
+    },
+    {
+      "id": "T05-E01",
+      "file": "extended/T05-E01.md",
       "route": "extended",
       "status": "AUTHOR_APPROVED_SOURCE"
     }

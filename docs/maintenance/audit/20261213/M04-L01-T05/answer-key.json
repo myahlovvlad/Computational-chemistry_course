@@ -1,0 +1,34 @@
+{
+  "diagnostic": [
+    false,
+    true,
+    false
+  ],
+  "glycine": {
+    "pI": 5.97,
+    "mean_charge_pH6": -0.000032397255186269205
+  },
+  "synthetic": {
+    "pKa1": 3,
+    "pKa2": 9,
+    "S0": 50
+  },
+  "transfer": {
+    "pKa1": 3,
+    "pKa2": 8,
+    "S0": 100,
+    "S_7_4": 125.12284538680136,
+    "charge_7_4": -0.20072180396594094,
+    "Smin": 100.63245553203372,
+    "remaining_umol": 24.84188611699157
+  },
+  "control": [
+    1,
+    true,
+    6,
+    false,
+    "poor identifiability",
+    false
+  ],
+  "warning": "Public repository: not confidential."
+}
