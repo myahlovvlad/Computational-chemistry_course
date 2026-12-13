@@ -1,0 +1,12 @@
+{
+  "total": 279,
+  "new_cases": 28,
+  "failed": 0,
+  "duration_seconds": 1.04,
+  "scope": "Local T02-T07 Python regression",
+  "limitations": [
+    "Browser, notebook and full course not executed",
+    "Monte Carlo D/R correlations unsupported and rejected",
+    "Independent scientific review and Stepik live not run"
+  ]
+}
