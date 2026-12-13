@@ -1,0 +1,17 @@
+{
+  "diagnostic": "B; 250 mg/L",
+  "transfer": [
+    "10 mg",
+    "dynamic exchange",
+    "k and c_s",
+    "positive",
+    "no change in limit"
+  ],
+  "practice": {
+    "A": "approximately 29 mg/L; k near 0.2 min^-1",
+    "B": "approximately 27 mg/L; k near 0.6 min^-1",
+    "note": "synthetic rounded data; hypotheses not proof"
+  },
+  "formative": true,
+  "public_repository_warning": "Do not distribute instructor key as learner material."
+}

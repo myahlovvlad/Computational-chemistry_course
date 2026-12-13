@@ -5,9 +5,9 @@
   "publication_status": "IN_DEVELOPMENT",
   "adapter_status": "MANUAL_MAP_PLANNED_LIVE_NOT_RUN",
   "step_count": 37,
-  "ready_step_count": 3,
+  "ready_step_count": 7,
   "extended_count": 8,
-  "extended_ready_count": 0,
+  "extended_ready_count": 1,
   "minutes": 195,
   "blocks": [
     {
@@ -20,7 +20,7 @@
       "id": "T02",
       "step_count": 4,
       "minutes": 15,
-      "status": "PLANNED"
+      "status": "AUTHOR_APPROVED_SOURCE"
     },
     {
       "id": "T03",
@@ -120,6 +120,57 @@
       "retry": true,
       "route": "core",
       "status": "AUTHOR_APPROVED_SOURCE"
+    },
+    {
+      "position": 4,
+      "id": "T02-S01",
+      "title": "Почему растворение прекращается?",
+      "type": "open",
+      "file": "core/04-T02-S01.md",
+      "minutes": 3,
+      "assets": [],
+      "route": "core",
+      "status": "AUTHOR_APPROVED_SOURCE"
+    },
+    {
+      "position": 5,
+      "id": "T02-S02",
+      "title": "Химический потенциал и фазовое равновесие",
+      "type": "text",
+      "file": "core/05-T02-S02.md",
+      "minutes": 4,
+      "assets": [
+        "assets/T02-equilibrium.html"
+      ],
+      "route": "core",
+      "status": "AUTHOR_APPROVED_SOURCE"
+    },
+    {
+      "position": 6,
+      "id": "T02-S03",
+      "title": "Вычислительная модель растворения",
+      "type": "text",
+      "file": "core/06-T02-S03.md",
+      "minutes": 4,
+      "assets": [
+        "assets/T02_model.py",
+        "assets/T02-equilibrium.html"
+      ],
+      "route": "core",
+      "status": "AUTHOR_APPROVED_SOURCE"
+    },
+    {
+      "position": 7,
+      "id": "T02-S04",
+      "title": "Исследовательский практикум и независимый перенос",
+      "type": "open",
+      "file": "core/07-T02-S04.md",
+      "minutes": 4,
+      "assets": [
+        "assets/T02-kinetics.csv"
+      ],
+      "route": "core",
+      "status": "AUTHOR_APPROVED_SOURCE"
     }
   ],
   "platform_map_planned": [
@@ -131,5 +182,13 @@
   "simulators_planned": 6,
   "narrative": "B+C",
   "summative_rubric": "0–9",
-  "decision": "Architecture and T01 explicitly approved by author in dialogue; V02 balance is a component, not a seventh simulator."
+  "decision": "Architecture and T01 explicitly approved by author in dialogue; V02 balance is a component, not a seventh simulator. T02 author approved 2026-12-13; four core steps, one extended, combined simulator components; time estimates unvalidated.",
+  "extended_steps": [
+    {
+      "id": "T02-E01",
+      "file": "extended/T02-E01.md",
+      "route": "extended",
+      "status": "AUTHOR_APPROVED_SOURCE"
+    }
+  ]
 }
